@@ -1922,7 +1922,7 @@ typedef struct {
   PyObject *__pyx_empty_tuple;
   PyObject *__pyx_empty_bytes;
   PyObject *__pyx_empty_unicode;
-  PyObject *__pyx_string_tab[56];
+  PyObject *__pyx_string_tab[58];
   PyObject *__pyx_number_tab[3];
 /* #### Code section: module_state_contents ### */
 /* CodeObjectCache.module_state_decls */
@@ -1971,44 +1971,46 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_n_u_config __pyx_string_tab[15]
 #define __pyx_n_u_cp __pyx_string_tab[16]
 #define __pyx_n_u_danger __pyx_string_tab[17]
-#define __pyx_n_u_default_config __pyx_string_tab[18]
-#define __pyx_n_u_default_elevation __pyx_string_tab[19]
-#define __pyx_n_u_easydict __pyx_string_tab[20]
-#define __pyx_n_u_error __pyx_string_tab[21]
-#define __pyx_n_u_force_cm __pyx_string_tab[22]
-#define __pyx_n_u_grey __pyx_string_tab[23]
-#define __pyx_n_u_hide __pyx_string_tab[24]
-#define __pyx_n_u_home_menu_name __pyx_string_tab[25]
-#define __pyx_n_u_hot_reload_watch __pyx_string_tab[26]
-#define __pyx_n_u_info __pyx_string_tab[27]
-#define __pyx_n_u_main __pyx_string_tab[28]
-#define __pyx_n_u_main_2 __pyx_string_tab[29]
-#define __pyx_n_u_menu_filter __pyx_string_tab[30]
-#define __pyx_n_u_module __pyx_string_tab[31]
-#define __pyx_n_u_myprint __pyx_string_tab[32]
-#define __pyx_n_u_name __pyx_string_tab[33]
-#define __pyx_n_u_no_sidebar_pages __pyx_string_tab[34]
-#define __pyx_n_u_port __pyx_string_tab[35]
-#define __pyx_n_u_primary __pyx_string_tab[36]
-#define __pyx_n_u_qualname __pyx_string_tab[37]
-#define __pyx_n_u_secondary __pyx_string_tab[38]
-#define __pyx_n_u_setdefault __pyx_string_tab[39]
-#define __pyx_n_u_show __pyx_string_tab[40]
-#define __pyx_n_u_show_footer __pyx_string_tab[41]
-#define __pyx_n_u_show_sidebar __pyx_string_tab[42]
-#define __pyx_n_u_show_sidebar_on_home __pyx_string_tab[43]
-#define __pyx_n_u_show_topbar __pyx_string_tab[44]
-#define __pyx_n_u_ss_core_print __pyx_string_tab[45]
-#define __pyx_n_u_ss_css_temp __pyx_string_tab[46]
-#define __pyx_n_u_success __pyx_string_tab[47]
-#define __pyx_n_u_tag __pyx_string_tab[48]
-#define __pyx_n_u_temp __pyx_string_tab[49]
-#define __pyx_n_u_test __pyx_string_tab[50]
-#define __pyx_n_u_title __pyx_string_tab[51]
-#define __pyx_n_u_topbar_height __pyx_string_tab[52]
-#define __pyx_n_u_urlinfo __pyx_string_tab[53]
-#define __pyx_n_u_uuid __pyx_string_tab[54]
-#define __pyx_n_u_warning __pyx_string_tab[55]
+#define __pyx_n_u_default __pyx_string_tab[18]
+#define __pyx_n_u_default_config __pyx_string_tab[19]
+#define __pyx_n_u_default_elevation __pyx_string_tab[20]
+#define __pyx_n_u_easydict __pyx_string_tab[21]
+#define __pyx_n_u_error __pyx_string_tab[22]
+#define __pyx_n_u_force_cm __pyx_string_tab[23]
+#define __pyx_n_u_grey __pyx_string_tab[24]
+#define __pyx_n_u_hide __pyx_string_tab[25]
+#define __pyx_n_u_home_menu_name __pyx_string_tab[26]
+#define __pyx_n_u_hot_reload_watch __pyx_string_tab[27]
+#define __pyx_n_u_info __pyx_string_tab[28]
+#define __pyx_n_u_layout __pyx_string_tab[29]
+#define __pyx_n_u_main __pyx_string_tab[30]
+#define __pyx_n_u_main_2 __pyx_string_tab[31]
+#define __pyx_n_u_menu_filter __pyx_string_tab[32]
+#define __pyx_n_u_module __pyx_string_tab[33]
+#define __pyx_n_u_myprint __pyx_string_tab[34]
+#define __pyx_n_u_name __pyx_string_tab[35]
+#define __pyx_n_u_no_sidebar_pages __pyx_string_tab[36]
+#define __pyx_n_u_port __pyx_string_tab[37]
+#define __pyx_n_u_primary __pyx_string_tab[38]
+#define __pyx_n_u_qualname __pyx_string_tab[39]
+#define __pyx_n_u_secondary __pyx_string_tab[40]
+#define __pyx_n_u_setdefault __pyx_string_tab[41]
+#define __pyx_n_u_show __pyx_string_tab[42]
+#define __pyx_n_u_show_footer __pyx_string_tab[43]
+#define __pyx_n_u_show_sidebar __pyx_string_tab[44]
+#define __pyx_n_u_show_sidebar_on_home __pyx_string_tab[45]
+#define __pyx_n_u_show_topbar __pyx_string_tab[46]
+#define __pyx_n_u_ss_core_print __pyx_string_tab[47]
+#define __pyx_n_u_ss_css_temp __pyx_string_tab[48]
+#define __pyx_n_u_success __pyx_string_tab[49]
+#define __pyx_n_u_tag __pyx_string_tab[50]
+#define __pyx_n_u_temp __pyx_string_tab[51]
+#define __pyx_n_u_test __pyx_string_tab[52]
+#define __pyx_n_u_title __pyx_string_tab[53]
+#define __pyx_n_u_topbar_height __pyx_string_tab[54]
+#define __pyx_n_u_urlinfo __pyx_string_tab[55]
+#define __pyx_n_u_uuid __pyx_string_tab[56]
+#define __pyx_n_u_warning __pyx_string_tab[57]
 #define __pyx_int_0 __pyx_number_tab[0]
 #define __pyx_int_60 __pyx_number_tab[1]
 #define __pyx_int_8000 __pyx_number_tab[2]
@@ -2026,7 +2028,7 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   #if CYTHON_PEP489_MULTI_PHASE_INIT
   __Pyx_State_RemoveModule(NULL);
   #endif
-  for (int i=0; i<56; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<58; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<3; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* #### Code section: module_state_clear_end ### */
@@ -2044,7 +2046,7 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_tuple);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_bytes);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_unicode);
-  for (int i=0; i<56; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<58; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<3; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* #### Code section: module_state_traverse_end ### */
@@ -2504,7 +2506,7 @@ __Pyx_RefNannySetupContext("PyInit_config", 0);
  *     'show_sidebar': "auto", # pagesFalse
  *     'title': "", #  "SimpleStart"
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(14); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 8, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(15); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 8, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_port, __pyx_mstate_global->__pyx_int_8000) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
   if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_show_sidebar, __pyx_mstate_global->__pyx_n_u_auto) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
@@ -2546,28 +2548,29 @@ __Pyx_RefNannySetupContext("PyInit_config", 0);
  *     "cp": "main", #  _currpage
  *     "no_sidebar_pages": [], #             # <<<<<<<<<<<<<<
  *     "default_elevation": 0, # card  listbox  elevation
- *     "hot_reload_watch": [], #  ["core/"] app.py  ignore
+ *     "layout": "default", # UI "default"  + "shell"  DeepSeek/
 */
   __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 18, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_no_sidebar_pages, __pyx_t_8) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
   if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_default_elevation, __pyx_mstate_global->__pyx_int_0) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_layout, __pyx_mstate_global->__pyx_n_u_default) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
 
-  /* "simplestart/ss_core/config.py":20
- *     "no_sidebar_pages": [], #
+  /* "simplestart/ss_core/config.py":21
  *     "default_elevation": 0, # card  listbox  elevation
+ *     "layout": "default", # UI "default"  + "shell"  DeepSeek/
  *     "hot_reload_watch": [], #  ["core/"] app.py  ignore             # <<<<<<<<<<<<<<
  *     "menu_filter": None, # admin_only  callable({"title","route"})->bool admin_only
  * })
 */
-  __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 20, __pyx_L1_error)
+  __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 21, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_hot_reload_watch, __pyx_t_8) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/config.py":21
- *     "default_elevation": 0, # card  listbox  elevation
+  /* "simplestart/ss_core/config.py":22
+ *     "layout": "default", # UI "default"  + "shell"  DeepSeek/
  *     "hot_reload_watch": [], #  ["core/"] app.py  ignore
  *     "menu_filter": None, # admin_only  callable({"title","route"})->bool admin_only             # <<<<<<<<<<<<<<
  * })
@@ -2587,7 +2590,7 @@ __Pyx_RefNannySetupContext("PyInit_config", 0);
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_default_config, __pyx_t_2) < (0)) __PYX_ERR(0, 7, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/config.py":24
+  /* "simplestart/ss_core/config.py":25
  * })
  * 
  * config = EasyDict(default_config)             # <<<<<<<<<<<<<<
@@ -2595,9 +2598,9 @@ __Pyx_RefNannySetupContext("PyInit_config", 0);
  * #
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_EasyDict); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 24, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_EasyDict); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 25, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_default_config); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 24, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_default_config); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 25, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __pyx_t_6 = 1;
   {
@@ -2606,115 +2609,115 @@ __Pyx_RefNannySetupContext("PyInit_config", 0);
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 24, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 25, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_config, __pyx_t_2) < (0)) __PYX_ERR(0, 24, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_config, __pyx_t_2) < (0)) __PYX_ERR(0, 25, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/config.py":27
+  /* "simplestart/ss_core/config.py":28
  * 
  * #
  * tag = "ss original tag" # py             # <<<<<<<<<<<<<<
  * temp = {}
  * # cpconfig.cp
 */
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_tag, __pyx_mstate_global->__pyx_kp_u_ss_original_tag) < (0)) __PYX_ERR(0, 27, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_tag, __pyx_mstate_global->__pyx_kp_u_ss_original_tag) < (0)) __PYX_ERR(0, 28, __pyx_L1_error)
 
-  /* "simplestart/ss_core/config.py":28
+  /* "simplestart/ss_core/config.py":29
  * #
  * tag = "ss original tag" # py
  * temp = {}             # <<<<<<<<<<<<<<
  * # cpconfig.cp
  * cp = config.cp
 */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 28, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_temp, __pyx_t_2) < (0)) __PYX_ERR(0, 28, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_temp, __pyx_t_2) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/config.py":30
+  /* "simplestart/ss_core/config.py":31
  * temp = {}
  * # cpconfig.cp
  * cp = config.cp             # <<<<<<<<<<<<<<
  * ss_css_temp = {} #  checkbox ss.style
  * urlinfo = "" # URL
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_config); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 30, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_config); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 31, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_cp); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 30, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_cp); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 31, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cp, __pyx_t_7) < (0)) __PYX_ERR(0, 30, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_cp, __pyx_t_7) < (0)) __PYX_ERR(0, 31, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/config.py":31
+  /* "simplestart/ss_core/config.py":32
  * # cpconfig.cp
  * cp = config.cp
  * ss_css_temp = {} #  checkbox ss.style             # <<<<<<<<<<<<<<
  * urlinfo = "" # URL
  * batch_data = {"show": [], "hide": []} #
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 31, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 32, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_ss_css_temp, __pyx_t_7) < (0)) __PYX_ERR(0, 31, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_ss_css_temp, __pyx_t_7) < (0)) __PYX_ERR(0, 32, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/config.py":32
+  /* "simplestart/ss_core/config.py":33
  * cp = config.cp
  * ss_css_temp = {} #  checkbox ss.style
  * urlinfo = "" # URL             # <<<<<<<<<<<<<<
  * batch_data = {"show": [], "hide": []} #
  * force_cm = False #
 */
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_urlinfo, __pyx_mstate_global->__pyx_kp_u__2) < (0)) __PYX_ERR(0, 32, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_urlinfo, __pyx_mstate_global->__pyx_kp_u__2) < (0)) __PYX_ERR(0, 33, __pyx_L1_error)
 
-  /* "simplestart/ss_core/config.py":33
+  /* "simplestart/ss_core/config.py":34
  * ss_css_temp = {} #  checkbox ss.style
  * urlinfo = "" # URL
  * batch_data = {"show": [], "hide": []} #             # <<<<<<<<<<<<<<
  * force_cm = False #
  * 
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 33, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 33, __pyx_L1_error)
+  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_show, __pyx_t_2) < (0)) __PYX_ERR(0, 33, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_show, __pyx_t_2) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 33, __pyx_L1_error)
+  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_hide, __pyx_t_2) < (0)) __PYX_ERR(0, 33, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_hide, __pyx_t_2) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_batch_data, __pyx_t_7) < (0)) __PYX_ERR(0, 33, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_batch_data, __pyx_t_7) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/config.py":34
+  /* "simplestart/ss_core/config.py":35
  * urlinfo = "" # URL
  * batch_data = {"show": [], "hide": []} #
  * force_cm = False #             # <<<<<<<<<<<<<<
  * 
  * #  type -> color  Vuetify
 */
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_force_cm, Py_False) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_force_cm, Py_False) < (0)) __PYX_ERR(0, 35, __pyx_L1_error)
 
-  /* "simplestart/ss_core/config.py":38
+  /* "simplestart/ss_core/config.py":39
  * #  type -> color  Vuetify
  * TYPE_COLOR_MAP = {
  *     "primary": "primary",             # <<<<<<<<<<<<<<
  *     "secondary": "secondary",
  *     "success": "green-lighten-1",
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(7); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 38, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(7); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 39, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_primary, __pyx_mstate_global->__pyx_n_u_primary) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_secondary, __pyx_mstate_global->__pyx_n_u_secondary) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_success, __pyx_mstate_global->__pyx_kp_u_green_lighten_1) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_warning, __pyx_mstate_global->__pyx_kp_u_orange_darken_1) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_danger, __pyx_mstate_global->__pyx_kp_u_red_lighten_2) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_error, __pyx_mstate_global->__pyx_kp_u_red_lighten_2) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_info, __pyx_mstate_global->__pyx_n_u_grey) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_TYPE_COLOR_MAP, __pyx_t_7) < (0)) __PYX_ERR(0, 37, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_primary, __pyx_mstate_global->__pyx_n_u_primary) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_secondary, __pyx_mstate_global->__pyx_n_u_secondary) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_success, __pyx_mstate_global->__pyx_kp_u_green_lighten_1) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_warning, __pyx_mstate_global->__pyx_kp_u_orange_darken_1) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_danger, __pyx_mstate_global->__pyx_kp_u_red_lighten_2) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_error, __pyx_mstate_global->__pyx_kp_u_red_lighten_2) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_info, __pyx_mstate_global->__pyx_n_u_grey) < (0)) __PYX_ERR(0, 39, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_TYPE_COLOR_MAP, __pyx_t_7) < (0)) __PYX_ERR(0, 38, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
   /* "simplestart/ss_core/config.py":1
@@ -2783,31 +2786,31 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 5; } index[] = {{1},{0},{1},{15},{15},{13},{15},{24},{8},{4},{14},{4},{8},{10},{18},{6},{2},{6},{14},{17},{8},{5},{8},{4},{4},{14},{16},{4},{8},{4},{11},{10},{7},{8},{16},{4},{7},{12},{9},{10},{4},{11},{12},{20},{11},{13},{11},{7},{3},{4},{8},{5},{13},{7},{4},{7}};
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (359 bytes) */
-const char* const cstring = "BZh91AY&SY\"\344=<\000\000\005\237\200@\0030\000\256F\324 \277\357\377\2400\001MV\313\020\022i\251\260\243\311\033F\240\0316\204\032\251\3711L\215\250\236\240\362\201\240\000\r4Si\242d)\351\250=C\020\017S'\370}|\024*xB\264Y,x\300\2535_:v\261\364\306\232_U\274\240Z\241\224\3033\333\210\244\371\002RG\000\\\276&\214\0267\237\324E\224p'\211I\304!\242\207e\322\350\226]\305G+TBP\214\037\255b\006\022\345\367t\017\245\270X\267\3475\254\\\306\246]\000\364\223\356\304iU+\350\236\256\024\tm|.\232\235\\CX\206Z\266\026\0214\262T\2240x\220H\300*\344\006\265\221D\271D\341\007\216\321A\216\030\214\201\222B\203Z\266\024\225\203\255\217$Y\204\235C3#\r\204\340\352\240\212i\010\341\010\202 .R\020r\314@)\002\253\201\0163\254_a\377\240\246U)I\216\025\255\236\364\321\325\005\261\316B\233[\317\2101\034\221\350\030\347\344\345\206I?\023\341\nL\210\324d\005\033.p\"\357\240\376\242Q\004\236\360\226K\014V\0251\032>\321\033\344\2271\0355J\031\024\237\002\037\261\215\001\243\022\203\210\001M;b\363\\\323\370\273\222)\302\204\201\027!\351\340";
-    PyObject *data = __Pyx_DecompressString(cstring, 359, 2);
+    const struct { const unsigned int length: 5; } index[] = {{1},{0},{1},{15},{15},{13},{15},{24},{8},{4},{14},{4},{8},{10},{18},{6},{2},{6},{7},{14},{17},{8},{5},{8},{4},{4},{14},{16},{4},{6},{8},{4},{11},{10},{7},{8},{16},{4},{7},{12},{9},{10},{4},{11},{12},{20},{11},{13},{11},{7},{3},{4},{8},{5},{13},{7},{4},{7}};
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (369 bytes) */
+const char* const cstring = "BZh91AY&SY\205\347\252\340\000\000\005\237\200@\0030\000\256F\324 \277\357\377\2400\001MM!\rMS\312z\236\243\324\321\351\033)\372\243#CjmA\252y4h\247\247\244\236\221\232\201\240\000\r4Q\351\242d\236\232\246&\324\000\017P\237\323\313\321\240_\0106\233\345K`+=\227\315z\266+E\204\252\344\021\032#\006\005\233?Z',\002S3\220._\2036\013\033\313\342\"\2528\022\320\244\242\020\315C\262\336\310\215\205\252E\333'\264\030\272Wq\322\262&\025\373\263\325\013\330\324\232\350\374\243\234p\177\006\"\362\013\263\276\354E\350\245{'\203\205A\237;ed\301\303\210j\220\313F\312\242$\005R\204\262\213!\030P?*\303M#fjdj\202\311\306\314\233u\354\230\021\206:\351\244\"X\276\001\237c\301\037\223\007\266aUR\027dT\007'\202+\321\321\233\242\010\200\\\310k\026b\001H\024\\\210q9W\230\277\355\304\365\241L\3448V\257-\347~\3712\013V\356)\322\323\342\014Gr<\303\036]\\\260\325%\320\355\nNd`j\004\333]\"\"\320\270\376\242U\004\233PF\263\3540\203\2630\222\2552\t9\"\300\217\033\344\354\nM2\037\251\036\002`V\206W\220\t3Z\261\301l\237\305\334\221N\024$!y\352\270\000";
+    PyObject *data = __Pyx_DecompressString(cstring, 369, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (313 bytes) */
-const char* const cstring = "x\332MQ[N\0031\014\274J/\320Jp\001\204\240\022\037\240V\210\037\276,o\342\315F\315\306\301q\250\366\3668\273\005!\3455\26633N\016\017A\210\362>\3050\251\355w,\230\003\355=\312\245C!\377\227\273\257u\307\022C\314\230v\212A\247Xw6f\366-\321\316q\036c8\224\345\210uy\216N_x\246\217\317\363\021\236N\257\247wx{<cS\036\260RA\235\006T7\201GE\227b&\210\031T\320\321\200\356\262Q\271\342\273\027\3614bK\n[\364\027Q\242o\324\310\231L\316\233\034\211\260\214,\216\300\315\326\3252EO\223y\200\231r\203\214\263!\005\241\304\350\341\332\345c\036\031`F\323^\327\265p\214\311\270,\260\266e\373R$f\205\225\301V\206j\304\003\n\024\014T\013\213Z\301\214\262\000|5L[Y%\263k\257\270T\322\233\345:\361\265O\030\231Ma=\336\250\376\237\2013t\333kL\271\364t\265\346\205\016\253\221\016l*\315\2456\347\250\326\376\027\206\300b\325|j\324D\333E\230\250\177^\223\324[m-\372+J\2169\374\000:\231\312\341";
-    PyObject *data = __Pyx_DecompressString(cstring, 313, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (318 bytes) */
+const char* const cstring = "x\332MQQN\3030\014\275\312.\260Ip\001\204`\022\037\240!\304\017_\226\233\270i\2644\016\216\303\324\333\343\264\033BJ\342<\333y~\216\017\017A\210\362>\3050\251\331;\026\314\201\366\036\345\334\241\220\377\213\335\327\272c\211!fL;\305\240S\254;[3\373\226h\3478\2171\034\312r\304\272<G\247/<\323\347\327\373\021\236N\257\247\017x{|\307\246<`\245\202:\r\250n\002\217\212.\305L\0203\250\240\243\001\335y\243r\305w-\342i\304\226\364j`\013\336\020%\372A\215\234\311\252z\253J\",#\213#p\2635\267L\321\323dR`\246\334 \343lHA(1z\270t\0251\217\234p\341\246\0003\232\220\365\\\323\307\230\214\321\034k\217f\227\"1[^\347\261\223\241\032\375\200\002\005\003\325\302\242\2260\243,\000\337\r\323\226V\311D\333\227.\225nm\324\211/}\303\310l\025\326\353\225\352\377\0358C\027\277\372\224K\017W\373\002\241\303*\244\003\333Js\251\3159\252\265\017\306\020\230\257\232N\215\232h{\010\023\365I6I\275\341\326\242\277\240\344\230\303/\311w\320d";
+    PyObject *data = __Pyx_DecompressString(cstring, 318, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (504 bytes) */
-const char* const bytes = ".?green-lighten-1orange-darken-1red-lighten-2ss original tagthis is module config.pyEasyDictHomeTYPE_COLOR_MAPautobasepathbatch_datacline_in_tracebackconfigcpdangerdefault_configdefault_elevationeasydicterrorforce_cmgreyhidehome_menu_namehot_reload_watchinfo__main__mainmenu_filter__module__myprint__name__no_sidebar_pagesportprimary__qualname__secondarysetdefaultshowshow_footershow_sidebarshow_sidebar_on_homeshow_topbarss_core.printss_css_tempsuccesstagtemp__test__titletopbar_heighturlinfouuidwarning";
+    #else /* compression: none (517 bytes) */
+const char* const bytes = ".?green-lighten-1orange-darken-1red-lighten-2ss original tagthis is module config.pyEasyDictHomeTYPE_COLOR_MAPautobasepathbatch_datacline_in_tracebackconfigcpdangerdefaultdefault_configdefault_elevationeasydicterrorforce_cmgreyhidehome_menu_namehot_reload_watchinfolayout__main__mainmenu_filter__module__myprint__name__no_sidebar_pagesportprimary__qualname__secondarysetdefaultshowshow_footershow_sidebarshow_sidebar_on_homeshow_topbarss_core.printss_css_tempsuccesstagtemp__test__titletopbar_heighturlinfouuidwarning";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 56; i++) {
+    for (int i = 0; i < 58; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
       if (likely(string) && i >= 8) PyUnicode_InternInPlace(&string);
@@ -2819,7 +2822,7 @@ const char* const bytes = ".?green-lighten-1orange-darken-1red-lighten-2ss origi
       pos += bytes_length;
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 56; i++) {
+    for (Py_ssize_t i = 0; i < 58; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }

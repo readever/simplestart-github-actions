@@ -2462,7 +2462,7 @@ typedef struct {
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_values;
   PyObject *__pyx_tuple[1];
   PyObject *__pyx_codeobj_tab[32];
-  PyObject *__pyx_string_tab[224];
+  PyObject *__pyx_string_tab[230];
   PyObject *__pyx_number_tab[1];
 /* #### Code section: module_state_contents ### */
 /* CommonTypesMetaclass.module_state_decls */
@@ -2510,224 +2510,230 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_kp_u_APIss_session_key_dict __pyx_string_tab[3]
 #define __pyx_kp_u_KeyError __pyx_string_tab[4]
 #define __pyx_kp_u_None __pyx_string_tab[5]
-#define __pyx_kp_u__12 __pyx_string_tab[6]
-#define __pyx_kp_u__2 __pyx_string_tab[7]
-#define __pyx_kp_u__23 __pyx_string_tab[8]
-#define __pyx_kp_u__25 __pyx_string_tab[9]
-#define __pyx_kp_u__3 __pyx_string_tab[10]
-#define __pyx_kp_u__8 __pyx_string_tab[11]
-#define __pyx_kp_u_api_2 __pyx_string_tab[12]
-#define __pyx_kp_u_app_2 __pyx_string_tab[13]
-#define __pyx_kp_u_app_py __pyx_string_tab[14]
-#define __pyx_kp_u_app_py_ss_app_init_is_logged_in __pyx_string_tab[15]
-#define __pyx_kp_u_clientid_2 __pyx_string_tab[16]
-#define __pyx_kp_u_clientid_3 __pyx_string_tab[17]
-#define __pyx_kp_u_clientid_4 __pyx_string_tab[18]
-#define __pyx_kp_u_clientid_5 __pyx_string_tab[19]
-#define __pyx_kp_u_core_state __pyx_string_tab[20]
-#define __pyx_kp_u_default_2 __pyx_string_tab[21]
-#define __pyx_kp_u_len_ss_session_keys __pyx_string_tab[22]
-#define __pyx_kp_u_localStorage __pyx_string_tab[23]
-#define __pyx_kp_u_localStorage_2 __pyx_string_tab[24]
-#define __pyx_kp_u_localStorage_API __pyx_string_tab[25]
-#define __pyx_kp_u_localStorage_API_session_localst __pyx_string_tab[26]
-#define __pyx_kp_u_localStorage_STORE_SCHEMA __pyx_string_tab[27]
-#define __pyx_kp_u_object_has_no_attribute __pyx_string_tab[28]
-#define __pyx_kp_u_session_2 __pyx_string_tab[29]
-#define __pyx_kp_u_session_3 __pyx_string_tab[30]
-#define __pyx_kp_u_simplestart_ss_core_base __pyx_string_tab[31]
-#define __pyx_kp_u_simplestart_ss_core_session_py __pyx_string_tab[32]
-#define __pyx_kp_u_ss_State __pyx_string_tab[33]
-#define __pyx_kp_u_ss_app __pyx_string_tab[34]
-#define __pyx_kp_u_ss_app_2 __pyx_string_tab[35]
-#define __pyx_kp_u_ss_app_init_k_v __pyx_string_tab[36]
-#define __pyx_kp_u_ss_app_k_ss_app_get_k_default __pyx_string_tab[37]
-#define __pyx_kp_u_ss_app_k_v_ss_app_k_v __pyx_string_tab[38]
-#define __pyx_kp_u_ss_app_update_k1_v1_k2_v2 __pyx_string_tab[39]
-#define __pyx_kp_u_ss_localStorage __pyx_string_tab[40]
-#define __pyx_kp_u_ss_localStorage_get_set_clear_lo __pyx_string_tab[41]
-#define __pyx_kp_u_ss_session_getItem_setItem_remov __pyx_string_tab[42]
-#define __pyx_kp_u_ss_session_get_key_default __pyx_string_tab[43]
-#define __pyx_kp_u_ss_session_get_key_default_ss_se __pyx_string_tab[44]
-#define __pyx_kp_u_ss_session_init __pyx_string_tab[45]
-#define __pyx_kp_u_ss_session_key_ss_session_key __pyx_string_tab[46]
-#define __pyx_kp_u_ss_session_key_v_ss_session_key __pyx_string_tab[47]
-#define __pyx_kp_u_ss_session_key_value __pyx_string_tab[48]
-#define __pyx_kp_u_ss_session_keys __pyx_string_tab[49]
-#define __pyx_kp_u_ss_session_keys_2 __pyx_string_tab[50]
-#define __pyx_kp_u_ss_store __pyx_string_tab[51]
-#define __pyx_kp_u_ss_store_get_key_default __pyx_string_tab[52]
-#define __pyx_kp_u_ss_store_init __pyx_string_tab[53]
-#define __pyx_kp_u_ss_store_key_ss_store_key __pyx_string_tab[54]
-#define __pyx_kp_u_ss_store_key_v_ss_store_get_key __pyx_string_tab[55]
-#define __pyx_kp_u_ss_store_key_v_ss_store_key_v __pyx_string_tab[56]
-#define __pyx_kp_u_ss_store_setItem_getItem __pyx_string_tab[57]
-#define __pyx_kp_u_this_is_module_session_py __pyx_string_tab[58]
-#define __pyx_n_u_APP_VARS_SCHEMA __pyx_string_tab[59]
-#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[60]
-#define __pyx_n_u_SESSION_MISUSE_ATTRS __pyx_string_tab[61]
-#define __pyx_n_u_SESSION_SCHEMA __pyx_string_tab[62]
-#define __pyx_n_u_STORE_SCHEMA __pyx_string_tab[63]
-#define __pyx_n_u__10 __pyx_string_tab[64]
-#define __pyx_n_u__11 __pyx_string_tab[65]
-#define __pyx_n_u__13 __pyx_string_tab[66]
-#define __pyx_n_u__14 __pyx_string_tab[67]
-#define __pyx_n_u__15 __pyx_string_tab[68]
-#define __pyx_n_u__16 __pyx_string_tab[69]
-#define __pyx_n_u__17 __pyx_string_tab[70]
-#define __pyx_n_u__18 __pyx_string_tab[71]
-#define __pyx_n_u__19 __pyx_string_tab[72]
-#define __pyx_n_u__20 __pyx_string_tab[73]
-#define __pyx_n_u__21 __pyx_string_tab[74]
-#define __pyx_n_u__22 __pyx_string_tab[75]
-#define __pyx_n_u__24 __pyx_string_tab[76]
-#define __pyx_n_u__4 __pyx_string_tab[77]
-#define __pyx_n_u__5 __pyx_string_tab[78]
-#define __pyx_n_u__6 __pyx_string_tab[79]
-#define __pyx_n_u__7 __pyx_string_tab[80]
-#define __pyx_n_u__9 __pyx_string_tab[81]
-#define __pyx_n_u_add __pyx_string_tab[82]
-#define __pyx_n_u_anti_patterns __pyx_string_tab[83]
-#define __pyx_n_u_api __pyx_string_tab[84]
-#define __pyx_n_u_app __pyx_string_tab[85]
-#define __pyx_n_u_app_vars __pyx_string_tab[86]
-#define __pyx_n_u_app_vars___getattr __pyx_string_tab[87]
-#define __pyx_n_u_app_vars___getitem __pyx_string_tab[88]
-#define __pyx_n_u_app_vars___init __pyx_string_tab[89]
-#define __pyx_n_u_app_vars___setattr __pyx_string_tab[90]
-#define __pyx_n_u_app_vars___setitem __pyx_string_tab[91]
-#define __pyx_n_u_app_vars__ensure_client_data __pyx_string_tab[92]
-#define __pyx_n_u_app_vars_get __pyx_string_tab[93]
-#define __pyx_n_u_app_vars_getclientid __pyx_string_tab[94]
-#define __pyx_n_u_app_vars_init __pyx_string_tab[95]
-#define __pyx_n_u_app_vars_keys __pyx_string_tab[96]
-#define __pyx_n_u_app_vars_update __pyx_string_tab[97]
-#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[98]
-#define __pyx_n_u_base __pyx_string_tab[99]
-#define __pyx_n_u_category __pyx_string_tab[100]
-#define __pyx_n_u_class_getitem __pyx_string_tab[101]
-#define __pyx_n_u_clear __pyx_string_tab[102]
-#define __pyx_n_u_clientid __pyx_string_tab[103]
-#define __pyx_n_u_cline_in_traceback __pyx_string_tab[104]
-#define __pyx_n_u_ctx_clientid __pyx_string_tab[105]
-#define __pyx_n_u_data __pyx_string_tab[106]
-#define __pyx_n_u_data_2 __pyx_string_tab[107]
-#define __pyx_n_u_default __pyx_string_tab[108]
-#define __pyx_n_u_defaults __pyx_string_tab[109]
-#define __pyx_n_u_doc __pyx_string_tab[110]
-#define __pyx_n_u_ensure_client_data __pyx_string_tab[111]
-#define __pyx_n_u_fix __pyx_string_tab[112]
-#define __pyx_n_u_func __pyx_string_tab[113]
-#define __pyx_n_u_get __pyx_string_tab[114]
-#define __pyx_n_u_getItem __pyx_string_tab[115]
-#define __pyx_n_u_get_context_var __pyx_string_tab[116]
-#define __pyx_n_u_get_session_state __pyx_string_tab[117]
-#define __pyx_n_u_getattr __pyx_string_tab[118]
-#define __pyx_n_u_getattribute __pyx_string_tab[119]
-#define __pyx_n_u_getclientid __pyx_string_tab[120]
-#define __pyx_n_u_getitem __pyx_string_tab[121]
-#define __pyx_n_u_hint __pyx_string_tab[122]
-#define __pyx_n_u_identity __pyx_string_tab[123]
-#define __pyx_n_u_init __pyx_string_tab[124]
-#define __pyx_n_u_init_2 __pyx_string_tab[125]
-#define __pyx_n_u_init_vars __pyx_string_tab[126]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[127]
-#define __pyx_n_u_items __pyx_string_tab[128]
-#define __pyx_n_u_key __pyx_string_tab[129]
-#define __pyx_n_u_keys __pyx_string_tab[130]
-#define __pyx_n_u_kwargs __pyx_string_tab[131]
-#define __pyx_n_u_length __pyx_string_tab[132]
-#define __pyx_n_u_lifetime __pyx_string_tab[133]
-#define __pyx_n_u_main __pyx_string_tab[134]
-#define __pyx_n_u_metaclass __pyx_string_tab[135]
-#define __pyx_n_u_module __pyx_string_tab[136]
-#define __pyx_n_u_myprint __pyx_string_tab[137]
-#define __pyx_n_u_mysession_state __pyx_string_tab[138]
-#define __pyx_n_u_mysession_state___getattr __pyx_string_tab[139]
-#define __pyx_n_u_mysession_state___getitem __pyx_string_tab[140]
-#define __pyx_n_u_mysession_state___init __pyx_string_tab[141]
-#define __pyx_n_u_mysession_state___setattr __pyx_string_tab[142]
-#define __pyx_n_u_mysession_state___setitem __pyx_string_tab[143]
-#define __pyx_n_u_mysession_state__session_state __pyx_string_tab[144]
-#define __pyx_n_u_mysession_state_add __pyx_string_tab[145]
-#define __pyx_n_u_mysession_state_get __pyx_string_tab[146]
-#define __pyx_n_u_mysession_state_get_session_stat __pyx_string_tab[147]
-#define __pyx_n_u_mysession_state_getclientid __pyx_string_tab[148]
-#define __pyx_n_u_mysession_state_init __pyx_string_tab[149]
-#define __pyx_n_u_mysession_state_keys __pyx_string_tab[150]
-#define __pyx_n_u_name __pyx_string_tab[151]
-#define __pyx_n_u_name_2 __pyx_string_tab[152]
-#define __pyx_n_u_not_a __pyx_string_tab[153]
-#define __pyx_n_u_owner __pyx_string_tab[154]
-#define __pyx_n_u_page_vars __pyx_string_tab[155]
-#define __pyx_n_u_page_vars___getattr __pyx_string_tab[156]
-#define __pyx_n_u_page_vars___getitem __pyx_string_tab[157]
-#define __pyx_n_u_page_vars___init __pyx_string_tab[158]
-#define __pyx_n_u_page_vars___setattr __pyx_string_tab[159]
-#define __pyx_n_u_page_vars___setitem __pyx_string_tab[160]
-#define __pyx_n_u_page_vars__data __pyx_string_tab[161]
-#define __pyx_n_u_page_vars_get __pyx_string_tab[162]
-#define __pyx_n_u_page_vars_getclientid __pyx_string_tab[163]
-#define __pyx_n_u_page_vars_init __pyx_string_tab[164]
-#define __pyx_n_u_page_vars_keys __pyx_string_tab[165]
-#define __pyx_n_u_pop __pyx_string_tab[166]
-#define __pyx_n_u_prepare __pyx_string_tab[167]
-#define __pyx_n_u_qualname __pyx_string_tab[168]
-#define __pyx_n_u_related __pyx_string_tab[169]
-#define __pyx_n_u_removeItem __pyx_string_tab[170]
-#define __pyx_n_u_self __pyx_string_tab[171]
-#define __pyx_n_u_session __pyx_string_tab[172]
-#define __pyx_n_u_session_state_instance __pyx_string_tab[173]
-#define __pyx_n_u_setItem __pyx_string_tab[174]
-#define __pyx_n_u_set_name __pyx_string_tab[175]
-#define __pyx_n_u_setattr __pyx_string_tab[176]
-#define __pyx_n_u_setdefault __pyx_string_tab[177]
-#define __pyx_n_u_setitem __pyx_string_tab[178]
-#define __pyx_n_u_simplestart_ss_core_session __pyx_string_tab[179]
-#define __pyx_n_u_ss_core_print __pyx_string_tab[180]
-#define __pyx_n_u_ss_modules_errors __pyx_string_tab[181]
-#define __pyx_n_u_startswith __pyx_string_tab[182]
-#define __pyx_n_u_store __pyx_string_tab[183]
-#define __pyx_n_u_super __pyx_string_tab[184]
-#define __pyx_n_u_test __pyx_string_tab[185]
-#define __pyx_n_u_update __pyx_string_tab[186]
-#define __pyx_n_u_uuid __pyx_string_tab[187]
-#define __pyx_n_u_value __pyx_string_tab[188]
-#define __pyx_n_u_values __pyx_string_tab[189]
-#define __pyx_n_u_visible __pyx_string_tab[190]
-#define __pyx_n_u_warn __pyx_string_tab[191]
-#define __pyx_n_u_warn_stateobj_misuse __pyx_string_tab[192]
-#define __pyx_n_u_why __pyx_string_tab[193]
-#define __pyx_n_u_wrong __pyx_string_tab[194]
-#define __pyx_kp_b_iso88591_AQ_q_a_AWCq_A_a_nAS_B_qPQ __pyx_string_tab[195]
-#define __pyx_kp_b_iso88591_A_1_9Cq_1_q __pyx_string_tab[196]
-#define __pyx_kp_b_iso88591_A_1_9Cwa __pyx_string_tab[197]
-#define __pyx_kp_b_iso88591_A_4_1_5_1A_Qj_t_q __pyx_string_tab[198]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_1HA __pyx_string_tab[199]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_1_9G4q_1_5_t7_1_q_t7_9 __pyx_string_tab[200]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_1_t __pyx_string_tab[201]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_1_t_1 __pyx_string_tab[202]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_4z_QfA_t_q_5_5_5_q_1_t __pyx_string_tab[203]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_4z_a_t_q_t5_j __pyx_string_tab[204]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_81_t_q_5_q __pyx_string_tab[205]
-#define __pyx_kp_b_iso88591_A_4_1_9Cq_9G4q_q_A_G1IQha __pyx_string_tab[206]
-#define __pyx_kp_b_iso88591_A_4_1_a __pyx_string_tab[207]
-#define __pyx_kp_b_iso88591_A_4_1_q_a_AV1 __pyx_string_tab[208]
-#define __pyx_kp_b_iso88591_A_4_1_q_a_AV1_2 __pyx_string_tab[209]
-#define __pyx_kp_b_iso88591_A_4_1_t7_9E __pyx_string_tab[210]
-#define __pyx_kp_b_iso88591_A_4_1_t_q __pyx_string_tab[211]
-#define __pyx_kp_b_iso88591_A_9Cq_1_9G4q_a_1_Yd_F_F_9AWA_t6 __pyx_string_tab[212]
-#define __pyx_kp_b_iso88591_A_A __pyx_string_tab[213]
-#define __pyx_kp_b_iso88591_A_E_a_AU __pyx_string_tab[214]
-#define __pyx_kp_b_iso88591_A_Ja __pyx_string_tab[215]
-#define __pyx_kp_b_iso88591_A_JgQa __pyx_string_tab[216]
-#define __pyx_kp_b_iso88591_A_L_E_6_AU __pyx_string_tab[217]
-#define __pyx_kp_b_iso88591_A_M_IQ __pyx_string_tab[218]
-#define __pyx_kp_b_iso88591_A_Qk_t_q __pyx_string_tab[219]
-#define __pyx_kp_b_iso88591_A_Ql_t_q __pyx_string_tab[220]
-#define __pyx_kp_b_iso88591_q_4_1_9Cq_4z_Qe1_t_q_5_1_1_t4q __pyx_string_tab[221]
-#define __pyx_kp_b_iso88591_q_4_1_9Cr_IWD_1_t7_9D_a __pyx_string_tab[222]
-#define __pyx_kp_b_iso88591_q_4_1_9Cr_IWD_1_t_auA __pyx_string_tab[223]
+#define __pyx_kp_u_SPA_openpage_reload_True_ss_ses __pyx_string_tab[6]
+#define __pyx_kp_u__10 __pyx_string_tab[7]
+#define __pyx_kp_u__12 __pyx_string_tab[8]
+#define __pyx_kp_u__2 __pyx_string_tab[9]
+#define __pyx_kp_u__23 __pyx_string_tab[10]
+#define __pyx_kp_u__25 __pyx_string_tab[11]
+#define __pyx_kp_u__3 __pyx_string_tab[12]
+#define __pyx_kp_u_api_2 __pyx_string_tab[13]
+#define __pyx_kp_u_app_2 __pyx_string_tab[14]
+#define __pyx_kp_u_app_py __pyx_string_tab[15]
+#define __pyx_kp_u_app_py_ss_app_init_is_logged_in __pyx_string_tab[16]
+#define __pyx_kp_u_clientid_2 __pyx_string_tab[17]
+#define __pyx_kp_u_clientid_3 __pyx_string_tab[18]
+#define __pyx_kp_u_clientid_4 __pyx_string_tab[19]
+#define __pyx_kp_u_clientid_5 __pyx_string_tab[20]
+#define __pyx_kp_u_core_state __pyx_string_tab[21]
+#define __pyx_kp_u_default_2 __pyx_string_tab[22]
+#define __pyx_kp_u_len_ss_session_keys __pyx_string_tab[23]
+#define __pyx_kp_u_localStorage __pyx_string_tab[24]
+#define __pyx_kp_u_localStorage_2 __pyx_string_tab[25]
+#define __pyx_kp_u_localStorage_API __pyx_string_tab[26]
+#define __pyx_kp_u_localStorage_API_session_localst __pyx_string_tab[27]
+#define __pyx_kp_u_localStorage_STORE_SCHEMA __pyx_string_tab[28]
+#define __pyx_kp_u_object_has_no_attribute __pyx_string_tab[29]
+#define __pyx_kp_u_session_2 __pyx_string_tab[30]
+#define __pyx_kp_u_session_3 __pyx_string_tab[31]
+#define __pyx_kp_u_simplestart_ss_core_base __pyx_string_tab[32]
+#define __pyx_kp_u_simplestart_ss_core_session_py __pyx_string_tab[33]
+#define __pyx_kp_u_ss_State __pyx_string_tab[34]
+#define __pyx_kp_u_ss_app __pyx_string_tab[35]
+#define __pyx_kp_u_ss_app_2 __pyx_string_tab[36]
+#define __pyx_kp_u_ss_app_init_k_v __pyx_string_tab[37]
+#define __pyx_kp_u_ss_app_k_ss_app_get_k_default __pyx_string_tab[38]
+#define __pyx_kp_u_ss_app_k_v_ss_app_k_v __pyx_string_tab[39]
+#define __pyx_kp_u_ss_app_update_k1_v1_k2_v2 __pyx_string_tab[40]
+#define __pyx_kp_u_ss_localStorage __pyx_string_tab[41]
+#define __pyx_kp_u_ss_localStorage_get_set_clear_lo __pyx_string_tab[42]
+#define __pyx_kp_u_ss_session_clear __pyx_string_tab[43]
+#define __pyx_kp_u_ss_session_getItem_setItem_remov __pyx_string_tab[44]
+#define __pyx_kp_u_ss_session_get_key_default __pyx_string_tab[45]
+#define __pyx_kp_u_ss_session_get_key_default_ss_se __pyx_string_tab[46]
+#define __pyx_kp_u_ss_session_init __pyx_string_tab[47]
+#define __pyx_kp_u_ss_session_key_ss_session_key __pyx_string_tab[48]
+#define __pyx_kp_u_ss_session_key_v_ss_session_key __pyx_string_tab[49]
+#define __pyx_kp_u_ss_session_key_value __pyx_string_tab[50]
+#define __pyx_kp_u_ss_session_keys __pyx_string_tab[51]
+#define __pyx_kp_u_ss_session_keys_2 __pyx_string_tab[52]
+#define __pyx_kp_u_ss_store __pyx_string_tab[53]
+#define __pyx_kp_u_ss_store_get_key_default __pyx_string_tab[54]
+#define __pyx_kp_u_ss_store_init __pyx_string_tab[55]
+#define __pyx_kp_u_ss_store_key_ss_store_key __pyx_string_tab[56]
+#define __pyx_kp_u_ss_store_key_v_ss_store_get_key __pyx_string_tab[57]
+#define __pyx_kp_u_ss_store_key_v_ss_store_key_v __pyx_string_tab[58]
+#define __pyx_kp_u_ss_store_setItem_getItem __pyx_string_tab[59]
+#define __pyx_kp_u_this_is_module_session_py __pyx_string_tab[60]
+#define __pyx_n_u_APP_VARS_SCHEMA __pyx_string_tab[61]
+#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[62]
+#define __pyx_n_u_SESSION_MISUSE_ATTRS __pyx_string_tab[63]
+#define __pyx_n_u_SESSION_SCHEMA __pyx_string_tab[64]
+#define __pyx_n_u_STORE_SCHEMA __pyx_string_tab[65]
+#define __pyx_n_u__11 __pyx_string_tab[66]
+#define __pyx_n_u__13 __pyx_string_tab[67]
+#define __pyx_n_u__14 __pyx_string_tab[68]
+#define __pyx_n_u__15 __pyx_string_tab[69]
+#define __pyx_n_u__16 __pyx_string_tab[70]
+#define __pyx_n_u__17 __pyx_string_tab[71]
+#define __pyx_n_u__18 __pyx_string_tab[72]
+#define __pyx_n_u__19 __pyx_string_tab[73]
+#define __pyx_n_u__20 __pyx_string_tab[74]
+#define __pyx_n_u__21 __pyx_string_tab[75]
+#define __pyx_n_u__22 __pyx_string_tab[76]
+#define __pyx_n_u__24 __pyx_string_tab[77]
+#define __pyx_n_u__4 __pyx_string_tab[78]
+#define __pyx_n_u__5 __pyx_string_tab[79]
+#define __pyx_n_u__6 __pyx_string_tab[80]
+#define __pyx_n_u__7 __pyx_string_tab[81]
+#define __pyx_n_u__8 __pyx_string_tab[82]
+#define __pyx_n_u__9 __pyx_string_tab[83]
+#define __pyx_n_u_add __pyx_string_tab[84]
+#define __pyx_n_u_anti_patterns __pyx_string_tab[85]
+#define __pyx_n_u_api __pyx_string_tab[86]
+#define __pyx_n_u_app __pyx_string_tab[87]
+#define __pyx_n_u_app_vars __pyx_string_tab[88]
+#define __pyx_n_u_app_vars___getattr __pyx_string_tab[89]
+#define __pyx_n_u_app_vars___getitem __pyx_string_tab[90]
+#define __pyx_n_u_app_vars___init __pyx_string_tab[91]
+#define __pyx_n_u_app_vars___setattr __pyx_string_tab[92]
+#define __pyx_n_u_app_vars___setitem __pyx_string_tab[93]
+#define __pyx_n_u_app_vars__ensure_client_data __pyx_string_tab[94]
+#define __pyx_n_u_app_vars_get __pyx_string_tab[95]
+#define __pyx_n_u_app_vars_getclientid __pyx_string_tab[96]
+#define __pyx_n_u_app_vars_init __pyx_string_tab[97]
+#define __pyx_n_u_app_vars_keys __pyx_string_tab[98]
+#define __pyx_n_u_app_vars_update __pyx_string_tab[99]
+#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[100]
+#define __pyx_n_u_base __pyx_string_tab[101]
+#define __pyx_n_u_category __pyx_string_tab[102]
+#define __pyx_n_u_class_getitem __pyx_string_tab[103]
+#define __pyx_n_u_clear __pyx_string_tab[104]
+#define __pyx_n_u_clientid __pyx_string_tab[105]
+#define __pyx_n_u_cline_in_traceback __pyx_string_tab[106]
+#define __pyx_n_u_ctx_clientid __pyx_string_tab[107]
+#define __pyx_n_u_data __pyx_string_tab[108]
+#define __pyx_n_u_data_2 __pyx_string_tab[109]
+#define __pyx_n_u_default __pyx_string_tab[110]
+#define __pyx_n_u_defaults __pyx_string_tab[111]
+#define __pyx_n_u_doc __pyx_string_tab[112]
+#define __pyx_n_u_ensure_client_data __pyx_string_tab[113]
+#define __pyx_n_u_existing __pyx_string_tab[114]
+#define __pyx_n_u_fix __pyx_string_tab[115]
+#define __pyx_n_u_func __pyx_string_tab[116]
+#define __pyx_n_u_get __pyx_string_tab[117]
+#define __pyx_n_u_getItem __pyx_string_tab[118]
+#define __pyx_n_u_get_context_var __pyx_string_tab[119]
+#define __pyx_n_u_get_session_state __pyx_string_tab[120]
+#define __pyx_n_u_getattr __pyx_string_tab[121]
+#define __pyx_n_u_getattribute __pyx_string_tab[122]
+#define __pyx_n_u_getclientid __pyx_string_tab[123]
+#define __pyx_n_u_getitem __pyx_string_tab[124]
+#define __pyx_n_u_hint __pyx_string_tab[125]
+#define __pyx_n_u_identity __pyx_string_tab[126]
+#define __pyx_n_u_init __pyx_string_tab[127]
+#define __pyx_n_u_init_2 __pyx_string_tab[128]
+#define __pyx_n_u_init_vars __pyx_string_tab[129]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[130]
+#define __pyx_n_u_items __pyx_string_tab[131]
+#define __pyx_n_u_key __pyx_string_tab[132]
+#define __pyx_n_u_keys __pyx_string_tab[133]
+#define __pyx_n_u_kwargs __pyx_string_tab[134]
+#define __pyx_n_u_length __pyx_string_tab[135]
+#define __pyx_n_u_lifetime __pyx_string_tab[136]
+#define __pyx_n_u_main __pyx_string_tab[137]
+#define __pyx_n_u_metaclass __pyx_string_tab[138]
+#define __pyx_n_u_module __pyx_string_tab[139]
+#define __pyx_n_u_myprint __pyx_string_tab[140]
+#define __pyx_n_u_mysession_state __pyx_string_tab[141]
+#define __pyx_n_u_mysession_state___getattr __pyx_string_tab[142]
+#define __pyx_n_u_mysession_state___getitem __pyx_string_tab[143]
+#define __pyx_n_u_mysession_state___init __pyx_string_tab[144]
+#define __pyx_n_u_mysession_state___setattr __pyx_string_tab[145]
+#define __pyx_n_u_mysession_state___setitem __pyx_string_tab[146]
+#define __pyx_n_u_mysession_state__session_state __pyx_string_tab[147]
+#define __pyx_n_u_mysession_state_add __pyx_string_tab[148]
+#define __pyx_n_u_mysession_state_get __pyx_string_tab[149]
+#define __pyx_n_u_mysession_state_get_session_stat __pyx_string_tab[150]
+#define __pyx_n_u_mysession_state_getclientid __pyx_string_tab[151]
+#define __pyx_n_u_mysession_state_init __pyx_string_tab[152]
+#define __pyx_n_u_mysession_state_keys __pyx_string_tab[153]
+#define __pyx_n_u_name __pyx_string_tab[154]
+#define __pyx_n_u_name_2 __pyx_string_tab[155]
+#define __pyx_n_u_new_socket __pyx_string_tab[156]
+#define __pyx_n_u_not_a __pyx_string_tab[157]
+#define __pyx_n_u_owner __pyx_string_tab[158]
+#define __pyx_n_u_page_vars __pyx_string_tab[159]
+#define __pyx_n_u_page_vars___getattr __pyx_string_tab[160]
+#define __pyx_n_u_page_vars___getitem __pyx_string_tab[161]
+#define __pyx_n_u_page_vars___init __pyx_string_tab[162]
+#define __pyx_n_u_page_vars___setattr __pyx_string_tab[163]
+#define __pyx_n_u_page_vars___setitem __pyx_string_tab[164]
+#define __pyx_n_u_page_vars__data __pyx_string_tab[165]
+#define __pyx_n_u_page_vars_get __pyx_string_tab[166]
+#define __pyx_n_u_page_vars_getclientid __pyx_string_tab[167]
+#define __pyx_n_u_page_vars_init __pyx_string_tab[168]
+#define __pyx_n_u_page_vars_keys __pyx_string_tab[169]
+#define __pyx_n_u_pop __pyx_string_tab[170]
+#define __pyx_n_u_prepare __pyx_string_tab[171]
+#define __pyx_n_u_qualname __pyx_string_tab[172]
+#define __pyx_n_u_related __pyx_string_tab[173]
+#define __pyx_n_u_removeItem __pyx_string_tab[174]
+#define __pyx_n_u_self __pyx_string_tab[175]
+#define __pyx_n_u_session __pyx_string_tab[176]
+#define __pyx_n_u_session_state_instance __pyx_string_tab[177]
+#define __pyx_n_u_setItem __pyx_string_tab[178]
+#define __pyx_n_u_set_name __pyx_string_tab[179]
+#define __pyx_n_u_setattr __pyx_string_tab[180]
+#define __pyx_n_u_setdefault __pyx_string_tab[181]
+#define __pyx_n_u_setitem __pyx_string_tab[182]
+#define __pyx_n_u_simplestart_ss_core_session __pyx_string_tab[183]
+#define __pyx_n_u_socket __pyx_string_tab[184]
+#define __pyx_n_u_ss_core_print __pyx_string_tab[185]
+#define __pyx_n_u_ss_modules_errors __pyx_string_tab[186]
+#define __pyx_n_u_startswith __pyx_string_tab[187]
+#define __pyx_n_u_state __pyx_string_tab[188]
+#define __pyx_n_u_store __pyx_string_tab[189]
+#define __pyx_n_u_super __pyx_string_tab[190]
+#define __pyx_n_u_test __pyx_string_tab[191]
+#define __pyx_n_u_update __pyx_string_tab[192]
+#define __pyx_n_u_uuid __pyx_string_tab[193]
+#define __pyx_n_u_value __pyx_string_tab[194]
+#define __pyx_n_u_values __pyx_string_tab[195]
+#define __pyx_n_u_visible __pyx_string_tab[196]
+#define __pyx_n_u_warn __pyx_string_tab[197]
+#define __pyx_n_u_warn_stateobj_misuse __pyx_string_tab[198]
+#define __pyx_n_u_why __pyx_string_tab[199]
+#define __pyx_n_u_wrong __pyx_string_tab[200]
+#define __pyx_kp_b_iso88591_AQ_q_a_AWCq_A_a_nAS_B_qPQ __pyx_string_tab[201]
+#define __pyx_kp_b_iso88591_A_1_9Cq_1_q __pyx_string_tab[202]
+#define __pyx_kp_b_iso88591_A_1_9Cwa __pyx_string_tab[203]
+#define __pyx_kp_b_iso88591_A_4_1_4_D_9G1_vT_a_1_a __pyx_string_tab[204]
+#define __pyx_kp_b_iso88591_A_4_1_5_1A_Qj_t_q __pyx_string_tab[205]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_1HA __pyx_string_tab[206]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_1_9G4q_1_5_t7_1_q_t7_9 __pyx_string_tab[207]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_1_t __pyx_string_tab[208]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_1_t_1 __pyx_string_tab[209]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_4z_QfA_t_q_5_5_5_q_1_t __pyx_string_tab[210]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_4z_a_t_q_t5_j __pyx_string_tab[211]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_81_t_q_5_q __pyx_string_tab[212]
+#define __pyx_kp_b_iso88591_A_4_1_9Cq_9G4q_q_A_G1IQha __pyx_string_tab[213]
+#define __pyx_kp_b_iso88591_A_4_1_q_a_AV1 __pyx_string_tab[214]
+#define __pyx_kp_b_iso88591_A_4_1_q_a_AV1_2 __pyx_string_tab[215]
+#define __pyx_kp_b_iso88591_A_4_1_t7_9E __pyx_string_tab[216]
+#define __pyx_kp_b_iso88591_A_4_1_t_q __pyx_string_tab[217]
+#define __pyx_kp_b_iso88591_A_9Cq_1_9G4q_a_1_Yd_F_F_9AWA_t6 __pyx_string_tab[218]
+#define __pyx_kp_b_iso88591_A_A __pyx_string_tab[219]
+#define __pyx_kp_b_iso88591_A_E_a_AU __pyx_string_tab[220]
+#define __pyx_kp_b_iso88591_A_Ja __pyx_string_tab[221]
+#define __pyx_kp_b_iso88591_A_JgQa __pyx_string_tab[222]
+#define __pyx_kp_b_iso88591_A_L_E_6_AU __pyx_string_tab[223]
+#define __pyx_kp_b_iso88591_A_M_IQ __pyx_string_tab[224]
+#define __pyx_kp_b_iso88591_A_Qk_t_q __pyx_string_tab[225]
+#define __pyx_kp_b_iso88591_A_Ql_t_q __pyx_string_tab[226]
+#define __pyx_kp_b_iso88591_q_4_1_9Cq_4z_Qe1_t_q_5_1_1_t4q __pyx_string_tab[227]
+#define __pyx_kp_b_iso88591_q_4_1_9Cr_IWD_1_t7_9D_a __pyx_string_tab[228]
+#define __pyx_kp_b_iso88591_q_4_1_9Cr_IWD_1_t_auA __pyx_string_tab[229]
 #define __pyx_int_0 __pyx_number_tab[0]
 /* #### Code section: module_state_clear ### */
 #if CYTHON_USE_MODULE_STATE
@@ -2745,7 +2751,7 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   #endif
   for (int i=0; i<1; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
   for (int i=0; i<32; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<224; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<230; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<1; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* CommonTypesMetaclass.module_state_clear */
@@ -2771,7 +2777,7 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_unicode);
   for (int i=0; i<1; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
   for (int i=0; i<32; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<224; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<230; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<1; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* CommonTypesMetaclass.module_state_traverse */
@@ -3108,7 +3114,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session__warn_stateobj_misuse(
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":66
+/* "simplestart/ss_core/session.py":67
  *      SESSION_SCHEMA
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -3155,32 +3161,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 66, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 67, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 66, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 67, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 66, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 67, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 66, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 67, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 66, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 67, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 66, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 67, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3210,19 +3216,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state___in
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "simplestart/ss_core/session.py":67
+  /* "simplestart/ss_core/session.py":68
  *     """
  *     def __init__(self):
  *         self.__session_state_data = {}             # <<<<<<<<<<<<<<
  * 
  *     def getclientid(self):
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 67, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state, __pyx_t_1) < (0)) __PYX_ERR(0, 67, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state, __pyx_t_1) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":66
+  /* "simplestart/ss_core/session.py":67
  *      SESSION_SCHEMA
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -3243,7 +3249,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state___in
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":69
+/* "simplestart/ss_core/session.py":70
  *         self.__session_state_data = {}
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
@@ -3291,32 +3297,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 69, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 70, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 69, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 70, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "getclientid", 0) < (0)) __PYX_ERR(0, 69, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "getclientid", 0) < (0)) __PYX_ERR(0, 70, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, i); __PYX_ERR(0, 69, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, i); __PYX_ERR(0, 70, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 69, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 70, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 69, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 70, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3352,7 +3358,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getclientid", 0);
 
-  /* "simplestart/ss_core/session.py":76
+  /* "simplestart/ss_core/session.py":77
  *             ID
  *         """
  *         clientid = get_context_var(ctx_clientid)             # <<<<<<<<<<<<<<
@@ -3360,9 +3366,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
  *             return 0
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_context_var); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 76, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_context_var); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 77, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_ctx_clientid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 76, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_ctx_clientid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 77, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -3382,23 +3388,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 76, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 77, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":77
+  /* "simplestart/ss_core/session.py":78
  *         """
  *         clientid = get_context_var(ctx_clientid)
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return 0
  * 
 */
-  __pyx_t_6 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 77, __pyx_L1_error)
+  __pyx_t_6 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 78, __pyx_L1_error)
   if (__pyx_t_6) {
 
-    /* "simplestart/ss_core/session.py":78
+    /* "simplestart/ss_core/session.py":79
  *         clientid = get_context_var(ctx_clientid)
  *         if clientid == 0:
  *             return 0             # <<<<<<<<<<<<<<
@@ -3410,7 +3416,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
     __pyx_r = __pyx_mstate_global->__pyx_int_0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":77
+    /* "simplestart/ss_core/session.py":78
  *         """
  *         clientid = get_context_var(ctx_clientid)
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -3419,7 +3425,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
 */
   }
 
-  /* "simplestart/ss_core/session.py":80
+  /* "simplestart/ss_core/session.py":81
  *             return 0
  * 
  *         return clientid             # <<<<<<<<<<<<<<
@@ -3431,7 +3437,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
   __pyx_r = __pyx_v_clientid;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":69
+  /* "simplestart/ss_core/session.py":70
  *         self.__session_state_data = {}
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
@@ -3454,12 +3460,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_2get
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":83
+/* "simplestart/ss_core/session.py":84
  * 
  *     # serversocket
  *     def add(self, session_state_instance):             # <<<<<<<<<<<<<<
  *         """
- *          clientid  socket
+ * 
 */
 
 /* Python wrapper */
@@ -3470,7 +3476,7 @@ PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-PyDoc_STRVAR(__pyx_doc_11simplestart_7ss_core_7session_15mysession_state_4add, "\n        \346\267\273\345\212\240\344\274\232\350\257\235\347\212\266\346\200\201\345\256\236\344\276\213\357\274\210\345\271\202\347\255\211\357\274\232\345\220\214\344\270\200 clientid \351\207\215\345\244\215\350\277\236\346\216\245\346\227\266\350\246\206\347\233\226\357\274\214\347\241\256\344\277\235 socket \347\255\211\345\274\225\347\224\250\345\247\213\347\273\210\346\234\200\346\226\260\357\274\211\n        \n        Args:\n            session_state_instance: \344\274\232\350\257\235\347\212\266\346\200\201\345\256\236\344\276\213\n        ");
+PyDoc_STRVAR(__pyx_doc_11simplestart_7ss_core_7session_15mysession_state_4add, "\n        \346\267\273\345\212\240\344\274\232\350\257\235\347\212\266\346\200\201\345\256\236\344\276\213\343\200\202\n\n        \345\220\214\344\270\200 clientid \351\207\215\345\244\215\350\277\236\346\216\245\357\274\210\346\265\217\350\247\210\345\231\250\345\210\267\346\226\260 / SPA \346\225\264\351\241\265\351\207\215\345\273\272\345\220\216\347\232\204 websocket \351\207\215\350\277\236\357\274\211\n        \346\227\266\344\277\235\347\225\231\345\267\262\346\234\211\347\224\250\346\210\267\346\225\260\346\215\256\357\274\214\345\217\252\346\212\212\350\277\220\350\241\214\346\227\266\345\274\225\347\224\250 socket \345\210\267\346\226\260\344\270\272\346\234\200\346\226\260\350\277\236\346\216\245\357\274\233\344\273\205\345\275\223\350\257\245\n        clientid \351\246\226\346\254\241\350\277\236\346\216\245\357\274\210\346\234\215\345\212\241\345\231\250\351\207\215\345\220\257\345\220\216\350\277\236\346\216\245\346\261\240\344\270\272\347\251\272\357\274\214\346\210\226\345\205\250\346\226\260\346\265\217\350\247\210\345\231\250\357\274\211\346\211\215\344\275\277\347\224\250\n        \345\205\250\346\226\260\347\232\204 initial_state\343\200\202\344\274\232\350\257\235\347\224\237\345\221\275\345\221\250\346\234\237\345\233\240\346\255\244\344\270\216\345\211\215\347\253\257\347\233\264\350\247\211\344\270\200\350\207\264\357\274\232\345\210\267\346\226\260/\351\207\215\345\273\272\n        \346\270\262\346\237\223\345\261\202\344\270\215\346\270\205\346\225\260\346\215\256\357\274\214\346\234\215\345\212\241\345\231\250\351\207\215\345\220\257\346\211\215\346\270\205\347\251\272\357\274\210\350\247\201 SESSION_SCHEMA \347\232\204 lifetime\357\274\211\343\200\202\n\n        Args:\n            session_state_instance: \344\274\232\350\257\235\347\212\266\346\200\201\345\256\236\344\276\213\n        ");
 static PyMethodDef __pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_5add = {"add", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_11simplestart_7ss_core_7session_15mysession_state_5add, __Pyx_METH_FASTCALL|METH_KEYWORDS, __pyx_doc_11simplestart_7ss_core_7session_15mysession_state_4add};
 static PyObject *__pyx_pw_11simplestart_7ss_core_7session_15mysession_state_5add(PyObject *__pyx_self, 
 #if CYTHON_METH_FASTCALL
@@ -3503,39 +3509,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_session_state_instance,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 83, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 84, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 83, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 84, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 83, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 84, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add", 0) < (0)) __PYX_ERR(0, 83, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add", 0) < (0)) __PYX_ERR(0, 84, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, i); __PYX_ERR(0, 83, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, i); __PYX_ERR(0, 84, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 83, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 84, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 83, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 84, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_session_state_instance = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 83, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 84, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3558,22 +3564,26 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 
 static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_4add(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_session_state_instance) {
   PyObject *__pyx_v_clientid = NULL;
+  PyObject *__pyx_v_existing = NULL;
+  PyObject *__pyx_v_new_socket = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
   PyObject *__pyx_t_2 = NULL;
   size_t __pyx_t_3;
+  PyObject *__pyx_t_4 = NULL;
+  int __pyx_t_5;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("add", 0);
 
-  /* "simplestart/ss_core/session.py":90
+  /* "simplestart/ss_core/session.py":97
  *             session_state_instance:
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
- *         self.__session_state_data[clientid] = session_state_instance
- * 
+ *         existing = self.__session_state_data.get(clientid)
+ *         if existing is not None:
 */
   __pyx_t_2 = __pyx_v_self;
   __Pyx_INCREF(__pyx_t_2);
@@ -3582,30 +3592,137 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_4add
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 90, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":91
+  /* "simplestart/ss_core/session.py":98
  *         """
  *         clientid = self.getclientid()
+ *         existing = self.__session_state_data.get(clientid)             # <<<<<<<<<<<<<<
+ *         if existing is not None:
+ *             new_socket = session_state_instance.state.get("socket")
+*/
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 98, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_4);
+  __pyx_t_2 = __pyx_t_4;
+  __Pyx_INCREF(__pyx_t_2);
+  __pyx_t_3 = 0;
+  {
+    PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_clientid};
+    __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 98, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+  }
+  __pyx_v_existing = __pyx_t_1;
+  __pyx_t_1 = 0;
+
+  /* "simplestart/ss_core/session.py":99
+ *         clientid = self.getclientid()
+ *         existing = self.__session_state_data.get(clientid)
+ *         if existing is not None:             # <<<<<<<<<<<<<<
+ *             new_socket = session_state_instance.state.get("socket")
+ *             if new_socket is not None:
+*/
+  __pyx_t_5 = (__pyx_v_existing != Py_None);
+  if (__pyx_t_5) {
+
+    /* "simplestart/ss_core/session.py":100
+ *         existing = self.__session_state_data.get(clientid)
+ *         if existing is not None:
+ *             new_socket = session_state_instance.state.get("socket")             # <<<<<<<<<<<<<<
+ *             if new_socket is not None:
+ *                 #  dict StreamsyncState.__setitem__
+*/
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_session_state_instance, __pyx_mstate_global->__pyx_n_u_state); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 100, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __pyx_t_4 = __pyx_t_2;
+    __Pyx_INCREF(__pyx_t_4);
+    __pyx_t_3 = 0;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_n_u_socket};
+      __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 100, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __pyx_v_new_socket = __pyx_t_1;
+    __pyx_t_1 = 0;
+
+    /* "simplestart/ss_core/session.py":101
+ *         if existing is not None:
+ *             new_socket = session_state_instance.state.get("socket")
+ *             if new_socket is not None:             # <<<<<<<<<<<<<<
+ *                 #  dict StreamsyncState.__setitem__
+ *                 # "socket"  mutated shallow-copy
+*/
+    __pyx_t_5 = (__pyx_v_new_socket != Py_None);
+    if (__pyx_t_5) {
+
+      /* "simplestart/ss_core/session.py":104
+ *                 #  dict StreamsyncState.__setitem__
+ *                 # "socket"  mutated shallow-copy
+ *                 existing.state["socket"] = new_socket             # <<<<<<<<<<<<<<
+ *             return
+ *         self.__session_state_data[clientid] = session_state_instance
+*/
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_existing, __pyx_mstate_global->__pyx_n_u_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 104, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_socket, __pyx_v_new_socket) < 0))) __PYX_ERR(0, 104, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+      /* "simplestart/ss_core/session.py":101
+ *         if existing is not None:
+ *             new_socket = session_state_instance.state.get("socket")
+ *             if new_socket is not None:             # <<<<<<<<<<<<<<
+ *                 #  dict StreamsyncState.__setitem__
+ *                 # "socket"  mutated shallow-copy
+*/
+    }
+
+    /* "simplestart/ss_core/session.py":105
+ *                 # "socket"  mutated shallow-copy
+ *                 existing.state["socket"] = new_socket
+ *             return             # <<<<<<<<<<<<<<
+ *         self.__session_state_data[clientid] = session_state_instance
+ * 
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_r = Py_None; __Pyx_INCREF(Py_None);
+    goto __pyx_L0;
+
+    /* "simplestart/ss_core/session.py":99
+ *         clientid = self.getclientid()
+ *         existing = self.__session_state_data.get(clientid)
+ *         if existing is not None:             # <<<<<<<<<<<<<<
+ *             new_socket = session_state_instance.state.get("socket")
+ *             if new_socket is not None:
+*/
+  }
+
+  /* "simplestart/ss_core/session.py":106
+ *                 existing.state["socket"] = new_socket
+ *             return
  *         self.__session_state_data[clientid] = session_state_instance             # <<<<<<<<<<<<<<
  * 
  *     #
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 91, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 106, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_v_clientid, __pyx_v_session_state_instance) < 0))) __PYX_ERR(0, 91, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_v_clientid, __pyx_v_session_state_instance) < 0))) __PYX_ERR(0, 106, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":83
+  /* "simplestart/ss_core/session.py":84
  * 
  *     # serversocket
  *     def add(self, session_state_instance):             # <<<<<<<<<<<<<<
  *         """
- *          clientid  socket
+ * 
 */
 
   /* function exit code */
@@ -3614,16 +3731,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_4add
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
   __Pyx_XDECREF(__pyx_t_2);
+  __Pyx_XDECREF(__pyx_t_4);
   __Pyx_AddTraceback("simplestart.ss_core.session.mysession_state.add", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF(__pyx_v_clientid);
+  __Pyx_XDECREF(__pyx_v_existing);
+  __Pyx_XDECREF(__pyx_v_new_socket);
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":94
+/* "simplestart/ss_core/session.py":109
  * 
  *     #
  *     def get_session_state(self):             # <<<<<<<<<<<<<<
@@ -3671,32 +3791,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 94, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 109, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 94, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 109, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_session_state", 0) < (0)) __PYX_ERR(0, 94, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_session_state", 0) < (0)) __PYX_ERR(0, 109, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_session_state", 1, 1, 1, i); __PYX_ERR(0, 94, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_session_state", 1, 1, 1, i); __PYX_ERR(0, 109, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 94, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 109, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get_session_state", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 94, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get_session_state", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 109, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3730,7 +3850,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_6get
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get_session_state", 0);
 
-  /* "simplestart/ss_core/session.py":101
+  /* "simplestart/ss_core/session.py":116
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -3744,23 +3864,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_6get
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 101, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 116, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":102
+  /* "simplestart/ss_core/session.py":117
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return None
  *         return self.__session_state_data[clientid]
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 102, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":103
+    /* "simplestart/ss_core/session.py":118
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return None             # <<<<<<<<<<<<<<
@@ -3771,7 +3891,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_6get
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":102
+    /* "simplestart/ss_core/session.py":117
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -3780,7 +3900,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_6get
 */
   }
 
-  /* "simplestart/ss_core/session.py":104
+  /* "simplestart/ss_core/session.py":119
  *         if clientid == 0:
  *             return None
  *         return self.__session_state_data[clientid]             # <<<<<<<<<<<<<<
@@ -3788,16 +3908,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_6get
  *     def __getitem__(self, name):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 104, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 104, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":94
+  /* "simplestart/ss_core/session.py":109
  * 
  *     #
  *     def get_session_state(self):             # <<<<<<<<<<<<<<
@@ -3818,7 +3938,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_6get
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":106
+/* "simplestart/ss_core/session.py":121
  *         return self.__session_state_data[clientid]
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
@@ -3867,39 +3987,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 106, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 121, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 106, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 121, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 106, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 121, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getitem__", 0) < (0)) __PYX_ERR(0, 106, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getitem__", 0) < (0)) __PYX_ERR(0, 121, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, i); __PYX_ERR(0, 106, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, i); __PYX_ERR(0, 121, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 106, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 121, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 106, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 121, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 106, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 121, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3933,7 +4053,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_8__g
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getitem__", 0);
 
-  /* "simplestart/ss_core/session.py":116
+  /* "simplestart/ss_core/session.py":131
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -3947,23 +4067,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_8__g
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 116, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 131, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":117
+  /* "simplestart/ss_core/session.py":132
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return None
  * 
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 132, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":118
+    /* "simplestart/ss_core/session.py":133
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return None             # <<<<<<<<<<<<<<
@@ -3974,7 +4094,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_8__g
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":117
+    /* "simplestart/ss_core/session.py":132
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -3983,7 +4103,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_8__g
 */
   }
 
-  /* "simplestart/ss_core/session.py":120
+  /* "simplestart/ss_core/session.py":135
  *             return None
  * 
  *         return self.__session_state_data[clientid][name]             # <<<<<<<<<<<<<<
@@ -3991,19 +4111,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_8__g
  *     def __setitem__(self, name, value):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 120, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 135, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 120, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 135, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 120, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 135, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":106
+  /* "simplestart/ss_core/session.py":121
  *         return self.__session_state_data[clientid]
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
@@ -4024,7 +4144,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_8__g
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":122
+/* "simplestart/ss_core/session.py":137
  *         return self.__session_state_data[clientid][name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
@@ -4074,38 +4194,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 122, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 137, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 122, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 137, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 122, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 137, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 122, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 137, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setitem__", 0) < (0)) __PYX_ERR(0, 122, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setitem__", 0) < (0)) __PYX_ERR(0, 137, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, i); __PYX_ERR(0, 122, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, i); __PYX_ERR(0, 137, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 122, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 137, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 122, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 137, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 122, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 137, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
@@ -4113,7 +4233,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 122, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 137, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4147,7 +4267,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_10__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__setitem__", 0);
 
-  /* "simplestart/ss_core/session.py":130
+  /* "simplestart/ss_core/session.py":145
  *             value:
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -4161,23 +4281,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_10__
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 130, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 145, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":131
+  /* "simplestart/ss_core/session.py":146
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return
  * 
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 131, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 146, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":132
+    /* "simplestart/ss_core/session.py":147
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return             # <<<<<<<<<<<<<<
@@ -4188,7 +4308,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_10__
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":131
+    /* "simplestart/ss_core/session.py":146
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -4197,22 +4317,22 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_10__
 */
   }
 
-  /* "simplestart/ss_core/session.py":134
+  /* "simplestart/ss_core/session.py":149
  *             return
  * 
  *         self.__session_state_data[clientid][name] = value             # <<<<<<<<<<<<<<
  * 
  *     #
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 134, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 149, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 134, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 149, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 134, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 149, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":122
+  /* "simplestart/ss_core/session.py":137
  *         return self.__session_state_data[clientid][name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
@@ -4235,7 +4355,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_10__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":137
+/* "simplestart/ss_core/session.py":152
  * 
  *     #
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -4284,39 +4404,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 137, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 152, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 137, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 137, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 137, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 152, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 137, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 152, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 137, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 152, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 137, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 152, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 137, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 152, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4349,7 +4469,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_12__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getattr__", 0);
 
-  /* "simplestart/ss_core/session.py":147
+  /* "simplestart/ss_core/session.py":162
  * 
  *         """
  *         _warn_stateobj_misuse("session", name)             # <<<<<<<<<<<<<<
@@ -4357,7 +4477,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_12__
  * 
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_warn_stateobj_misuse); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 147, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_warn_stateobj_misuse); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 162, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -4376,12 +4496,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_12__
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 147, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 162, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":148
+  /* "simplestart/ss_core/session.py":163
  *         """
  *         _warn_stateobj_misuse("session", name)
  *         return self.__getitem__(name)             # <<<<<<<<<<<<<<
@@ -4396,14 +4516,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_12__
     PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_v_name};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getitem, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 148, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 163, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":137
+  /* "simplestart/ss_core/session.py":152
  * 
  *     #
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -4424,7 +4544,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_12__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":150
+/* "simplestart/ss_core/session.py":165
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
@@ -4474,38 +4594,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 150, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 165, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 150, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 165, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 150, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 165, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 150, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 165, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setattr__", 0) < (0)) __PYX_ERR(0, 150, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setattr__", 0) < (0)) __PYX_ERR(0, 165, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, i); __PYX_ERR(0, 150, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, i); __PYX_ERR(0, 165, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 150, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 165, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 150, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 165, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 150, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 165, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
@@ -4513,7 +4633,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 150, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 165, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4549,7 +4669,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__setattr__", 0);
 
-  /* "simplestart/ss_core/session.py":158
+  /* "simplestart/ss_core/session.py":173
  *             value:
  *         """
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -4563,14 +4683,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u__4};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 158, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 173, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 158, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 173, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":160
+    /* "simplestart/ss_core/session.py":175
  *         if name.startswith('_'):
  *             #
  *             super().__setattr__(name, value)             # <<<<<<<<<<<<<<
@@ -4579,7 +4699,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
 */
     __pyx_t_6 = NULL;
     __pyx_t_7 = __Pyx_CyFunction_GetClassObj(__pyx_self);
-    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 160, __pyx_L1_error) }
+    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 175, __pyx_L1_error) }
     __Pyx_INCREF(__pyx_t_7);
     __pyx_t_3 = 1;
     {
@@ -4587,7 +4707,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
       __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_super, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 160, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 175, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     __pyx_t_2 = __pyx_t_5;
@@ -4598,12 +4718,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setattr, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 160, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 175, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/session.py":158
+    /* "simplestart/ss_core/session.py":173
  *             value:
  *         """
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -4613,7 +4733,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
     goto __pyx_L3;
   }
 
-  /* "simplestart/ss_core/session.py":163
+  /* "simplestart/ss_core/session.py":178
  *         else:
  *             #  __setitem__
  *             self.__setitem__(name, value)             # <<<<<<<<<<<<<<
@@ -4628,14 +4748,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
       PyObject *__pyx_callargs[3] = {__pyx_t_5, __pyx_v_name, __pyx_v_value};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setitem, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 163, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 178, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
   __pyx_L3:;
 
-  /* "simplestart/ss_core/session.py":150
+  /* "simplestart/ss_core/session.py":165
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
@@ -4660,7 +4780,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_14__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":165
+/* "simplestart/ss_core/session.py":180
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
@@ -4710,41 +4830,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_key,&__pyx_mstate_global->__pyx_n_u_default,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 165, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 180, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 165, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 180, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 165, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 180, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 165, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 180, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 165, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 180, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 165, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 180, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 165, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 180, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 165, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 180, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 165, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 180, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -4756,7 +4876,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 165, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 180, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4793,7 +4913,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get", 0);
 
-  /* "simplestart/ss_core/session.py":176
+  /* "simplestart/ss_core/session.py":191
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -4807,34 +4927,34 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 176, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 191, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":177
+  /* "simplestart/ss_core/session.py":192
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0 or clientid not in self.__session_state_data:             # <<<<<<<<<<<<<<
  *             return default
  *         return self.__session_state_data[clientid].get(key, default)
 */
-  __pyx_t_5 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 177, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 192, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __pyx_t_4 = __pyx_t_5;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 177, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 192, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_5 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 177, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 192, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_4 = __pyx_t_5;
   __pyx_L4_bool_binop_done:;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":178
+    /* "simplestart/ss_core/session.py":193
  *         clientid = self.getclientid()
  *         if clientid == 0 or clientid not in self.__session_state_data:
  *             return default             # <<<<<<<<<<<<<<
@@ -4846,7 +4966,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
     __pyx_r = __pyx_v_default;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":177
+    /* "simplestart/ss_core/session.py":192
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0 or clientid not in self.__session_state_data:             # <<<<<<<<<<<<<<
@@ -4855,7 +4975,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
 */
   }
 
-  /* "simplestart/ss_core/session.py":179
+  /* "simplestart/ss_core/session.py":194
  *         if clientid == 0 or clientid not in self.__session_state_data:
  *             return default
  *         return self.__session_state_data[clientid].get(key, default)             # <<<<<<<<<<<<<<
@@ -4863,9 +4983,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
  *     def keys(self):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 179, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 194, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
-  __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_6, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 179, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_6, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 194, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   __pyx_t_2 = __pyx_t_7;
@@ -4876,14 +4996,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 179, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 194, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":165
+  /* "simplestart/ss_core/session.py":180
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
@@ -4906,7 +5026,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_16ge
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":181
+/* "simplestart/ss_core/session.py":196
  *         return self.__session_state_data[clientid].get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
@@ -4954,32 +5074,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 181, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 196, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 181, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 196, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "keys", 0) < (0)) __PYX_ERR(0, 181, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "keys", 0) < (0)) __PYX_ERR(0, 196, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, i); __PYX_ERR(0, 181, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, i); __PYX_ERR(0, 196, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 181, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 196, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 181, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 196, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5014,7 +5134,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_18ke
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("keys", 0);
 
-  /* "simplestart/ss_core/session.py":188
+  /* "simplestart/ss_core/session.py":203
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -5028,13 +5148,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_18ke
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 188, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 203, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":189
+  /* "simplestart/ss_core/session.py":204
  *         """
  *         clientid = self.getclientid()
  *         return self.__session_state_data[clientid].keys()             # <<<<<<<<<<<<<<
@@ -5042,9 +5162,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_18ke
  *     def init(self, init_vars):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 189, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_mysession_state__session_state); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 204, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_t_4, __pyx_v_clientid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 189, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_t_4, __pyx_v_clientid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 204, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __pyx_t_2 = __pyx_t_5;
@@ -5055,14 +5175,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_18ke
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_keys, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 189, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 204, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":181
+  /* "simplestart/ss_core/session.py":196
  *         return self.__session_state_data[clientid].get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
@@ -5085,7 +5205,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_18ke
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":191
+/* "simplestart/ss_core/session.py":206
  *         return self.__session_state_data[clientid].keys()
  * 
  *     def init(self, init_vars):             # <<<<<<<<<<<<<<
@@ -5134,39 +5254,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_init_vars,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 191, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 206, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 191, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 206, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 191, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 206, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "init", 0) < (0)) __PYX_ERR(0, 191, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "init", 0) < (0)) __PYX_ERR(0, 206, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, i); __PYX_ERR(0, 191, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, i); __PYX_ERR(0, 206, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 191, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 206, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 191, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 206, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_init_vars = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 191, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 206, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5205,7 +5325,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("init", 0);
 
-  /* "simplestart/ss_core/session.py":198
+  /* "simplestart/ss_core/session.py":213
  *             init_vars:
  *         """
  *         self.getclientid()             # <<<<<<<<<<<<<<
@@ -5219,12 +5339,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 198, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 213, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":199
+  /* "simplestart/ss_core/session.py":214
  *         """
  *         self.getclientid()
  *         for key, value in init_vars.items():             # <<<<<<<<<<<<<<
@@ -5234,9 +5354,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
   __pyx_t_4 = 0;
   if (unlikely(__pyx_v_init_vars == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-    __PYX_ERR(0, 199, __pyx_L1_error)
+    __PYX_ERR(0, 214, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_dict_iterator(__pyx_v_init_vars, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 199, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_dict_iterator(__pyx_v_init_vars, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 214, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_XDECREF(__pyx_t_1);
   __pyx_t_1 = __pyx_t_2;
@@ -5244,7 +5364,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
   while (1) {
     __pyx_t_8 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_5, &__pyx_t_4, &__pyx_t_2, &__pyx_t_7, NULL, __pyx_t_6);
     if (unlikely(__pyx_t_8 == 0)) break;
-    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 199, __pyx_L1_error)
+    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 214, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_XDECREF_SET(__pyx_v_key, __pyx_t_2);
@@ -5252,7 +5372,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
     __Pyx_XDECREF_SET(__pyx_v_value, __pyx_t_7);
     __pyx_t_7 = 0;
 
-    /* "simplestart/ss_core/session.py":200
+    /* "simplestart/ss_core/session.py":215
  *         self.getclientid()
  *         for key, value in init_vars.items():
  *             self.__setattr__(key, value)             # <<<<<<<<<<<<<<
@@ -5266,14 +5386,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
       PyObject *__pyx_callargs[3] = {__pyx_t_2, __pyx_v_key, __pyx_v_value};
       __pyx_t_7 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setattr, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 200, __pyx_L1_error)
+      if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 215, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
     }
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":191
+  /* "simplestart/ss_core/session.py":206
  *         return self.__session_state_data[clientid].keys()
  * 
  *     def init(self, init_vars):             # <<<<<<<<<<<<<<
@@ -5298,7 +5418,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_15mysession_state_20in
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":211
+/* "simplestart/ss_core/session.py":226
  *       localStorage STORE_SCHEMA
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -5345,32 +5465,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 211, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 226, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 211, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 226, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 211, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 226, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 211, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 226, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 211, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 226, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 211, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 226, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5400,19 +5520,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars___init__(CY
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "simplestart/ss_core/session.py":212
+  /* "simplestart/ss_core/session.py":227
  *     """
  *     def __init__(self):
  *         self.__data = {}             # <<<<<<<<<<<<<<
  * 
  *     def getclientid(self):
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 212, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 227, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data, __pyx_t_1) < (0)) __PYX_ERR(0, 212, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data, __pyx_t_1) < (0)) __PYX_ERR(0, 227, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":211
+  /* "simplestart/ss_core/session.py":226
  *       localStorage STORE_SCHEMA
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -5433,7 +5553,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars___init__(CY
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":214
+/* "simplestart/ss_core/session.py":229
  *         self.__data = {}
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
@@ -5481,32 +5601,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 214, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 229, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 214, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 229, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "getclientid", 0) < (0)) __PYX_ERR(0, 214, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "getclientid", 0) < (0)) __PYX_ERR(0, 229, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, i); __PYX_ERR(0, 214, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, i); __PYX_ERR(0, 229, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 214, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 229, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 214, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 229, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5542,7 +5662,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getclientid", 0);
 
-  /* "simplestart/ss_core/session.py":221
+  /* "simplestart/ss_core/session.py":236
  *             ID
  *         """
  *         clientid = get_context_var(ctx_clientid)             # <<<<<<<<<<<<<<
@@ -5550,9 +5670,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
  *             return 0
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_context_var); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 221, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_context_var); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 236, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_ctx_clientid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 221, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_ctx_clientid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 236, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -5572,23 +5692,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 221, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 236, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":222
+  /* "simplestart/ss_core/session.py":237
  *         """
  *         clientid = get_context_var(ctx_clientid)
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return 0
  * 
 */
-  __pyx_t_6 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 222, __pyx_L1_error)
+  __pyx_t_6 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 237, __pyx_L1_error)
   if (__pyx_t_6) {
 
-    /* "simplestart/ss_core/session.py":223
+    /* "simplestart/ss_core/session.py":238
  *         clientid = get_context_var(ctx_clientid)
  *         if clientid == 0:
  *             return 0             # <<<<<<<<<<<<<<
@@ -5600,7 +5720,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
     __pyx_r = __pyx_mstate_global->__pyx_int_0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":222
+    /* "simplestart/ss_core/session.py":237
  *         """
  *         clientid = get_context_var(ctx_clientid)
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -5609,7 +5729,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
 */
   }
 
-  /* "simplestart/ss_core/session.py":225
+  /* "simplestart/ss_core/session.py":240
  *             return 0
  * 
  *         return clientid             # <<<<<<<<<<<<<<
@@ -5621,7 +5741,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
   __pyx_r = __pyx_v_clientid;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":214
+  /* "simplestart/ss_core/session.py":229
  *         self.__data = {}
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
@@ -5644,7 +5764,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_2getclienti
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":227
+/* "simplestart/ss_core/session.py":242
  *         return clientid
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
@@ -5693,39 +5813,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 227, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 242, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 227, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 242, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 227, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 242, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getitem__", 0) < (0)) __PYX_ERR(0, 227, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getitem__", 0) < (0)) __PYX_ERR(0, 242, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, i); __PYX_ERR(0, 227, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, i); __PYX_ERR(0, 242, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 227, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 242, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 227, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 242, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 227, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 242, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5759,7 +5879,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getitem__", 0);
 
-  /* "simplestart/ss_core/session.py":237
+  /* "simplestart/ss_core/session.py":252
  *             None
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -5773,23 +5893,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 237, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 252, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":238
+  /* "simplestart/ss_core/session.py":253
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return None
  * 
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 238, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 253, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":239
+    /* "simplestart/ss_core/session.py":254
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return None             # <<<<<<<<<<<<<<
@@ -5800,7 +5920,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":238
+    /* "simplestart/ss_core/session.py":253
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -5809,20 +5929,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":241
+  /* "simplestart/ss_core/session.py":256
  *             return None
  * 
  *         if clientid not in self.__data:             # <<<<<<<<<<<<<<
  *             return None
  * 
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 241, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 256, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 241, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 256, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":242
+    /* "simplestart/ss_core/session.py":257
  * 
  *         if clientid not in self.__data:
  *             return None             # <<<<<<<<<<<<<<
@@ -5833,7 +5953,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":241
+    /* "simplestart/ss_core/session.py":256
  *             return None
  * 
  *         if clientid not in self.__data:             # <<<<<<<<<<<<<<
@@ -5842,38 +5962,38 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":244
+  /* "simplestart/ss_core/session.py":259
  *             return None
  * 
  *         if name not in self.__data[clientid]:             # <<<<<<<<<<<<<<
  *             self.__data[clientid][name] = None  #
  * 
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 244, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 259, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 244, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 259, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_name, __pyx_t_2, Py_NE)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 244, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_name, __pyx_t_2, Py_NE)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 259, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":245
+    /* "simplestart/ss_core/session.py":260
  * 
  *         if name not in self.__data[clientid]:
  *             self.__data[clientid][name] = None  #             # <<<<<<<<<<<<<<
  * 
  *         return self.__data[clientid][name]
 */
-    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 245, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 260, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_clientid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 245, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_clientid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 260, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_v_name, Py_None) < 0))) __PYX_ERR(0, 245, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_v_name, Py_None) < 0))) __PYX_ERR(0, 260, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/session.py":244
+    /* "simplestart/ss_core/session.py":259
  *             return None
  * 
  *         if name not in self.__data[clientid]:             # <<<<<<<<<<<<<<
@@ -5882,7 +6002,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":247
+  /* "simplestart/ss_core/session.py":262
  *             self.__data[clientid][name] = None  #
  * 
  *         return self.__data[clientid][name]             # <<<<<<<<<<<<<<
@@ -5890,19 +6010,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
  *     def __setitem__(self, name, value):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 247, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 262, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 247, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 262, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 247, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 262, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":227
+  /* "simplestart/ss_core/session.py":242
  *         return clientid
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
@@ -5923,7 +6043,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_4__getitem_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":249
+/* "simplestart/ss_core/session.py":264
  *         return self.__data[clientid][name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
@@ -5973,38 +6093,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 249, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 264, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 249, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 264, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 249, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 264, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 249, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 264, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setitem__", 0) < (0)) __PYX_ERR(0, 249, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setitem__", 0) < (0)) __PYX_ERR(0, 264, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, i); __PYX_ERR(0, 249, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, i); __PYX_ERR(0, 264, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 249, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 264, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 249, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 264, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 249, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 264, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
@@ -6012,7 +6132,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 249, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 264, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6046,7 +6166,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_6__setitem_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__setitem__", 0);
 
-  /* "simplestart/ss_core/session.py":257
+  /* "simplestart/ss_core/session.py":272
  *             value:
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -6060,23 +6180,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_6__setitem_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 257, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 272, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":258
+  /* "simplestart/ss_core/session.py":273
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return
  * 
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 258, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 273, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":259
+    /* "simplestart/ss_core/session.py":274
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return             # <<<<<<<<<<<<<<
@@ -6087,7 +6207,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_6__setitem_
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":258
+    /* "simplestart/ss_core/session.py":273
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -6096,35 +6216,35 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_6__setitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":261
+  /* "simplestart/ss_core/session.py":276
  *             return
  * 
  *         if clientid not in self.__data:             # <<<<<<<<<<<<<<
  *             self.__data[clientid] = {}
  * 
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 261, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 276, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 261, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 276, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":262
+    /* "simplestart/ss_core/session.py":277
  * 
  *         if clientid not in self.__data:
  *             self.__data[clientid] = {}             # <<<<<<<<<<<<<<
  * 
  *         self.__data[clientid][name] = value
 */
-    __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 262, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 277, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 262, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 277, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_v_clientid, __pyx_t_1) < 0))) __PYX_ERR(0, 262, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_v_clientid, __pyx_t_1) < 0))) __PYX_ERR(0, 277, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/session.py":261
+    /* "simplestart/ss_core/session.py":276
  *             return
  * 
  *         if clientid not in self.__data:             # <<<<<<<<<<<<<<
@@ -6133,22 +6253,22 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_6__setitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":264
+  /* "simplestart/ss_core/session.py":279
  *             self.__data[clientid] = {}
  * 
  *         self.__data[clientid][name] = value             # <<<<<<<<<<<<<<
  * 
  * 
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 264, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 279, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 264, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_clientid); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 279, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 264, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 279, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":249
+  /* "simplestart/ss_core/session.py":264
  *         return self.__data[clientid][name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
@@ -6171,7 +6291,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_6__setitem_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":268
+/* "simplestart/ss_core/session.py":283
  * 
  *     #
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -6220,39 +6340,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 268, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 283, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 268, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 283, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 268, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 283, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 268, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 283, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 268, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 283, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 268, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 283, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 268, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 283, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 268, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 283, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6285,7 +6405,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_8__getattr_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getattr__", 0);
 
-  /* "simplestart/ss_core/session.py":278
+  /* "simplestart/ss_core/session.py":293
  * 
  *         """
  *         _warn_stateobj_misuse("ss.store", name)             # <<<<<<<<<<<<<<
@@ -6293,7 +6413,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_8__getattr_
  * 
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_warn_stateobj_misuse); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 278, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_warn_stateobj_misuse); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 293, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -6312,12 +6432,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_8__getattr_
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 278, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 293, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":279
+  /* "simplestart/ss_core/session.py":294
  *         """
  *         _warn_stateobj_misuse("ss.store", name)
  *         return self.__getitem__(name)             # <<<<<<<<<<<<<<
@@ -6332,14 +6452,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_8__getattr_
     PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_v_name};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getitem, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 279, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 294, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":268
+  /* "simplestart/ss_core/session.py":283
  * 
  *     #
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -6360,7 +6480,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_8__getattr_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":281
+/* "simplestart/ss_core/session.py":296
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
@@ -6410,38 +6530,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 281, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 296, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 281, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 296, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 281, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 296, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 281, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 296, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setattr__", 0) < (0)) __PYX_ERR(0, 281, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setattr__", 0) < (0)) __PYX_ERR(0, 296, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, i); __PYX_ERR(0, 281, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, i); __PYX_ERR(0, 296, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 281, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 296, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 281, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 296, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 281, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 296, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
@@ -6449,7 +6569,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 281, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 296, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6485,7 +6605,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__setattr__", 0);
 
-  /* "simplestart/ss_core/session.py":289
+  /* "simplestart/ss_core/session.py":304
  *             value:
  *         """
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -6499,14 +6619,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u__4};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 289, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 304, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 289, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":291
+    /* "simplestart/ss_core/session.py":306
  *         if name.startswith('_'):
  *             #
  *             super().__setattr__(name, value)             # <<<<<<<<<<<<<<
@@ -6515,7 +6635,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
 */
     __pyx_t_6 = NULL;
     __pyx_t_7 = __Pyx_CyFunction_GetClassObj(__pyx_self);
-    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 291, __pyx_L1_error) }
+    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 306, __pyx_L1_error) }
     __Pyx_INCREF(__pyx_t_7);
     __pyx_t_3 = 1;
     {
@@ -6523,7 +6643,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
       __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_super, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 291, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 306, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     __pyx_t_2 = __pyx_t_5;
@@ -6534,12 +6654,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setattr, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 291, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 306, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/session.py":289
+    /* "simplestart/ss_core/session.py":304
  *             value:
  *         """
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -6549,7 +6669,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
     goto __pyx_L3;
   }
 
-  /* "simplestart/ss_core/session.py":294
+  /* "simplestart/ss_core/session.py":309
  *         else:
  *             #  __setitem__
  *             self.__setitem__(name, value)             # <<<<<<<<<<<<<<
@@ -6564,14 +6684,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
       PyObject *__pyx_callargs[3] = {__pyx_t_5, __pyx_v_name, __pyx_v_value};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setitem, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 294, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 309, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
   __pyx_L3:;
 
-  /* "simplestart/ss_core/session.py":281
+  /* "simplestart/ss_core/session.py":296
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
@@ -6596,7 +6716,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_10__setattr
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":296
+/* "simplestart/ss_core/session.py":311
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
@@ -6646,41 +6766,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_key,&__pyx_mstate_global->__pyx_n_u_default,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 296, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 311, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 296, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 311, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 296, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 311, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 296, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 311, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 296, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 311, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 296, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 311, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 296, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 311, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 296, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 311, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 296, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 311, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -6692,7 +6812,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 296, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 311, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6729,7 +6849,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get", 0);
 
-  /* "simplestart/ss_core/session.py":307
+  /* "simplestart/ss_core/session.py":322
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -6743,34 +6863,34 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 307, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 322, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":308
+  /* "simplestart/ss_core/session.py":323
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0 or clientid not in self.__data:             # <<<<<<<<<<<<<<
  *             return default
  *         return self.__data[clientid].get(key, default)
 */
-  __pyx_t_5 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 308, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 323, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __pyx_t_4 = __pyx_t_5;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 308, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 323, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_5 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 308, __pyx_L1_error)
+  __pyx_t_5 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_1, Py_NE)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 323, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_4 = __pyx_t_5;
   __pyx_L4_bool_binop_done:;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":309
+    /* "simplestart/ss_core/session.py":324
  *         clientid = self.getclientid()
  *         if clientid == 0 or clientid not in self.__data:
  *             return default             # <<<<<<<<<<<<<<
@@ -6782,7 +6902,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
     __pyx_r = __pyx_v_default;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":308
+    /* "simplestart/ss_core/session.py":323
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0 or clientid not in self.__data:             # <<<<<<<<<<<<<<
@@ -6791,7 +6911,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
 */
   }
 
-  /* "simplestart/ss_core/session.py":310
+  /* "simplestart/ss_core/session.py":325
  *         if clientid == 0 or clientid not in self.__data:
  *             return default
  *         return self.__data[clientid].get(key, default)             # <<<<<<<<<<<<<<
@@ -6799,9 +6919,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
  *     def keys(self):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 310, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 325, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
-  __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_6, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 310, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_6, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 325, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   __pyx_t_2 = __pyx_t_7;
@@ -6812,14 +6932,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 310, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 325, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":296
+  /* "simplestart/ss_core/session.py":311
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
@@ -6842,7 +6962,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_12get(CYTHO
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":312
+/* "simplestart/ss_core/session.py":327
  *         return self.__data[clientid].get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
@@ -6890,32 +7010,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 312, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 327, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 312, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 327, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "keys", 0) < (0)) __PYX_ERR(0, 312, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "keys", 0) < (0)) __PYX_ERR(0, 327, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, i); __PYX_ERR(0, 312, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, i); __PYX_ERR(0, 327, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 312, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 327, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 312, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 327, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6950,7 +7070,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_14keys(CYTH
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("keys", 0);
 
-  /* "simplestart/ss_core/session.py":319
+  /* "simplestart/ss_core/session.py":334
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -6964,13 +7084,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_14keys(CYTH
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 319, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 334, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":320
+  /* "simplestart/ss_core/session.py":335
  *         """
  *         clientid = self.getclientid()
  *         return self.__data[clientid].keys()             # <<<<<<<<<<<<<<
@@ -6978,9 +7098,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_14keys(CYTH
  *     def init(self, init_vars):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 320, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_page_vars__data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 335, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_t_4, __pyx_v_clientid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 320, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_t_4, __pyx_v_clientid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 335, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __pyx_t_2 = __pyx_t_5;
@@ -6991,14 +7111,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_14keys(CYTH
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_keys, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 320, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 335, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":312
+  /* "simplestart/ss_core/session.py":327
  *         return self.__data[clientid].get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
@@ -7021,7 +7141,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_14keys(CYTH
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":322
+/* "simplestart/ss_core/session.py":337
  *         return self.__data[clientid].keys()
  * 
  *     def init(self, init_vars):             # <<<<<<<<<<<<<<
@@ -7070,39 +7190,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_init_vars,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 322, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 337, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 322, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 337, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 322, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 337, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "init", 0) < (0)) __PYX_ERR(0, 322, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "init", 0) < (0)) __PYX_ERR(0, 337, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, i); __PYX_ERR(0, 322, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, i); __PYX_ERR(0, 337, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 322, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 337, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 322, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 337, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_init_vars = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 322, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("init", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 337, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7141,7 +7261,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("init", 0);
 
-  /* "simplestart/ss_core/session.py":329
+  /* "simplestart/ss_core/session.py":344
  *             init_vars:
  *         """
  *         self.getclientid()             # <<<<<<<<<<<<<<
@@ -7155,12 +7275,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 329, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 344, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":330
+  /* "simplestart/ss_core/session.py":345
  *         """
  *         self.getclientid()
  *         for key, value in init_vars.items():             # <<<<<<<<<<<<<<
@@ -7170,9 +7290,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
   __pyx_t_4 = 0;
   if (unlikely(__pyx_v_init_vars == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-    __PYX_ERR(0, 330, __pyx_L1_error)
+    __PYX_ERR(0, 345, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_dict_iterator(__pyx_v_init_vars, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 330, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_dict_iterator(__pyx_v_init_vars, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 345, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_XDECREF(__pyx_t_1);
   __pyx_t_1 = __pyx_t_2;
@@ -7180,7 +7300,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
   while (1) {
     __pyx_t_8 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_5, &__pyx_t_4, &__pyx_t_2, &__pyx_t_7, NULL, __pyx_t_6);
     if (unlikely(__pyx_t_8 == 0)) break;
-    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 330, __pyx_L1_error)
+    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 345, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_XDECREF_SET(__pyx_v_key, __pyx_t_2);
@@ -7188,7 +7308,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
     __Pyx_XDECREF_SET(__pyx_v_value, __pyx_t_7);
     __pyx_t_7 = 0;
 
-    /* "simplestart/ss_core/session.py":331
+    /* "simplestart/ss_core/session.py":346
  *         self.getclientid()
  *         for key, value in init_vars.items():
  *             self.__setattr__(key, value)             # <<<<<<<<<<<<<<
@@ -7202,14 +7322,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
       PyObject *__pyx_callargs[3] = {__pyx_t_2, __pyx_v_key, __pyx_v_value};
       __pyx_t_7 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setattr, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 331, __pyx_L1_error)
+      if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 346, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
     }
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":322
+  /* "simplestart/ss_core/session.py":337
  *         return self.__data[clientid].keys()
  * 
  *     def init(self, init_vars):             # <<<<<<<<<<<<<<
@@ -7234,7 +7354,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_9page_vars_16init(CYTH
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":384
+/* "simplestart/ss_core/session.py":399
  *         ss.app.update(x=1, y=2)        #
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -7281,32 +7401,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 384, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 399, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 384, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 399, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 384, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 399, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 384, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 399, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 384, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 399, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 384, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 399, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7336,31 +7456,31 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars___init__(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "simplestart/ss_core/session.py":385
+  /* "simplestart/ss_core/session.py":400
  *     """
  *     def __init__(self):
  *         self._defaults = {}             # <<<<<<<<<<<<<<
  *         self._data = {}
  * 
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 385, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 400, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults, __pyx_t_1) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults, __pyx_t_1) < (0)) __PYX_ERR(0, 400, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":386
+  /* "simplestart/ss_core/session.py":401
  *     def __init__(self):
  *         self._defaults = {}
  *         self._data = {}             # <<<<<<<<<<<<<<
  * 
  *     def init(self, **kwargs):
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 386, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 401, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data, __pyx_t_1) < (0)) __PYX_ERR(0, 386, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data, __pyx_t_1) < (0)) __PYX_ERR(0, 401, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":384
+  /* "simplestart/ss_core/session.py":399
  *         ss.app.update(x=1, y=2)        #
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -7381,7 +7501,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars___init__(CYT
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":388
+/* "simplestart/ss_core/session.py":403
  *         self._data = {}
  * 
  *     def init(self, **kwargs):             # <<<<<<<<<<<<<<
@@ -7432,32 +7552,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 388, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 403, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 388, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 403, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_kwargs, values, kwd_pos_args, __pyx_kwds_len, "init", 1) < (0)) __PYX_ERR(0, 388, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_kwargs, values, kwd_pos_args, __pyx_kwds_len, "init", 1) < (0)) __PYX_ERR(0, 403, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("init", 1, 1, 1, i); __PYX_ERR(0, 388, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("init", 1, 1, 1, i); __PYX_ERR(0, 403, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 388, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 403, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("init", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 388, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("init", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 403, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7492,14 +7612,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_2init(CYTHON
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("init", 0);
 
-  /* "simplestart/ss_core/session.py":393
+  /* "simplestart/ss_core/session.py":408
  * 
  *         """
  *         self._defaults.update(kwargs)             # <<<<<<<<<<<<<<
  * 
  *     def getclientid(self):
 */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 393, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 408, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_2 = __pyx_t_3;
   __Pyx_INCREF(__pyx_t_2);
@@ -7509,12 +7629,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_2init(CYTHON
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_update, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 393, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 408, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":388
+  /* "simplestart/ss_core/session.py":403
  *         self._data = {}
  * 
  *     def init(self, **kwargs):             # <<<<<<<<<<<<<<
@@ -7537,7 +7657,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_2init(CYTHON
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":395
+/* "simplestart/ss_core/session.py":410
  *         self._defaults.update(kwargs)
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
@@ -7584,32 +7704,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 395, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 410, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 395, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 410, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "getclientid", 0) < (0)) __PYX_ERR(0, 395, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "getclientid", 0) < (0)) __PYX_ERR(0, 410, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, i); __PYX_ERR(0, 395, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, i); __PYX_ERR(0, 410, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 395, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 410, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 395, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("getclientid", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 410, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7645,7 +7765,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_4getclientid
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getclientid", 0);
 
-  /* "simplestart/ss_core/session.py":396
+  /* "simplestart/ss_core/session.py":411
  * 
  *     def getclientid(self):
  *         clientid = get_context_var(ctx_clientid)             # <<<<<<<<<<<<<<
@@ -7653,9 +7773,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_4getclientid
  * 
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_context_var); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 396, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_context_var); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 411, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_ctx_clientid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 396, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_ctx_clientid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 411, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -7675,13 +7795,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_4getclientid
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 396, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 411, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":397
+  /* "simplestart/ss_core/session.py":412
  *     def getclientid(self):
  *         clientid = get_context_var(ctx_clientid)
  *         return clientid if clientid != 0 else 0             # <<<<<<<<<<<<<<
@@ -7689,7 +7809,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_4getclientid
  *     def _ensure_client_data(self, clientid):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_6 = (__Pyx_PyLong_BoolNeObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 397, __pyx_L1_error)
+  __pyx_t_6 = (__Pyx_PyLong_BoolNeObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 412, __pyx_L1_error)
   if (__pyx_t_6) {
     __Pyx_INCREF(__pyx_v_clientid);
     __pyx_t_1 = __pyx_v_clientid;
@@ -7701,7 +7821,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_4getclientid
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":395
+  /* "simplestart/ss_core/session.py":410
  *         self._defaults.update(kwargs)
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
@@ -7724,7 +7844,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_4getclientid
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":399
+/* "simplestart/ss_core/session.py":414
  *         return clientid if clientid != 0 else 0
  * 
  *     def _ensure_client_data(self, clientid):             # <<<<<<<<<<<<<<
@@ -7772,39 +7892,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_clientid,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 399, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 414, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 399, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 414, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 399, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 414, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_ensure_client_data", 0) < (0)) __PYX_ERR(0, 399, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_ensure_client_data", 0) < (0)) __PYX_ERR(0, 414, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_ensure_client_data", 1, 2, 2, i); __PYX_ERR(0, 399, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_ensure_client_data", 1, 2, 2, i); __PYX_ERR(0, 414, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 399, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 414, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 399, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 414, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_clientid = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_ensure_client_data", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 399, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_ensure_client_data", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 414, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7843,17 +7963,17 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_ensure_client_data", 0);
 
-  /* "simplestart/ss_core/session.py":400
+  /* "simplestart/ss_core/session.py":415
  * 
  *     def _ensure_client_data(self, clientid):
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return None
  *         if clientid not in self._data:
 */
-  __pyx_t_1 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 400, __pyx_L1_error)
+  __pyx_t_1 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 415, __pyx_L1_error)
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/session.py":401
+    /* "simplestart/ss_core/session.py":416
  *     def _ensure_client_data(self, clientid):
  *         if clientid == 0:
  *             return None             # <<<<<<<<<<<<<<
@@ -7864,7 +7984,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":400
+    /* "simplestart/ss_core/session.py":415
  * 
  *     def _ensure_client_data(self, clientid):
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -7873,35 +7993,35 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
 */
   }
 
-  /* "simplestart/ss_core/session.py":402
+  /* "simplestart/ss_core/session.py":417
  *         if clientid == 0:
  *             return None
  *         if clientid not in self._data:             # <<<<<<<<<<<<<<
  *             self._data[clientid] = {}
  *             for key, value in self._defaults.items():
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 402, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 417, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_2, Py_NE)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 402, __pyx_L1_error)
+  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_v_clientid, __pyx_t_2, Py_NE)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 417, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/session.py":403
+    /* "simplestart/ss_core/session.py":418
  *             return None
  *         if clientid not in self._data:
  *             self._data[clientid] = {}             # <<<<<<<<<<<<<<
  *             for key, value in self._defaults.items():
  *                 self._data[clientid][key] = value
 */
-    __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 403, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 418, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 403, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 418, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_v_clientid, __pyx_t_2) < 0))) __PYX_ERR(0, 403, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_v_clientid, __pyx_t_2) < 0))) __PYX_ERR(0, 418, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-    /* "simplestart/ss_core/session.py":404
+    /* "simplestart/ss_core/session.py":419
  *         if clientid not in self._data:
  *             self._data[clientid] = {}
  *             for key, value in self._defaults.items():             # <<<<<<<<<<<<<<
@@ -7909,13 +8029,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
  *         return self._data[clientid]
 */
     __pyx_t_4 = 0;
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 404, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 419, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     if (unlikely(__pyx_t_3 == Py_None)) {
       PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-      __PYX_ERR(0, 404, __pyx_L1_error)
+      __PYX_ERR(0, 419, __pyx_L1_error)
     }
-    __pyx_t_7 = __Pyx_dict_iterator(__pyx_t_3, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 404, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_dict_iterator(__pyx_t_3, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 419, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_XDECREF(__pyx_t_2);
@@ -7924,7 +8044,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
     while (1) {
       __pyx_t_8 = __Pyx_dict_iter_next(__pyx_t_2, __pyx_t_5, &__pyx_t_4, &__pyx_t_7, &__pyx_t_3, NULL, __pyx_t_6);
       if (unlikely(__pyx_t_8 == 0)) break;
-      if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 404, __pyx_L1_error)
+      if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 419, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_XDECREF_SET(__pyx_v_key, __pyx_t_7);
@@ -7932,24 +8052,24 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
       __Pyx_XDECREF_SET(__pyx_v_value, __pyx_t_3);
       __pyx_t_3 = 0;
 
-      /* "simplestart/ss_core/session.py":405
+      /* "simplestart/ss_core/session.py":420
  *             self._data[clientid] = {}
  *             for key, value in self._defaults.items():
  *                 self._data[clientid][key] = value             # <<<<<<<<<<<<<<
  *         return self._data[clientid]
  * 
 */
-      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 405, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 420, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_3, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 405, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_3, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 420, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely((PyObject_SetItem(__pyx_t_7, __pyx_v_key, __pyx_v_value) < 0))) __PYX_ERR(0, 405, __pyx_L1_error)
+      if (unlikely((PyObject_SetItem(__pyx_t_7, __pyx_v_key, __pyx_v_value) < 0))) __PYX_ERR(0, 420, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     }
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-    /* "simplestart/ss_core/session.py":402
+    /* "simplestart/ss_core/session.py":417
  *         if clientid == 0:
  *             return None
  *         if clientid not in self._data:             # <<<<<<<<<<<<<<
@@ -7958,7 +8078,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
 */
   }
 
-  /* "simplestart/ss_core/session.py":406
+  /* "simplestart/ss_core/session.py":421
  *             for key, value in self._defaults.items():
  *                 self._data[clientid][key] = value
  *         return self._data[clientid]             # <<<<<<<<<<<<<<
@@ -7966,16 +8086,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
  *     def __getitem__(self, name):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 406, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 421, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 406, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_clientid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 421, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_r = __pyx_t_7;
   __pyx_t_7 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":399
+  /* "simplestart/ss_core/session.py":414
  *         return clientid if clientid != 0 else 0
  * 
  *     def _ensure_client_data(self, clientid):             # <<<<<<<<<<<<<<
@@ -7998,7 +8118,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_6_ensure_cli
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":408
+/* "simplestart/ss_core/session.py":423
  *         return self._data[clientid]
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
@@ -8046,39 +8166,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 408, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 423, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 408, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 423, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 408, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 423, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getitem__", 0) < (0)) __PYX_ERR(0, 408, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getitem__", 0) < (0)) __PYX_ERR(0, 423, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, i); __PYX_ERR(0, 408, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, i); __PYX_ERR(0, 423, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 408, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 423, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 408, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 423, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 408, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getitem__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 423, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8115,7 +8235,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getitem__", 0);
 
-  /* "simplestart/ss_core/session.py":409
+  /* "simplestart/ss_core/session.py":424
  * 
  *     def __getitem__(self, name):
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -8129,23 +8249,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 409, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 424, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":410
+  /* "simplestart/ss_core/session.py":425
  *     def __getitem__(self, name):
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return self._defaults.get(name, None)
  *         data = self._ensure_client_data(clientid)
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 410, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 425, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":411
+    /* "simplestart/ss_core/session.py":426
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return self._defaults.get(name, None)             # <<<<<<<<<<<<<<
@@ -8153,7 +8273,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
  *         if data is None or name not in data:
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 411, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 426, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_2 = __pyx_t_5;
     __Pyx_INCREF(__pyx_t_2);
@@ -8163,14 +8283,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 411, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 426, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":410
+    /* "simplestart/ss_core/session.py":425
  *     def __getitem__(self, name):
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -8179,7 +8299,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
 */
   }
 
-  /* "simplestart/ss_core/session.py":412
+  /* "simplestart/ss_core/session.py":427
  *         if clientid == 0:
  *             return self._defaults.get(name, None)
  *         data = self._ensure_client_data(clientid)             # <<<<<<<<<<<<<<
@@ -8193,13 +8313,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
     PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_v_clientid};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_ensure_client_data, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 412, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 427, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_data = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":413
+  /* "simplestart/ss_core/session.py":428
  *             return self._defaults.get(name, None)
  *         data = self._ensure_client_data(clientid)
  *         if data is None or name not in data:             # <<<<<<<<<<<<<<
@@ -8212,12 +8332,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
     __pyx_t_4 = __pyx_t_6;
     goto __pyx_L5_bool_binop_done;
   }
-  __pyx_t_6 = (__Pyx_PySequence_ContainsTF(__pyx_v_name, __pyx_v_data, Py_NE)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 413, __pyx_L1_error)
+  __pyx_t_6 = (__Pyx_PySequence_ContainsTF(__pyx_v_name, __pyx_v_data, Py_NE)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 428, __pyx_L1_error)
   __pyx_t_4 = __pyx_t_6;
   __pyx_L5_bool_binop_done:;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":414
+    /* "simplestart/ss_core/session.py":429
  *         data = self._ensure_client_data(clientid)
  *         if data is None or name not in data:
  *             return None             # <<<<<<<<<<<<<<
@@ -8228,7 +8348,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":413
+    /* "simplestart/ss_core/session.py":428
  *             return self._defaults.get(name, None)
  *         data = self._ensure_client_data(clientid)
  *         if data is None or name not in data:             # <<<<<<<<<<<<<<
@@ -8237,7 +8357,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
 */
   }
 
-  /* "simplestart/ss_core/session.py":415
+  /* "simplestart/ss_core/session.py":430
  *         if data is None or name not in data:
  *             return None
  *         return data[name]             # <<<<<<<<<<<<<<
@@ -8245,13 +8365,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
  *     def __setitem__(self, name, value):
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_data, __pyx_v_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 415, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_data, __pyx_v_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 430, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":408
+  /* "simplestart/ss_core/session.py":423
  *         return self._data[clientid]
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
@@ -8274,7 +8394,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_8__getitem__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":417
+/* "simplestart/ss_core/session.py":432
  *         return data[name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
@@ -8323,38 +8443,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 417, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 432, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 417, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 432, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 417, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 432, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 417, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 432, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setitem__", 0) < (0)) __PYX_ERR(0, 417, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setitem__", 0) < (0)) __PYX_ERR(0, 432, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, i); __PYX_ERR(0, 417, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, i); __PYX_ERR(0, 432, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 417, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 432, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 417, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 432, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 417, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 432, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
@@ -8362,7 +8482,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 417, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__setitem__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 432, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8397,7 +8517,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__setitem__", 0);
 
-  /* "simplestart/ss_core/session.py":418
+  /* "simplestart/ss_core/session.py":433
  * 
  *     def __setitem__(self, name, value):
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -8411,35 +8531,35 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 418, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 433, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":419
+  /* "simplestart/ss_core/session.py":434
  *     def __setitem__(self, name, value):
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             self._defaults[name] = value
  *             return
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 419, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 434, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":420
+    /* "simplestart/ss_core/session.py":435
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             self._defaults[name] = value             # <<<<<<<<<<<<<<
  *             return
  *         data = self._ensure_client_data(clientid)
 */
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 420, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 435, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 420, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 435, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/session.py":421
+    /* "simplestart/ss_core/session.py":436
  *         if clientid == 0:
  *             self._defaults[name] = value
  *             return             # <<<<<<<<<<<<<<
@@ -8450,7 +8570,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":419
+    /* "simplestart/ss_core/session.py":434
  *     def __setitem__(self, name, value):
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -8459,7 +8579,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":422
+  /* "simplestart/ss_core/session.py":437
  *             self._defaults[name] = value
  *             return
  *         data = self._ensure_client_data(clientid)             # <<<<<<<<<<<<<<
@@ -8473,13 +8593,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_clientid};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_ensure_client_data, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 422, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 437, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_data = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":423
+  /* "simplestart/ss_core/session.py":438
  *             return
  *         data = self._ensure_client_data(clientid)
  *         if data is not None:             # <<<<<<<<<<<<<<
@@ -8489,16 +8609,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
   __pyx_t_4 = (__pyx_v_data != Py_None);
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":424
+    /* "simplestart/ss_core/session.py":439
  *         data = self._ensure_client_data(clientid)
  *         if data is not None:
  *             data[name] = value             # <<<<<<<<<<<<<<
  * 
  *     def __getattr__(self, name):
 */
-    if (unlikely((PyObject_SetItem(__pyx_v_data, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 424, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_v_data, __pyx_v_name, __pyx_v_value) < 0))) __PYX_ERR(0, 439, __pyx_L1_error)
 
-    /* "simplestart/ss_core/session.py":423
+    /* "simplestart/ss_core/session.py":438
  *             return
  *         data = self._ensure_client_data(clientid)
  *         if data is not None:             # <<<<<<<<<<<<<<
@@ -8507,7 +8627,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
 */
   }
 
-  /* "simplestart/ss_core/session.py":417
+  /* "simplestart/ss_core/session.py":432
  *         return data[name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
@@ -8531,7 +8651,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_10__setitem_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":426
+/* "simplestart/ss_core/session.py":441
  *             data[name] = value
  * 
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -8579,39 +8699,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 426, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 441, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 426, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 441, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 426, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 441, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 426, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 441, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 426, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 441, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 426, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 441, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 426, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 441, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 426, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 441, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8647,7 +8767,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getattr__", 0);
 
-  /* "simplestart/ss_core/session.py":427
+  /* "simplestart/ss_core/session.py":442
  * 
  *     def __getattr__(self, name):
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -8661,14 +8781,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u__4};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 427, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 442, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 427, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 442, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":428
+    /* "simplestart/ss_core/session.py":443
  *     def __getattr__(self, name):
  *         if name.startswith('_'):
  *             return super().__getattribute__(name)             # <<<<<<<<<<<<<<
@@ -8678,7 +8798,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
     __Pyx_XDECREF(__pyx_r);
     __pyx_t_6 = NULL;
     __pyx_t_7 = __Pyx_CyFunction_GetClassObj(__pyx_self);
-    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 428, __pyx_L1_error) }
+    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 443, __pyx_L1_error) }
     __Pyx_INCREF(__pyx_t_7);
     __pyx_t_3 = 1;
     {
@@ -8686,7 +8806,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
       __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_super, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 428, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 443, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     __pyx_t_2 = __pyx_t_5;
@@ -8697,14 +8817,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getattribute, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 428, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 443, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":427
+    /* "simplestart/ss_core/session.py":442
  * 
  *     def __getattr__(self, name):
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -8713,7 +8833,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
 */
   }
 
-  /* "simplestart/ss_core/session.py":429
+  /* "simplestart/ss_core/session.py":444
  *         if name.startswith('_'):
  *             return super().__getattribute__(name)
  *         _warn_stateobj_misuse("ss.app", name)             # <<<<<<<<<<<<<<
@@ -8721,7 +8841,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
  * 
 */
   __pyx_t_5 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_warn_stateobj_misuse); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 429, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_warn_stateobj_misuse); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 444, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_t_3 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -8740,12 +8860,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 429, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 444, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":430
+  /* "simplestart/ss_core/session.py":445
  *             return super().__getattribute__(name)
  *         _warn_stateobj_misuse("ss.app", name)
  *         return self.__getitem__(name)             # <<<<<<<<<<<<<<
@@ -8760,14 +8880,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_name};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getitem, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 430, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 445, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":426
+  /* "simplestart/ss_core/session.py":441
  *             data[name] = value
  * 
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -8790,7 +8910,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_12__getattr_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":432
+/* "simplestart/ss_core/session.py":447
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
@@ -8839,38 +8959,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 432, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 447, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 432, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 447, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 432, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 447, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 432, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 447, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setattr__", 0) < (0)) __PYX_ERR(0, 432, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__setattr__", 0) < (0)) __PYX_ERR(0, 447, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, i); __PYX_ERR(0, 432, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, i); __PYX_ERR(0, 447, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 432, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 447, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 432, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 447, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 432, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 447, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
@@ -8878,7 +8998,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 432, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__setattr__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 447, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8914,7 +9034,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__setattr__", 0);
 
-  /* "simplestart/ss_core/session.py":433
+  /* "simplestart/ss_core/session.py":448
  * 
  *     def __setattr__(self, name, value):
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -8928,14 +9048,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u__4};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 433, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 448, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 433, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 448, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":434
+    /* "simplestart/ss_core/session.py":449
  *     def __setattr__(self, name, value):
  *         if name.startswith('_'):
  *             super().__setattr__(name, value)             # <<<<<<<<<<<<<<
@@ -8944,7 +9064,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
 */
     __pyx_t_6 = NULL;
     __pyx_t_7 = __Pyx_CyFunction_GetClassObj(__pyx_self);
-    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 434, __pyx_L1_error) }
+    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 449, __pyx_L1_error) }
     __Pyx_INCREF(__pyx_t_7);
     __pyx_t_3 = 1;
     {
@@ -8952,7 +9072,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
       __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_super, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 434, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 449, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     __pyx_t_2 = __pyx_t_5;
@@ -8963,12 +9083,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setattr, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 434, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 449, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/session.py":433
+    /* "simplestart/ss_core/session.py":448
  * 
  *     def __setattr__(self, name, value):
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -8978,7 +9098,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
     goto __pyx_L3;
   }
 
-  /* "simplestart/ss_core/session.py":436
+  /* "simplestart/ss_core/session.py":451
  *             super().__setattr__(name, value)
  *         else:
  *             self.__setitem__(name, value)             # <<<<<<<<<<<<<<
@@ -8993,14 +9113,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
       PyObject *__pyx_callargs[3] = {__pyx_t_5, __pyx_v_name, __pyx_v_value};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setitem, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 436, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 451, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
   __pyx_L3:;
 
-  /* "simplestart/ss_core/session.py":432
+  /* "simplestart/ss_core/session.py":447
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
@@ -9025,7 +9145,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_14__setattr_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":438
+/* "simplestart/ss_core/session.py":453
  *             self.__setitem__(name, value)
  * 
  *     def update(self, **kwargs):             # <<<<<<<<<<<<<<
@@ -9076,32 +9196,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 438, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 453, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 438, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 453, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_kwargs, values, kwd_pos_args, __pyx_kwds_len, "update", 1) < (0)) __PYX_ERR(0, 438, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_kwargs, values, kwd_pos_args, __pyx_kwds_len, "update", 1) < (0)) __PYX_ERR(0, 453, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, i); __PYX_ERR(0, 438, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, i); __PYX_ERR(0, 453, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 438, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 453, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 438, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 453, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9142,7 +9262,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_16update(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("update", 0);
 
-  /* "simplestart/ss_core/session.py":440
+  /* "simplestart/ss_core/session.py":455
  *     def update(self, **kwargs):
  *         """"""
  *         for key, value in kwargs.items():             # <<<<<<<<<<<<<<
@@ -9150,7 +9270,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_16update(CYT
  * 
 */
   __pyx_t_2 = 0;
-  __pyx_t_5 = __Pyx_dict_iterator(__pyx_v_kwargs, 1, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_3), (&__pyx_t_4)); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 440, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_dict_iterator(__pyx_v_kwargs, 1, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_3), (&__pyx_t_4)); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 455, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_XDECREF(__pyx_t_1);
   __pyx_t_1 = __pyx_t_5;
@@ -9158,7 +9278,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_16update(CYT
   while (1) {
     __pyx_t_7 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_3, &__pyx_t_2, &__pyx_t_5, &__pyx_t_6, NULL, __pyx_t_4);
     if (unlikely(__pyx_t_7 == 0)) break;
-    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 440, __pyx_L1_error)
+    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 455, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_XDECREF_SET(__pyx_v_key, __pyx_t_5);
@@ -9166,7 +9286,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_16update(CYT
     __Pyx_XDECREF_SET(__pyx_v_value, __pyx_t_6);
     __pyx_t_6 = 0;
 
-    /* "simplestart/ss_core/session.py":441
+    /* "simplestart/ss_core/session.py":456
  *         """"""
  *         for key, value in kwargs.items():
  *             self.__setitem__(key, value)             # <<<<<<<<<<<<<<
@@ -9180,14 +9300,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_16update(CYT
       PyObject *__pyx_callargs[3] = {__pyx_t_5, __pyx_v_key, __pyx_v_value};
       __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_setitem, __pyx_callargs+__pyx_t_8, (3-__pyx_t_8) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 441, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 456, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
     }
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":438
+  /* "simplestart/ss_core/session.py":453
  *             self.__setitem__(name, value)
  * 
  *     def update(self, **kwargs):             # <<<<<<<<<<<<<<
@@ -9212,7 +9332,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_16update(CYT
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":443
+/* "simplestart/ss_core/session.py":458
  *             self.__setitem__(key, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
@@ -9262,41 +9382,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_key,&__pyx_mstate_global->__pyx_n_u_default,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 443, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 458, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 458, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 458, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 458, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 443, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 458, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 443, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 458, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 458, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 458, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 458, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -9308,7 +9428,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 443, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 458, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9344,7 +9464,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get", 0);
 
-  /* "simplestart/ss_core/session.py":454
+  /* "simplestart/ss_core/session.py":469
  * 
  *         """
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -9358,23 +9478,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 454, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 469, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":455
+  /* "simplestart/ss_core/session.py":470
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return self._defaults.get(key, default)
  *         data = self._ensure_client_data(clientid)
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 455, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 470, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":456
+    /* "simplestart/ss_core/session.py":471
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return self._defaults.get(key, default)             # <<<<<<<<<<<<<<
@@ -9382,7 +9502,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
  *         if data is None:
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 456, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 471, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_2 = __pyx_t_5;
     __Pyx_INCREF(__pyx_t_2);
@@ -9392,14 +9512,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 456, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 471, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":455
+    /* "simplestart/ss_core/session.py":470
  *         """
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -9408,7 +9528,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
 */
   }
 
-  /* "simplestart/ss_core/session.py":457
+  /* "simplestart/ss_core/session.py":472
  *         if clientid == 0:
  *             return self._defaults.get(key, default)
  *         data = self._ensure_client_data(clientid)             # <<<<<<<<<<<<<<
@@ -9422,13 +9542,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
     PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_v_clientid};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_ensure_client_data, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 457, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 472, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_data = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":458
+  /* "simplestart/ss_core/session.py":473
  *             return self._defaults.get(key, default)
  *         data = self._ensure_client_data(clientid)
  *         if data is None:             # <<<<<<<<<<<<<<
@@ -9438,7 +9558,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
   __pyx_t_4 = (__pyx_v_data == Py_None);
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":459
+    /* "simplestart/ss_core/session.py":474
  *         data = self._ensure_client_data(clientid)
  *         if data is None:
  *             return default             # <<<<<<<<<<<<<<
@@ -9450,7 +9570,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
     __pyx_r = __pyx_v_default;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":458
+    /* "simplestart/ss_core/session.py":473
  *             return self._defaults.get(key, default)
  *         data = self._ensure_client_data(clientid)
  *         if data is None:             # <<<<<<<<<<<<<<
@@ -9459,7 +9579,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
 */
   }
 
-  /* "simplestart/ss_core/session.py":460
+  /* "simplestart/ss_core/session.py":475
  *         if data is None:
  *             return default
  *         return data.get(key, default)             # <<<<<<<<<<<<<<
@@ -9474,14 +9594,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
     PyObject *__pyx_callargs[3] = {__pyx_t_5, __pyx_v_key, __pyx_v_default};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 460, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 475, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":443
+  /* "simplestart/ss_core/session.py":458
  *             self.__setitem__(key, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
@@ -9504,7 +9624,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_18get(CYTHON
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/session.py":462
+/* "simplestart/ss_core/session.py":477
  *         return data.get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
@@ -9551,32 +9671,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 462, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 477, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 462, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 477, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "keys", 0) < (0)) __PYX_ERR(0, 462, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "keys", 0) < (0)) __PYX_ERR(0, 477, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, i); __PYX_ERR(0, 462, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, i); __PYX_ERR(0, 477, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 462, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 477, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 462, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("keys", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 477, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9612,7 +9732,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("keys", 0);
 
-  /* "simplestart/ss_core/session.py":463
+  /* "simplestart/ss_core/session.py":478
  * 
  *     def keys(self):
  *         clientid = self.getclientid()             # <<<<<<<<<<<<<<
@@ -9626,23 +9746,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getclientid, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 463, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 478, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_clientid = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":464
+  /* "simplestart/ss_core/session.py":479
  *     def keys(self):
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
  *             return self._defaults.keys()
  *         data = self._ensure_client_data(clientid)
 */
-  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 464, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_clientid, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 479, __pyx_L1_error)
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/session.py":465
+    /* "simplestart/ss_core/session.py":480
  *         clientid = self.getclientid()
  *         if clientid == 0:
  *             return self._defaults.keys()             # <<<<<<<<<<<<<<
@@ -9650,7 +9770,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
  *         return data.keys() if data else []
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 465, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_defaults); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 480, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_2 = __pyx_t_5;
     __Pyx_INCREF(__pyx_t_2);
@@ -9660,14 +9780,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_keys, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 465, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 480, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/session.py":464
+    /* "simplestart/ss_core/session.py":479
  *     def keys(self):
  *         clientid = self.getclientid()
  *         if clientid == 0:             # <<<<<<<<<<<<<<
@@ -9676,7 +9796,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
 */
   }
 
-  /* "simplestart/ss_core/session.py":466
+  /* "simplestart/ss_core/session.py":481
  *         if clientid == 0:
  *             return self._defaults.keys()
  *         data = self._ensure_client_data(clientid)             # <<<<<<<<<<<<<<
@@ -9690,13 +9810,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
     PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_v_clientid};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_ensure_client_data, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 466, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 481, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_data = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/session.py":467
+  /* "simplestart/ss_core/session.py":482
  *             return self._defaults.keys()
  *         data = self._ensure_client_data(clientid)
  *         return data.keys() if data else []             # <<<<<<<<<<<<<<
@@ -9704,7 +9824,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
  * 
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_data); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 467, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_data); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 482, __pyx_L1_error)
   if (__pyx_t_4) {
     __pyx_t_2 = __pyx_v_data;
     __Pyx_INCREF(__pyx_t_2);
@@ -9713,13 +9833,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
       PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
       __pyx_t_5 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_keys, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 467, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 482, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     __pyx_t_1 = __pyx_t_5;
     __pyx_t_5 = 0;
   } else {
-    __pyx_t_5 = PyList_New(0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 467, __pyx_L1_error)
+    __pyx_t_5 = PyList_New(0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 482, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_1 = __pyx_t_5;
     __pyx_t_5 = 0;
@@ -9728,7 +9848,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_7session_8app_vars_20keys(CYTHO
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/session.py":462
+  /* "simplestart/ss_core/session.py":477
  *         return data.get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
@@ -10244,79 +10364,80 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
  *     "category": "core-state",
  *     "identity": "(clientid)",
  *     "not_a": [" localStorage", "", "", ""],             # <<<<<<<<<<<<<<
- *     "lifetime": "",
+ *     "lifetime": " / SPA openpage(reload=True) ss.session_clear()",
  *     "api": {
 */
   __pyx_t_5 = __Pyx_PyList_Pack(4, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_n_u__5, __pyx_mstate_global->__pyx_n_u__6, __pyx_mstate_global->__pyx_n_u__7); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 33, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_not_a, __pyx_t_5) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_lifetime, __pyx_mstate_global->__pyx_kp_u__8) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_lifetime, __pyx_mstate_global->__pyx_kp_u_SPA_openpage_reload_True_ss_ses) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
 
   /* "simplestart/ss_core/session.py":36
- *     "lifetime": "",
+ *     "lifetime": " / SPA openpage(reload=True) ss.session_clear()",
  *     "api": {
  *         "ss.session.init({...})": "",             # <<<<<<<<<<<<<<
  *         "ss.session[key] = v / ss.session.key = v": "",
  *         "ss.session.get(key, default)": " default",
 */
-  __pyx_t_5 = __Pyx_PyDict_NewPresized(5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 36, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyDict_NewPresized(6); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 36, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_init, __pyx_mstate_global->__pyx_n_u__9) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_key_v_ss_session_key, __pyx_mstate_global->__pyx_n_u__10) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_init, __pyx_mstate_global->__pyx_n_u__8) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_key_v_ss_session_key, __pyx_mstate_global->__pyx_n_u__9) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
   if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_get_key_default, __pyx_mstate_global->__pyx_kp_u_default_2) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_clear, __pyx_mstate_global->__pyx_kp_u__10) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
   if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_key_ss_session_key, __pyx_mstate_global->__pyx_kp_u_KeyError) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
   if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_kp_u_ss_session_keys_2, __pyx_mstate_global->__pyx_n_u__11) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
   if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_api, __pyx_t_5) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/session.py":43
+  /* "simplestart/ss_core/session.py":44
  *     },
  *     "anti_patterns": [
  *         {"wrong": "ss.session.getItem/setItem/removeItem/clear",             # <<<<<<<<<<<<<<
  *          "why": "localStorage  API session  localstorage",
  *          "fix": " api "},
 */
-  __pyx_t_5 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 43, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 44, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_ss_session_getItem_setItem_remov) < (0)) __PYX_ERR(0, 43, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_localStorage_API_session_localst) < (0)) __PYX_ERR(0, 43, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_api_2) < (0)) __PYX_ERR(0, 43, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_ss_session_getItem_setItem_remov) < (0)) __PYX_ERR(0, 44, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_localStorage_API_session_localst) < (0)) __PYX_ERR(0, 44, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_api_2) < (0)) __PYX_ERR(0, 44, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":46
+  /* "simplestart/ss_core/session.py":47
  *          "why": "localStorage  API session  localstorage",
  *          "fix": " api "},
  *         {"wrong": "/",             # <<<<<<<<<<<<<<
  *          "why": "session ", "fix": " ss.localStorage()"},
  *         {"wrong": " session ",
 */
-  __pyx_t_4 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 46, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 47, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u__12) < (0)) __PYX_ERR(0, 46, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_session_2) < (0)) __PYX_ERR(0, 46, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_ss_localStorage) < (0)) __PYX_ERR(0, 46, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u__12) < (0)) __PYX_ERR(0, 47, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_session_2) < (0)) __PYX_ERR(0, 47, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_ss_localStorage) < (0)) __PYX_ERR(0, 47, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":48
+  /* "simplestart/ss_core/session.py":49
  *         {"wrong": "/",
  *          "why": "session ", "fix": " ss.localStorage()"},
  *         {"wrong": " session ",             # <<<<<<<<<<<<<<
  *          "why": " clientid ", "fix": " ss.app"},
  *     ],
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 48, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 49, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_session_3) < (0)) __PYX_ERR(0, 48, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_clientid_3) < (0)) __PYX_ERR(0, 48, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_ss_app_2) < (0)) __PYX_ERR(0, 48, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_session_3) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_clientid_3) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_ss_app_2) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":42
+  /* "simplestart/ss_core/session.py":43
  *         "ss.session.keys()": "",
  *     },
  *     "anti_patterns": [             # <<<<<<<<<<<<<<
  *         {"wrong": "ss.session.getItem/setItem/removeItem/clear",
  *          "why": "localStorage  API session  localstorage",
 */
-  __pyx_t_8 = __Pyx_PyList_Pack(3, __pyx_t_5, __pyx_t_4, __pyx_t_7); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 42, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyList_Pack(3, __pyx_t_5, __pyx_t_4, __pyx_t_7); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 43, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
@@ -10324,222 +10445,222 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
   if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_anti_patterns, __pyx_t_8) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":51
+  /* "simplestart/ss_core/session.py":52
  *          "why": " clientid ", "fix": " ss.app"},
  *     ],
  *     "related": {" localStorage": "ss.localStorage()get/set/clear localStorage.simplestart",             # <<<<<<<<<<<<<<
  *                 "": "ss.store",
  *                 "": "ss.app",
 */
-  __pyx_t_8 = __Pyx_PyDict_NewPresized(4); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyDict_NewPresized(4); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 52, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_kp_u_ss_localStorage_get_set_clear_lo) < (0)) __PYX_ERR(0, 51, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u__13, __pyx_mstate_global->__pyx_kp_u_ss_store) < (0)) __PYX_ERR(0, 51, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u__14, __pyx_mstate_global->__pyx_kp_u_ss_app) < (0)) __PYX_ERR(0, 51, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u__15, __pyx_mstate_global->__pyx_kp_u_ss_State) < (0)) __PYX_ERR(0, 51, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_kp_u_ss_localStorage_get_set_clear_lo) < (0)) __PYX_ERR(0, 52, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u__13, __pyx_mstate_global->__pyx_kp_u_ss_store) < (0)) __PYX_ERR(0, 52, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u__14, __pyx_mstate_global->__pyx_kp_u_ss_app) < (0)) __PYX_ERR(0, 52, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u__15, __pyx_mstate_global->__pyx_kp_u_ss_State) < (0)) __PYX_ERR(0, 52, __pyx_L1_error)
   if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_related, __pyx_t_8) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_SESSION_SCHEMA, __pyx_t_2) < (0)) __PYX_ERR(0, 28, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":57
+  /* "simplestart/ss_core/session.py":58
  * }
  * 
  * class mysession_state:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_mysession_state, __pyx_mstate_global->__pyx_n_u_mysession_state, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_kp_u_AI_localStorage_clientid_ss_loc); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 57, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_mysession_state, __pyx_mstate_global->__pyx_n_u_mysession_state, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_kp_u_AI_localStorage_clientid_ss_loc); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 58, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 57, __pyx_L1_error)
+  __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 58, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
 
-  /* "simplestart/ss_core/session.py":66
+  /* "simplestart/ss_core/session.py":67
  *      SESSION_SCHEMA
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
  *         self.__session_state_data = {}
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_1__init__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 66, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_1__init__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_7) < (0)) __PYX_ERR(0, 66, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_7) < (0)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":69
+  /* "simplestart/ss_core/session.py":70
  *         self.__session_state_data = {}
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
  *         """
  *         ID
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_3getclientid, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_getclientid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 69, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_3getclientid, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_getclientid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 70, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getclientid, __pyx_t_7) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getclientid, __pyx_t_7) < (0)) __PYX_ERR(0, 70, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":83
+  /* "simplestart/ss_core/session.py":84
  * 
  *     # serversocket
  *     def add(self, session_state_instance):             # <<<<<<<<<<<<<<
  *         """
- *          clientid  socket
+ * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_5add, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_add, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 83, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_5add, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_add, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 84, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_add, __pyx_t_7) < (0)) __PYX_ERR(0, 83, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_add, __pyx_t_7) < (0)) __PYX_ERR(0, 84, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":94
+  /* "simplestart/ss_core/session.py":109
  * 
  *     #
  *     def get_session_state(self):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_7get_session_state, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_get_session_stat, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 94, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_7get_session_state, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_get_session_stat, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 109, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_session_state, __pyx_t_7) < (0)) __PYX_ERR(0, 94, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_session_state, __pyx_t_7) < (0)) __PYX_ERR(0, 109, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":106
+  /* "simplestart/ss_core/session.py":121
  *         return self.__session_state_data[clientid]
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_9__getitem__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___getitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 106, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_9__getitem__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___getitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getitem, __pyx_t_7) < (0)) __PYX_ERR(0, 106, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getitem, __pyx_t_7) < (0)) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":122
+  /* "simplestart/ss_core/session.py":137
  *         return self.__session_state_data[clientid][name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_11__setitem__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___setitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 122, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_11__setitem__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___setitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 137, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setitem, __pyx_t_7) < (0)) __PYX_ERR(0, 122, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setitem, __pyx_t_7) < (0)) __PYX_ERR(0, 137, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":137
+  /* "simplestart/ss_core/session.py":152
  * 
  *     #
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_13__getattr__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 137, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_13__getattr__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_7) < (0)) __PYX_ERR(0, 137, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_7) < (0)) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":150
+  /* "simplestart/ss_core/session.py":165
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_15__setattr__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___setattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 150, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_15__setattr__, 0, __pyx_mstate_global->__pyx_n_u_mysession_state___setattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 165, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
   PyList_Append(__pyx_t_8, __pyx_t_7);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setattr, __pyx_t_7) < (0)) __PYX_ERR(0, 150, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setattr, __pyx_t_7) < (0)) __PYX_ERR(0, 165, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":165
+  /* "simplestart/ss_core/session.py":180
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
  *         """
  *          Streamlit
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_17get, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 165, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_17get, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 180, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_7, __pyx_mstate_global->__pyx_tuple[0]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_7) < (0)) __PYX_ERR(0, 165, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_7) < (0)) __PYX_ERR(0, 180, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":181
+  /* "simplestart/ss_core/session.py":196
  *         return self.__session_state_data[clientid].get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_19keys, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_keys, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 181, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_19keys, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_keys, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 196, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_keys, __pyx_t_7) < (0)) __PYX_ERR(0, 181, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_keys, __pyx_t_7) < (0)) __PYX_ERR(0, 196, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":191
+  /* "simplestart/ss_core/session.py":206
  *         return self.__session_state_data[clientid].keys()
  * 
  *     def init(self, init_vars):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_21init, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 191, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_15mysession_state_21init, 0, __pyx_mstate_global->__pyx_n_u_mysession_state_init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 206, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init_2, __pyx_t_7) < (0)) __PYX_ERR(0, 191, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init_2, __pyx_t_7) < (0)) __PYX_ERR(0, 206, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":57
+  /* "simplestart/ss_core/session.py":58
  * }
  * 
  * class mysession_state:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_7 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_mysession_state, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 57, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_mysession_state, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 58, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_CyFunction_InitClassCell(__pyx_t_8, __pyx_t_7) < (0)) __PYX_ERR(0, 57, __pyx_L1_error)
+  if (__Pyx_CyFunction_InitClassCell(__pyx_t_8, __pyx_t_7) < (0)) __PYX_ERR(0, 58, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_mysession_state, __pyx_t_7) < (0)) __PYX_ERR(0, 57, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_mysession_state, __pyx_t_7) < (0)) __PYX_ERR(0, 58, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":202
+  /* "simplestart/ss_core/session.py":217
  *             self.__setattr__(key, value)
  * 
  * session = mysession_state()  #             # <<<<<<<<<<<<<<
@@ -10547,7 +10668,7 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
  * 
 */
   __pyx_t_7 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_mysession_state); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 202, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_mysession_state); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 217, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __pyx_t_6 = 1;
   {
@@ -10555,541 +10676,541 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 202, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 217, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_session, __pyx_t_2) < (0)) __PYX_ERR(0, 202, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_session, __pyx_t_2) < (0)) __PYX_ERR(0, 217, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":205
+  /* "simplestart/ss_core/session.py":220
  * 
  * 
  * class page_vars:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_page_vars, __pyx_mstate_global->__pyx_n_u_page_vars, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_kp_u_localStorage_STORE_SCHEMA); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 205, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_page_vars, __pyx_mstate_global->__pyx_n_u_page_vars, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_kp_u_localStorage_STORE_SCHEMA); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 220, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 205, __pyx_L1_error)
+  __pyx_t_8 = PyList_New(0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 220, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
 
-  /* "simplestart/ss_core/session.py":211
+  /* "simplestart/ss_core/session.py":226
  *       localStorage STORE_SCHEMA
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
  *         self.__data = {}
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_1__init__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 211, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_1__init__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 226, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_7) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_7) < (0)) __PYX_ERR(0, 226, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":214
+  /* "simplestart/ss_core/session.py":229
  *         self.__data = {}
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
  *         """
  *         ID
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_3getclientid, 0, __pyx_mstate_global->__pyx_n_u_page_vars_getclientid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 214, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_3getclientid, 0, __pyx_mstate_global->__pyx_n_u_page_vars_getclientid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 229, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getclientid, __pyx_t_7) < (0)) __PYX_ERR(0, 214, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getclientid, __pyx_t_7) < (0)) __PYX_ERR(0, 229, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":227
+  /* "simplestart/ss_core/session.py":242
  *         return clientid
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_5__getitem__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___getitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 227, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_5__getitem__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___getitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 242, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getitem, __pyx_t_7) < (0)) __PYX_ERR(0, 227, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getitem, __pyx_t_7) < (0)) __PYX_ERR(0, 242, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":249
+  /* "simplestart/ss_core/session.py":264
  *         return self.__data[clientid][name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_7__setitem__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___setitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 249, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_7__setitem__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___setitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 264, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setitem, __pyx_t_7) < (0)) __PYX_ERR(0, 249, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setitem, __pyx_t_7) < (0)) __PYX_ERR(0, 264, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":268
+  /* "simplestart/ss_core/session.py":283
  * 
  *     #
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_9__getattr__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 268, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_9__getattr__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 283, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_7) < (0)) __PYX_ERR(0, 268, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_7) < (0)) __PYX_ERR(0, 283, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":281
+  /* "simplestart/ss_core/session.py":296
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_11__setattr__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___setattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[17])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 281, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_11__setattr__, 0, __pyx_mstate_global->__pyx_n_u_page_vars___setattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[17])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 296, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
   PyList_Append(__pyx_t_8, __pyx_t_7);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setattr, __pyx_t_7) < (0)) __PYX_ERR(0, 281, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setattr, __pyx_t_7) < (0)) __PYX_ERR(0, 296, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":296
+  /* "simplestart/ss_core/session.py":311
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
  *         """
  *          Streamlit
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_13get, 0, __pyx_mstate_global->__pyx_n_u_page_vars_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[18])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 296, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_13get, 0, __pyx_mstate_global->__pyx_n_u_page_vars_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[18])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 311, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_7, __pyx_mstate_global->__pyx_tuple[0]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_7) < (0)) __PYX_ERR(0, 296, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_7) < (0)) __PYX_ERR(0, 311, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":312
+  /* "simplestart/ss_core/session.py":327
  *         return self.__data[clientid].get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_15keys, 0, __pyx_mstate_global->__pyx_n_u_page_vars_keys, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 312, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_15keys, 0, __pyx_mstate_global->__pyx_n_u_page_vars_keys, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 327, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_keys, __pyx_t_7) < (0)) __PYX_ERR(0, 312, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_keys, __pyx_t_7) < (0)) __PYX_ERR(0, 327, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":322
+  /* "simplestart/ss_core/session.py":337
  *         return self.__data[clientid].keys()
  * 
  *     def init(self, init_vars):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_17init, 0, __pyx_mstate_global->__pyx_n_u_page_vars_init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 322, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_9page_vars_17init, 0, __pyx_mstate_global->__pyx_n_u_page_vars_init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 337, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init_2, __pyx_t_7) < (0)) __PYX_ERR(0, 322, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init_2, __pyx_t_7) < (0)) __PYX_ERR(0, 337, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":205
+  /* "simplestart/ss_core/session.py":220
  * 
  * 
  * class page_vars:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_7 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_page_vars, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 205, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_page_vars, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 220, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
   #endif
-  if (__Pyx_CyFunction_InitClassCell(__pyx_t_8, __pyx_t_7) < (0)) __PYX_ERR(0, 205, __pyx_L1_error)
+  if (__Pyx_CyFunction_InitClassCell(__pyx_t_8, __pyx_t_7) < (0)) __PYX_ERR(0, 220, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_page_vars, __pyx_t_7) < (0)) __PYX_ERR(0, 205, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_page_vars, __pyx_t_7) < (0)) __PYX_ERR(0, 220, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":334
+  /* "simplestart/ss_core/session.py":349
  * 
  * STORE_SCHEMA = {
  *     "name": "store",             # <<<<<<<<<<<<<<
  *     "visible": False,
  *     "category": "core-state",
 */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(7); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 334, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(7); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 349, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_name, __pyx_mstate_global->__pyx_n_u_store) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_name, __pyx_mstate_global->__pyx_n_u_store) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":335
+  /* "simplestart/ss_core/session.py":350
  * STORE_SCHEMA = {
  *     "name": "store",
  *     "visible": False,             # <<<<<<<<<<<<<<
  *     "category": "core-state",
  *     "identity": " clientid",
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, Py_False) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_category, __pyx_mstate_global->__pyx_kp_u_core_state) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_identity, __pyx_mstate_global->__pyx_kp_u_clientid_4) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, Py_False) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_category, __pyx_mstate_global->__pyx_kp_u_core_state) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_identity, __pyx_mstate_global->__pyx_kp_u_clientid_4) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":338
+  /* "simplestart/ss_core/session.py":353
  *     "category": "core-state",
  *     "identity": " clientid",
  *     "not_a": [" localStorage", ""],             # <<<<<<<<<<<<<<
  *     "api": {
  *         "ss.store[key] = v / ss.store.key = v": "",
 */
-  __pyx_t_7 = __Pyx_PyList_Pack(2, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_n_u__16); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 338, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyList_Pack(2, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_n_u__16); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 353, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_not_a, __pyx_t_7) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_not_a, __pyx_t_7) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":340
+  /* "simplestart/ss_core/session.py":355
  *     "not_a": [" localStorage", ""],
  *     "api": {
  *         "ss.store[key] = v / ss.store.key = v": "",             # <<<<<<<<<<<<<<
  *         "ss.store.get(key, default)": " default",
  *         "ss.store[key] / ss.store.key": " None",
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(4); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 340, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(4); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 355, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_key_v_ss_store_key_v, __pyx_mstate_global->__pyx_n_u__17) < (0)) __PYX_ERR(0, 340, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_get_key_default, __pyx_mstate_global->__pyx_kp_u_default_2) < (0)) __PYX_ERR(0, 340, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_key_ss_store_key, __pyx_mstate_global->__pyx_kp_u_None) < (0)) __PYX_ERR(0, 340, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_init, __pyx_mstate_global->__pyx_n_u__18) < (0)) __PYX_ERR(0, 340, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_api, __pyx_t_7) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_key_v_ss_store_key_v, __pyx_mstate_global->__pyx_n_u__17) < (0)) __PYX_ERR(0, 355, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_get_key_default, __pyx_mstate_global->__pyx_kp_u_default_2) < (0)) __PYX_ERR(0, 355, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_key_ss_store_key, __pyx_mstate_global->__pyx_kp_u_None) < (0)) __PYX_ERR(0, 355, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_kp_u_ss_store_init, __pyx_mstate_global->__pyx_n_u__18) < (0)) __PYX_ERR(0, 355, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_api, __pyx_t_7) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_core/session.py":346
+  /* "simplestart/ss_core/session.py":361
  *     },
  *     "anti_patterns": [
  *         {"wrong": "ss.store.setItem/getItem", "why": "localStorage  API ", "fix": "ss.store[key] = v / ss.store.get(key)"},             # <<<<<<<<<<<<<<
  *     ],
  * }
 */
-  __pyx_t_7 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 346, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 361, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_ss_store_setItem_getItem) < (0)) __PYX_ERR(0, 346, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_localStorage_API) < (0)) __PYX_ERR(0, 346, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_ss_store_key_v_ss_store_get_key) < (0)) __PYX_ERR(0, 346, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_ss_store_setItem_getItem) < (0)) __PYX_ERR(0, 361, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u_localStorage_API) < (0)) __PYX_ERR(0, 361, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_kp_u_ss_store_key_v_ss_store_get_key) < (0)) __PYX_ERR(0, 361, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":345
+  /* "simplestart/ss_core/session.py":360
  *         "ss.store.init({...})": "",
  *     },
  *     "anti_patterns": [             # <<<<<<<<<<<<<<
  *         {"wrong": "ss.store.setItem/getItem", "why": "localStorage  API ", "fix": "ss.store[key] = v / ss.store.get(key)"},
  *     ],
 */
-  __pyx_t_8 = __Pyx_PyList_Pack(1, __pyx_t_7); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 345, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyList_Pack(1, __pyx_t_7); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 360, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_anti_patterns, __pyx_t_8) < (0)) __PYX_ERR(0, 334, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_anti_patterns, __pyx_t_8) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_STORE_SCHEMA, __pyx_t_2) < (0)) __PYX_ERR(0, 333, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_STORE_SCHEMA, __pyx_t_2) < (0)) __PYX_ERR(0, 348, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":352
+  /* "simplestart/ss_core/session.py":367
  * 
  * APP_VARS_SCHEMA = {
  *     "name": "app",             # <<<<<<<<<<<<<<
  *     "visible": False,
  *     "category": "core-state",
 */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(7); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 352, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(7); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 367, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_name, __pyx_mstate_global->__pyx_n_u_app) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_name, __pyx_mstate_global->__pyx_n_u_app) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":353
+  /* "simplestart/ss_core/session.py":368
  * APP_VARS_SCHEMA = {
  *     "name": "app",
  *     "visible": False,             # <<<<<<<<<<<<<<
  *     "category": "core-state",
  *     "identity": " clientid ",
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, Py_False) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_category, __pyx_mstate_global->__pyx_kp_u_core_state) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_identity, __pyx_mstate_global->__pyx_kp_u_clientid_5) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, Py_False) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_category, __pyx_mstate_global->__pyx_kp_u_core_state) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_identity, __pyx_mstate_global->__pyx_kp_u_clientid_5) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":356
+  /* "simplestart/ss_core/session.py":371
  *     "category": "core-state",
  *     "identity": " clientid ",
  *     "not_a": [" localStorage", ""],             # <<<<<<<<<<<<<<
  *     "api": {
  *         "ss.app.init(k=v, ...)": " app.py ",
 */
-  __pyx_t_8 = __Pyx_PyList_Pack(2, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_n_u__19); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 356, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyList_Pack(2, __pyx_mstate_global->__pyx_kp_u_localStorage_2, __pyx_mstate_global->__pyx_n_u__19); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 371, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_not_a, __pyx_t_8) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_not_a, __pyx_t_8) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":358
+  /* "simplestart/ss_core/session.py":373
  *     "not_a": [" localStorage", ""],
  *     "api": {
  *         "ss.app.init(k=v, ...)": " app.py ",             # <<<<<<<<<<<<<<
  *         "ss.app.k = v / ss.app[k] = v": "",
  *         "ss.app.k / ss.app.get(k, default)": "",
 */
-  __pyx_t_8 = __Pyx_PyDict_NewPresized(4); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 358, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyDict_NewPresized(4); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 373, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_init_k_v, __pyx_mstate_global->__pyx_kp_u_app_py) < (0)) __PYX_ERR(0, 358, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_k_v_ss_app_k_v, __pyx_mstate_global->__pyx_n_u__20) < (0)) __PYX_ERR(0, 358, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_k_ss_app_get_k_default, __pyx_mstate_global->__pyx_n_u__21) < (0)) __PYX_ERR(0, 358, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_update_k1_v1_k2_v2, __pyx_mstate_global->__pyx_n_u__22) < (0)) __PYX_ERR(0, 358, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_api, __pyx_t_8) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_init_k_v, __pyx_mstate_global->__pyx_kp_u_app_py) < (0)) __PYX_ERR(0, 373, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_k_v_ss_app_k_v, __pyx_mstate_global->__pyx_n_u__20) < (0)) __PYX_ERR(0, 373, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_k_ss_app_get_k_default, __pyx_mstate_global->__pyx_n_u__21) < (0)) __PYX_ERR(0, 373, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_kp_u_ss_app_update_k1_v1_k2_v2, __pyx_mstate_global->__pyx_n_u__22) < (0)) __PYX_ERR(0, 373, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_api, __pyx_t_8) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":364
+  /* "simplestart/ss_core/session.py":379
  *     },
  *     "anti_patterns": [
  *         {"wrong": " app ",             # <<<<<<<<<<<<<<
  *          "why": "",
  *          "fix": ""},
 */
-  __pyx_t_8 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 364, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 379, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_app_2) < (0)) __PYX_ERR(0, 364, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u__23) < (0)) __PYX_ERR(0, 364, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_n_u__24) < (0)) __PYX_ERR(0, 364, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_wrong, __pyx_mstate_global->__pyx_kp_u_app_2) < (0)) __PYX_ERR(0, 379, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_why, __pyx_mstate_global->__pyx_kp_u__23) < (0)) __PYX_ERR(0, 379, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_fix, __pyx_mstate_global->__pyx_n_u__24) < (0)) __PYX_ERR(0, 379, __pyx_L1_error)
 
-  /* "simplestart/ss_core/session.py":363
+  /* "simplestart/ss_core/session.py":378
  *         "ss.app.update(k1=v1, k2=v2)": "",
  *     },
  *     "anti_patterns": [             # <<<<<<<<<<<<<<
  *         {"wrong": " app ",
  *          "why": "",
 */
-  __pyx_t_7 = __Pyx_PyList_Pack(1, __pyx_t_8); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 363, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyList_Pack(1, __pyx_t_8); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 378, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_anti_patterns, __pyx_t_7) < (0)) __PYX_ERR(0, 352, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_anti_patterns, __pyx_t_7) < (0)) __PYX_ERR(0, 367, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_APP_VARS_SCHEMA, __pyx_t_2) < (0)) __PYX_ERR(0, 351, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_APP_VARS_SCHEMA, __pyx_t_2) < (0)) __PYX_ERR(0, 366, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":371
+  /* "simplestart/ss_core/session.py":386
  * 
  * 
  * class app_vars:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_app_vars, __pyx_mstate_global->__pyx_n_u_app_vars, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_kp_u_app_py_ss_app_init_is_logged_in); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_app_vars, __pyx_mstate_global->__pyx_n_u_app_vars, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_kp_u_app_py_ss_app_init_is_logged_in); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 386, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_7 = PyList_New(0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __pyx_t_7 = PyList_New(0); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 386, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
 
-  /* "simplestart/ss_core/session.py":384
+  /* "simplestart/ss_core/session.py":399
  *         ss.app.update(x=1, y=2)        #
  *     """
  *     def __init__(self):             # <<<<<<<<<<<<<<
  *         self._defaults = {}
  *         self._data = {}
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_1__init__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 384, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_1__init__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 399, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_8) < (0)) __PYX_ERR(0, 384, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_8) < (0)) __PYX_ERR(0, 399, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":388
+  /* "simplestart/ss_core/session.py":403
  *         self._data = {}
  * 
  *     def init(self, **kwargs):             # <<<<<<<<<<<<<<
  *         """
  *          app.py
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_3init, 0, __pyx_mstate_global->__pyx_n_u_app_vars_init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[22])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 388, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_3init, 0, __pyx_mstate_global->__pyx_n_u_app_vars_init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[22])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 403, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init_2, __pyx_t_8) < (0)) __PYX_ERR(0, 388, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init_2, __pyx_t_8) < (0)) __PYX_ERR(0, 403, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":395
+  /* "simplestart/ss_core/session.py":410
  *         self._defaults.update(kwargs)
  * 
  *     def getclientid(self):             # <<<<<<<<<<<<<<
  *         clientid = get_context_var(ctx_clientid)
  *         return clientid if clientid != 0 else 0
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_5getclientid, 0, __pyx_mstate_global->__pyx_n_u_app_vars_getclientid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[23])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 395, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_5getclientid, 0, __pyx_mstate_global->__pyx_n_u_app_vars_getclientid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[23])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 410, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getclientid, __pyx_t_8) < (0)) __PYX_ERR(0, 395, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getclientid, __pyx_t_8) < (0)) __PYX_ERR(0, 410, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":399
+  /* "simplestart/ss_core/session.py":414
  *         return clientid if clientid != 0 else 0
  * 
  *     def _ensure_client_data(self, clientid):             # <<<<<<<<<<<<<<
  *         if clientid == 0:
  *             return None
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_7_ensure_client_data, 0, __pyx_mstate_global->__pyx_n_u_app_vars__ensure_client_data, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 399, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_7_ensure_client_data, 0, __pyx_mstate_global->__pyx_n_u_app_vars__ensure_client_data, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 414, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_ensure_client_data, __pyx_t_8) < (0)) __PYX_ERR(0, 399, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_ensure_client_data, __pyx_t_8) < (0)) __PYX_ERR(0, 414, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":408
+  /* "simplestart/ss_core/session.py":423
  *         return self._data[clientid]
  * 
  *     def __getitem__(self, name):             # <<<<<<<<<<<<<<
  *         clientid = self.getclientid()
  *         if clientid == 0:
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_9__getitem__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___getitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[25])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 408, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_9__getitem__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___getitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[25])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 423, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getitem, __pyx_t_8) < (0)) __PYX_ERR(0, 408, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getitem, __pyx_t_8) < (0)) __PYX_ERR(0, 423, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":417
+  /* "simplestart/ss_core/session.py":432
  *         return data[name]
  * 
  *     def __setitem__(self, name, value):             # <<<<<<<<<<<<<<
  *         clientid = self.getclientid()
  *         if clientid == 0:
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_11__setitem__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___setitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[26])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 417, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_11__setitem__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___setitem, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[26])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 432, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setitem, __pyx_t_8) < (0)) __PYX_ERR(0, 417, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setitem, __pyx_t_8) < (0)) __PYX_ERR(0, 432, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":426
+  /* "simplestart/ss_core/session.py":441
  *             data[name] = value
  * 
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
  *         if name.startswith('_'):
  *             return super().__getattribute__(name)
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_13__getattr__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[27])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 426, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_13__getattr__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[27])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 441, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
   PyList_Append(__pyx_t_7, __pyx_t_8);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_8) < (0)) __PYX_ERR(0, 426, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_8) < (0)) __PYX_ERR(0, 441, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":432
+  /* "simplestart/ss_core/session.py":447
  *         return self.__getitem__(name)
  * 
  *     def __setattr__(self, name, value):             # <<<<<<<<<<<<<<
  *         if name.startswith('_'):
  *             super().__setattr__(name, value)
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_15__setattr__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___setattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[28])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 432, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_15__setattr__, 0, __pyx_mstate_global->__pyx_n_u_app_vars___setattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[28])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 447, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
   PyList_Append(__pyx_t_7, __pyx_t_8);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setattr, __pyx_t_8) < (0)) __PYX_ERR(0, 432, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_setattr, __pyx_t_8) < (0)) __PYX_ERR(0, 447, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":438
+  /* "simplestart/ss_core/session.py":453
  *             self.__setitem__(name, value)
  * 
  *     def update(self, **kwargs):             # <<<<<<<<<<<<<<
  *         """"""
  *         for key, value in kwargs.items():
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_17update, 0, __pyx_mstate_global->__pyx_n_u_app_vars_update, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[29])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 438, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_17update, 0, __pyx_mstate_global->__pyx_n_u_app_vars_update, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[29])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 453, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_update, __pyx_t_8) < (0)) __PYX_ERR(0, 438, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_update, __pyx_t_8) < (0)) __PYX_ERR(0, 453, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":443
+  /* "simplestart/ss_core/session.py":458
  *             self.__setitem__(key, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
  *         """
  *          Streamlit
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_19get, 0, __pyx_mstate_global->__pyx_n_u_app_vars_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[30])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 443, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_19get, 0, __pyx_mstate_global->__pyx_n_u_app_vars_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[30])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 458, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_8, __pyx_mstate_global->__pyx_tuple[0]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_8) < (0)) __PYX_ERR(0, 443, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_8) < (0)) __PYX_ERR(0, 458, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":462
+  /* "simplestart/ss_core/session.py":477
  *         return data.get(key, default)
  * 
  *     def keys(self):             # <<<<<<<<<<<<<<
  *         clientid = self.getclientid()
  *         if clientid == 0:
 */
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_21keys, 0, __pyx_mstate_global->__pyx_n_u_app_vars_keys, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[31])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 462, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_7session_8app_vars_21keys, 0, __pyx_mstate_global->__pyx_n_u_app_vars_keys, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_session, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[31])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 477, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_keys, __pyx_t_8) < (0)) __PYX_ERR(0, 462, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_keys, __pyx_t_8) < (0)) __PYX_ERR(0, 477, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "simplestart/ss_core/session.py":371
+  /* "simplestart/ss_core/session.py":386
  * 
  * 
  * class app_vars:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_8 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_app_vars, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_app_vars, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 386, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
   #endif
-  if (__Pyx_CyFunction_InitClassCell(__pyx_t_7, __pyx_t_8) < (0)) __PYX_ERR(0, 371, __pyx_L1_error)
+  if (__Pyx_CyFunction_InitClassCell(__pyx_t_7, __pyx_t_8) < (0)) __PYX_ERR(0, 386, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_app_vars, __pyx_t_8) < (0)) __PYX_ERR(0, 371, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_app_vars, __pyx_t_8) < (0)) __PYX_ERR(0, 386, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":471
+  /* "simplestart/ss_core/session.py":486
  * 
  * #
  * store = page_vars()  #             # <<<<<<<<<<<<<<
  * app = app_vars()     #
 */
   __pyx_t_8 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_page_vars); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 471, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_page_vars); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 486, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __pyx_t_6 = 1;
   {
@@ -11097,19 +11218,19 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_7, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 471, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 486, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_store, __pyx_t_2) < (0)) __PYX_ERR(0, 471, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_store, __pyx_t_2) < (0)) __PYX_ERR(0, 486, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/session.py":472
+  /* "simplestart/ss_core/session.py":487
  * #
  * store = page_vars()  #
  * app = app_vars()     #             # <<<<<<<<<<<<<<
 */
   __pyx_t_7 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_app_vars); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 472, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_app_vars); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 487, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __pyx_t_6 = 1;
   {
@@ -11117,10 +11238,10 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 472, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 487, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_app, __pyx_t_2) < (0)) __PYX_ERR(0, 472, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_app, __pyx_t_2) < (0)) __PYX_ERR(0, 487, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
   /* "simplestart/ss_core/session.py":1
@@ -11173,7 +11294,7 @@ __Pyx_RefNannySetupContext("PyInit_session", 0);
 
 static int __Pyx_InitCachedBuiltins(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
-  __pyx_builtin_super = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_super); if (!__pyx_builtin_super) __PYX_ERR(0, 160, __pyx_L1_error)
+  __pyx_builtin_super = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_super); if (!__pyx_builtin_super) __PYX_ERR(0, 175, __pyx_L1_error)
 
   /* Cached unbound methods */
   __pyx_mstate->__pyx_umethod_PyDict_Type_items.type = (PyObject*)&PyDict_Type;
@@ -11193,14 +11314,14 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "simplestart/ss_core/session.py":165
+  /* "simplestart/ss_core/session.py":180
  *             self.__setitem__(name, value)
  * 
  *     def get(self, key, default=None):             # <<<<<<<<<<<<<<
  *         """
  *          Streamlit
 */
-  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 165, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 180, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[0]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[0]);
   #if CYTHON_IMMORTAL_CONSTANTS
@@ -11233,34 +11354,34 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 9; } index[] = {{1},{364},{61},{53},{39},{32},{49},{1},{60},{1},{11},{81},{35},{53},{26},{439},{91},{31},{90},{106},{10},{47},{26},{71},{22},{33},{66},{193},{27},{29},{45},{24},{30},{8},{6},{25},{21},{33},{28},{27},{60},{76},{43},{28},{48},{22},{32},{40},{23},{34},{17},{8},{26},{20},{28},{37},{36},{24},{25},{15},{20},{21},{14},{12},{33},{24},{18},{21},{21},{15},{6},{15},{39},{24},{6},{12},{45},{1},{24},{21},{9},{27},{3},{13},{3},{3},{8},{20},{20},{17},{20},{20},{28},{12},{20},{13},{13},{15},{18},{4},{8},{17},{5},{8},{18},{12},{5},{4},{7},{9},{7},{19},{3},{8},{3},{7},{15},{17},{11},{16},{11},{11},{4},{8},{8},{4},{9},{13},{5},{3},{4},{6},{6},{8},{8},{13},{10},{7},{15},{27},{27},{24},{27},{27},{36},{19},{19},{33},{27},{20},{20},{4},{8},{5},{5},{9},{21},{21},{18},{21},{21},{16},{13},{21},{14},{14},{3},{11},{12},{7},{10},{4},{7},{22},{7},{12},{11},{10},{11},{27},{13},{17},{10},{5},{5},{8},{6},{4},{5},{6},{7},{4},{21},{3},{5},{68},{32},{24},{47},{41},{88},{39},{43},{78},{56},{64},{62},{25},{41},{37},{28},{29},{79},{10},{26},{9},{15},{35},{16},{24},{24},{79},{59},{60}};
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (2767 bytes) */
-const char* const cstring = "BZh91AY&SYP#<x\000\001U\177\377\377\377\377\363o\377\367\366\277\377\377\252\277\377\377\376\177\377\377\377\377\377\357\377\300@@@_\340\300\000`\n?\004lTE\000\000H\032\nR W\267\000\004\242$OQ2\031\014F\214\203FM3L\215C \r\001\352\036\202\032h\032\000\001\241\243G\244h=!\240=M1\006\200\321\2404h\320hh\323@d\204\000)\3444h\023F\2311&\232j=4M4\030\023i\006 \003\324\036\240\000\000\001\264\200\007\250\000\000\000\000=@\001\221\003FCL\2002d\3204b\032\032d\304\310dh4h\323 \r\014\231\030C\020dh\302d\000\000\321\202d\320\000\000\006\200\002\247\244\241\372\246\231\000\r\000\000\000\032\032\000h\000\000b\000\000\320d\000\000\001\240\320\000\000\014&\2004\000\004\r\031\r2\000\311\223@\321\210hi\223\023!\221\240\321\243L\20042da\014A\221\243\t\220\000\003F\t\223@\000\000\032\000\004\210\210\020\231\031\004\311\211\243Bd\236\246\010\323F\320!\243 \311\246\203C@1\032\000\321\2106\240\032h4\030\201\240\r\r2h0\322\014\2313b\313\003\320k(\0101m\235\212\032G\207\340\237f\021\003_}\237\300\356\246\313\010\3639\274\325T^\313,\364b(\265\244\"\344\\\304\230\333m6\r\203b\033\003:\002\313{\305\320=S\243q\344\367\321\246\373\337\010\257\366\213sg\336\0223\351\244j6\304\250\270uJ\300\324\205\236\265'}h\024!\r](6.|Y']:\030\214\000\252\025\351\272\227\206\000\267oW\363j\262\2541*\250\302\363e$\227o\250\013\231\301`\215\317\234{#\200\242\330r\\j\021\342\366\346K\242\347\307rU\365\255e\216t\340J \355\235\233^\336\250{\3345\215\227\222\252\032\n\252\276&#@\217\320o\311\234}\2246\364\234\"\314\270\362\223\r\270\232q\344\204t\231;@P\240?\030\224\217\345\230\260_\323G<\035\202\367t\376\020HdS\020\231\311\261\202\2410\306\017A/E\322U\350\033\264\244P\326D\241\224\236v\273\n\371\270\264Q\335\232\r0\333:\274\311\000\252<\340\241T6\306\306\306\333M\241>?A1;\003nF\333\222f[\2252\324\303\210\204\344\222RR\265H\0214\"\302\344\276\325\214\266!\362x\\\214\3579\247G\323\233\244\002\206\323\210!\0330\330;-\267\300U\020U@B\207cPH\000!\032\353#\004\204\2125\222\245x\022\336\273\303]\342\035\342w\334\3227-I""\246!gO\200\rQ\203sr\201/\201\314F\002U\310\355;\224T9\205q\226m]u!w\010\236\360\300\371\217' \204G\236\230:\026'N\360\211\325\341\225H\325\323\252$#l\373\202\222\242\210\205\204H\003\256\306\3502\303\304Q\236R\307$f\016\000\"7D.:\266\010\020R\220\343f^\235\020!\256\r\344\017\0216\255L\266.6\224\236U\r\0212\021\255\016\3061\345\347\006\2225*Dl;#\264\027|zvZ\356f\026\030Vb\372\021JE3\324\255\212\255Y3\005\211T\302q!\340\351Xw4\025aR\260\207*>\364@\254iul\206\330\215!\003\241\0218\355m\266\306\014m\266\342\"\233\364\307\367 \352\362AA\\\220\321&\204\300\217?\304R\314 :&\221W%H\211@\205L#\315i\264dt\2344\227\007\240P\001M\250}\376\203\212N$\025I9\315!.\366\006W\301\002\206\276\366\377\022g\241\211\351\030d\321\237\325\032\251\3544\212\353\310\315\203\256\031\250u\031\345\3562\206|q^\305\242qd\3441AlT\306\326\2722\224\241\200b\213&\232.\212;\356Q\254\315\3346{\364B\321\253\236D\323M\266\302\217pa\275A\332\324H\355v$UF\335\334J\224\345i\201\027_m\224IH\321y\246i!]J\352\305\372\367FLU\266\022A\025\t\315\215\025lm\246\314\255Cm\215\r\356\301\r\203e\265\266\234\232p\005\3371\006\345\331\035\366A\260\203Sk\036\213\345\001`\365\021\312w\356\352g\241xu\256\023\023.\016\t\245fc\211\273v5\306\335\332\227\300\274\357v\352#a\232\342N\300\300\314\351CL$\"!\232dq\361\033\227\244\202sV\335\376\036\276\250\214h5\265eO\013\216k\230\030,o\277\315BB@\315!\351\030E\272\251\026\232Z\304,,\236\000c\262\304-\016\351\344bX\013T\251\200\rc\264J\223\274\326\335)l\304\225\006\241\260\256y\332\"\216\273*\254\02446\200\331\207]G\265\223\r\027\\p\034`\341\013J\3701P\212\204]\tKC7vbn\313\221#)\264\240\325-B\r\363$\023\300\265\"\006\2066\320\312o<l\274\322\265\013+\005\243L0\256\224M\326f\235\002\264\300/\204%M\032\3670f\267\037[yp\021\304\010\363yp\2502\216\032\r@4\336\204\214\254I\352\031\270\272\271\254,-$\202\355\275b\302N\202\250\024\264tQ\220s\301\036\272\330\275!\241_\000@$\333\307\001c\230#eM\226n]\264\353o.Z %E\002\361\"tHT\253\354i\022\026\001m\010\242_\301m91$\014h.%$\022\016\025\204\337""\214Ja\203\337Pi\334\375F\014\331T\033\206\016\301\202\006\224\030\246\220X\232\204\254\275\273\322A\225\330\326\253\326\020}}\314\004r\253i\263\030b\347iF\301\227\0062F\305\322V\241\\\234;0)\n\333/\226\026\270\231I\035+\221-\332\244\233\027,,\001\2667\013#\323x\235\274.\025\325B\245\344\302\tq\026\230\220bm\"\265\300\n\263%\271\261\244f\267|G\025\2016\331\370\334-.J\274\0166\270if\016\204\32759\375\320\352\227\036\230\351z\005i|\256\216\226\024\256\367?\306\215\215\233MFrF\021\216zz \327\2621\356\3004&\254g\016\335\265\220\333\010Il\034/c\227s\327.\342\235U\035KUr\305\255c\327\214q\2610C\364\006\027\364\302K\376*\232\372P[\352k\020U`\304\010\340}u\353\014\177\357\226\006\313\270\003\262\017\332\212\341\221U\n\323\001\006\n{\216\334\355\230!\213\266\036\316\2573\353\303\020~\004\363\230\t\210cH\325B\250x\257\\\031@\252L9\272\307\217c,i\217\271\260\265\013\320\0250<\3574\203\002\373\204\\-yH\366c?\314\303\030lV\301\014\361v\262\010j\r\270\027`0\341\266\030V\350\370\376P\354+\205\215\010\3722#'\374B\202\037\364\357|1\203\032\347\233=/fu\037\276 \234\325\006\252F\025AEAZ\320-\207\034\244\365y\320G\025\033\263\270\364\333\253\354\361\0216\203\362\246D\240:\236\017(`q\372o?\227\344W\223R\234b\207\236\210m\336$\0358\251\3070,GR\224\211b\363\225\375m\022\3512L\0205\325B\363\n\231\022\263\245\361\271&\245T\213\353\213\260\037u\023\273\354\212\245\321\255J$\242\242j^\251]N\020J\270\036\213\262\216\251\n\317\202\346\232\361\321\321.\"7\220\037\247\214\"\016x\021\331.}\243\326\207B\203\222\227\376:\362\215\201\355\253q\214\212u\354%)`\233\242\023C.G\2609\340k)r\345+\r\357\271\244\0174\331\361H\307\200\240\200W\255\271>\203\252\200\267\254gF\362\037-_\252OT\nP\234I[\312\004\240-\002\236\243*\223\204\355\330\315Y\303\251\236\021\350\221\207\310\300y\010iN\304zAG\344\013\344\333\261\022D\001\300\252K\212\373eH\000\332\335\267>\251\201H_\375\301Q-$\034\276}\314\335\332v\220\177\210\362<\017\343\312\305\316\017(\363+Y\036I\270\035\245\211\005FX\325\222x\211\204\257-\326j[\005\334""\341E\274\217\226{G\277 p\300\251\345\215N\370#Mr2\3128\325 \254\321U.\303\342\304\237\236\313\021h\300\247\322^7tA6\367cS\250r\217\033\265\355\231\035g\211\326\317\225\363\240\372\335\233A\235h\321\260\267\200\330\240l\035MZ\271\373\301\300\352\205\323s\021\365;\256(NSI4\250\304\274/@\2754\227\2423'\n\000\317\243\3417\274\035\335U@\320\240\017?\235a26\274\363\254\323\300\t\to\351\236\t\206d\222cI\324\024EF\270\340\215#\330\314\010\031\206\314K\203&\2530')k\264\365s\261\253R4@*p\035c\262D\256\255C\021\204\366\264(\354\254\225\244\021])\246\026HJ\035\251\266\311\262d@A\200\024P\310X\310\004\020\306\264\004\016q,r\0216@\364\333\256d\210R\205\313y@R\361b\341,\362\370V\2300\344\007g\300v\037j\215\354\026\311\312\254 \223n\205\346-V\020CF\376\345e$m\206H\250D\364f\304*jC\273\335\3724\205\200\307\007\246C\302\026\002?\340\275\360\t\266hr<e\331\220\216\261\244[mp\251\244\355I\221S&S\264\334\250eK\225\036\370\r\"\204\013\212;\321S\267~\234\313V$\030P:=k\325\300v\252\350JV\242\005-\304\024qi>\376\353W\341\2379\242\217\230o\301M\277\236\216\013\234Zo)&\307\001\351\260\250\223x \036\312\363\350S\356A\307\337\313\305\000I\357AU'\240\200\310X\336m\334\213\232q\306sp\264\370\343\263bE9\217\034\330\372\010n\0072\336\210\013\246\030\203\352\267G\027E\273\342\243C`28\301\334\341\263\356i\317@\305$%v:\332u\362)\344\215F&{\350\033\031A,e\014\"H\342\212@\226\324^\013\271 \014\317A\r\336\237(l\200\275}&L\033{L\330m\365+p`&\340\245\n\257\205Y(\231\230s\032^\215`%\017\321\223\005\347\\\265\215>x\200\202\336\206\304\210\036^u\255/S\005\3077\030T`{eoj\326\321\006^\010\002\024\010\n\352\232\270\253S\034\240\320]\227Gq+\243pC\025kk\214\331\2461\334\273g\206,\274\272R\n\232#\005\327\356<\270\334X\321I-\231\340u\023\002M/\177B=\275\336\002w\347\377\027rE8P\220P#<x";
-    PyObject *data = __Pyx_DecompressString(cstring, 2767, 2);
+    const struct { const unsigned int length: 9; } index[] = {{1},{364},{61},{53},{39},{32},{158},{58},{49},{1},{60},{1},{11},{35},{53},{26},{439},{91},{31},{90},{106},{10},{47},{26},{71},{22},{33},{66},{193},{27},{29},{45},{24},{30},{8},{6},{25},{21},{33},{28},{27},{60},{76},{18},{43},{28},{48},{22},{32},{40},{23},{34},{17},{8},{26},{20},{28},{37},{36},{24},{25},{15},{20},{21},{14},{12},{24},{18},{21},{21},{15},{6},{15},{39},{24},{6},{12},{45},{1},{24},{21},{9},{27},{33},{3},{13},{3},{3},{8},{20},{20},{17},{20},{20},{28},{12},{20},{13},{13},{15},{18},{4},{8},{17},{5},{8},{18},{12},{5},{4},{7},{9},{7},{19},{8},{3},{8},{3},{7},{15},{17},{11},{16},{11},{11},{4},{8},{8},{4},{9},{13},{5},{3},{4},{6},{6},{8},{8},{13},{10},{7},{15},{27},{27},{24},{27},{27},{36},{19},{19},{33},{27},{20},{20},{4},{8},{10},{5},{5},{9},{21},{21},{18},{21},{21},{16},{13},{21},{14},{14},{3},{11},{12},{7},{10},{4},{7},{22},{7},{12},{11},{10},{11},{27},{6},{13},{17},{10},{5},{5},{5},{8},{6},{4},{5},{6},{7},{4},{21},{3},{5},{68},{32},{24},{87},{47},{41},{88},{39},{43},{78},{56},{64},{62},{41},{37},{28},{29},{79},{10},{26},{9},{15},{35},{16},{24},{24},{79},{59},{60}};
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (2936 bytes) */
+const char* const cstring = "BZh91AY&SY\331q;x\000\001f\177\377\377\377\377\363o\377\367\366\277\377\377\252\277\377\377\376\177\377\377\377\377\377\357\377\300@@@_\340\300\000`\n\277\004Z* \002\200\n\006\201RD\220Z\250\220J!\020h\246S\324\366)=\245==\rG\243%?F\025\036P\364\207\251\247\241=O\325?JoT\310\006\312\033Pm@\r\251\2012y#\324\003!\351\017SA\247\224\017Sj=A\352\003OH\032j\"m\rM\252m52z\236\212\237\211\243T\366\247\251\222z\236\246\322i\240\r\r\032z\003Ph\321\352\000\000\006 \033P\0324\014\232\r\031\003\004\032\003@4\004\r\031\r2\000\311\223@\321\210hi\223\023!\221\240\321\243L\20042da\014A\221\243\t\220\000\003F\t\223@\000\000\032\000\0204d4\310\003&M\003F!\241\246LL\206F\203F\2152\000\320\311\221\2041\006F\214&@\000\r\030&M\000\000\000h\000@\321\220\323 \014\2314\r\030\206\206\23112\031\032\r\0324\310\003C&F\020\304\031\0320\231\000\0004`\2314\000\000\001\240\000H\210A\010h\002jy\r4\321O\321\023\3054\310\017S@\017Pi\24044\r\r\0004\000\320\321\241\246\215=&\215\001\240\000\310\003M=F\206\203K&\214\017T\327Pq\034\231M\303\325!\244x>\001\364\241\037\242H]6I\362&\326#\373u:\212\250\301\226\267\376\"\n-\211\010\275\027\264\223\033m\246\301\260lCh5P\026\273\346\256{\327:\347\036'y\031\337w\366\312\377\030\273KSy$jgB\323m\244\250\271\025J\301\247\013R\265'\222\032\250\200D8W\312\013l\336\370(N\302\376Z\323b\231\214\300\\\205\224\033\261\2243\002\343\336\260\352Ua\235<\217\206\013(\317\275\032\002\335\021\0212\344\002rn\030#{#\251\3649\007\005E\314\3419\250E\027\231rt\r\037\233G\031{\317g\233,\365(\005\252\0213\263\232\377\342\241\321q]\266\321\354\206\202\252\257=X\215\002&'\222m-\371\025\333\313q\233p\347\273\014\250\333O\025\347\340\207hO\244T@\2421/i\312\252\326u\325w0\336\"`\277\356:\024\364\241\216\361\335\267\235tyD\r\017u\301pjv\236\317k\330[\215\016\010\351\303\333\235,/]\202\322\036\352\327\253,\347H\321\032\020?{/\010\t\307\262\024'\024\210$\022\t%\tA>\036\266bv\206\334\215\267$\314\267*e\251\207\021\t\311$\240%k\220\"hE\213\300\372\226e\321\017\263\3539\035oY\256\365\315J\277:r""\010\005\000\342\010P\326\344\261\203\265\327x\n\242\n\247\000\324;5\004\240\032<IA\225Q\020X\366\215{6\332\253\237\224C\314\346\243A\026\227\227\2650U\2574\310\026\232:\001'\004\002Wz\201.\327\271F\"U\314\356_%\025\016\344\256R\333\227\337H\017\214\211\3259\230\255\016N\372\002a\206P\300\261X\356PVW\236\212s\371\t\273\0229\007C\033\005UI\"\005\202Z!c\230\022&\351)\025Z\242*\007=\203h\020H\300\330\031-\227\351\ndMQ%\313\275\\\220R\200\231\004B\202m\335|\227\227#\352;\312\037A1A\317\2672A\274\346\303\346E)\306\220c\231B\030c\253e\316\366cc\032\314aB)H\246\245J\331U\253L\301ae\035\214\224\312\207\221\322\260\360h*\302\245a\016Tw\261\002\263K\3212\033b;\354D\021R\"\231\257m\266\306\014m\266\342\"\234\024\315\365\243\257}-\030*\214\033Hh\317\327j\210\357\273\250\225\230/5t\243\177M\346I\215E\021\336\326\316\232\032\327-U95\223\001M\310}=c\226ND\025I9\322\224K\301\201\242\367\000\241\263\275\311\337\231\236\t\247\225a\233WSp\326Oe\244WbG#\331\016\310f\231\3475%\356\262\206\246X\257\254h\234\271\274\203\014\254\222\370\261F\266\021\240R\206!\222-4\325\276(\360\275F\2638\270\361:h\201\271\325\326\324\240\232i\266\330U\356\2148\364\035\355D\216\347d\212\2427/\344T\247Y\234\010\277\013\235\250\222\201\243\003[L\321B\302\266\254a\261|f\311[\241\002\"\240\347K**\330\333M\232-Cm\215\r\361`\206\301\275\226\356\2668[g\206\327\013\274b\r\334px\332\r\244\032\221\227V\374\242\000\3602\240\3120\332\226\253\302\020:\302\244!\010`\016\260\035\002\305\333Lj^\265B\314\370\035\336\345Dl\263`I\33014\235(\263\204\204D39\034\254\206\356\010\021:U\273\177{\207g\\Fd\033\032\362\247\217\3136L\206E\231\364\363\252\022\022\006y\016k\010\273]\"\343C`\204ci\342\006[Y\013Y\337'\016E\210\265\312\230\200\326[\204\251;\315n\322\227LIPj\033\n\352OTE\035v\325X(hm \333\207]7\325f\307V\373\315\247t\3061\010Z\031i&Z\221!\030BR\320\3167\0223S\r\031H\3212\033jMb\364\220rM\010'k5\351\02241\266\206Wy\3503\023F\364-&\n\271\263\2066\321\211\302\354\363\252\214]\346@\306\020\225uv0`\315~^\236\362\332F\370G\367""\363\020\2502\216\032\014\246\240\032oM\"X\223\3234\270\374\032\371\356./$\203\r\335\202\304\234\372\240R\321\326\221\2409\334\036\312\332\301!\241a\000@\222m\345\200\263\230#mM\255\305\277\252{^\207\217\272\201\353@\030$l7\226#\202\225o-\003\212\321\304\317\374\246\267i\240F\226N;\266mI\0344(9\343\002\236J|5\007\330{\205\213\225\024\036\216/\005\356p\210\351(>\252DQ5\223:\326\304\010\320zmk\275Q\0077\272\332\342\345\021b\362\221\216Ne(\3302\340\312H\330\271\325\250W6\365\261)\n\353a,.q2\222<\273$K\213T\223b\363!`\033cp\263<\354\310\356\343q\257\252\02501\244\240\243\210\213\314\210*\332D\327\020*\314\324\273K*F\225\373\3429,\t\276\337e\220\2648V\000pk\206\216\220t\r\203?;\212\035\025\312\246Z`\201\\a+\311[\256\264\025\266\367?\227\033[w-Fs\006\021\232z4A\263h\313\306\200hMY\233\367n\254\306\352!%\320\342\033\336\223K\215\271L\307b9^9\216\363\030\326>\363\034\327qzH\177`lt\315\204\327\363\324\336\341\002\353n8\300\243\202\020\\\017\323\340\261\313\343t@\333w\200va\371Q\\s\005P\2561H1R\2767\277=\343B\030\275\340\366\365\276{\372M\210;\344\315C\0214\2064\215d*\243\302{\000\312\005@a\035Ms\367M\240\206\230\376M\213\220\277\350\251\211\376\377\271\006&\027\210\274[\022\221\330\214\376\223\014a\263[\010g\205\267\230CPn@\275T\270\r\346\321\215/\217}\375Gb\270\331\211\0376Df\377(PC\360\373\317\004`\306\271\315\236G\331\235\207\347\356\005\363\230K_`l\030\320\311\220<\002\224\302\372\372\010#\224\033\341s\264\364\026\216\031\303ET\016R(\306\240\035\235\277X(\023\266\377\356\036\253\3345)\300P\361\305\r\274\000GDT\345\030\226G`\224\244\262_\376\323\351Q/)\231\254\030*b15\307\210\350\217\366:\223\315\337\254\306\031\277fo|_\347\247;\355\315R\007-\202\232\252S\246\324\325S\316\256\025M\365/\253H\251\274C\275\353z,b\247\340\205D\2515\013\244\023l\241\317`\204\034\340E9\353\263]\006\217<\022\203\230\227\374;\022\215\240\365u\300\301E;\026\211JX&\350\204\320\325\350\351\034\340a\242^\272\305\362;o\016N\207\344\344\237C\370\256\231\367\314\n\207\t~\002\212\021\024\005]Ufv\245~*""\323T\276\356\205)\036l\255K\364\277%\005|}\252N/4\206V<\255\344\364G\304\343\224Q\200\3660\323\035\210\371U0\nZ\311\222\304H\300\016\013\t\360\372>\372\245 n\377#\223a\201\204k\376\340\240g\305v\265\0365.\006~V\233Mf\352\273B\214no\t\031\307\246\257dx\207\030;k\002*2\315ZO\324\230J\361]f\245\320_\302Qr\005\333\235\223\340\2207\300\251\342\215O\000#:\346h\3129u \254\321U%\214\2664\345\276\370\220\205\001\334t\323\341\214\033\013\210*6\320\221~\232\224\027\310\340\250\314m?\222\263\277\\\226gd*\004\224\225*Z]\201-\301,\334o\337bDV\212\301U\344\023\264\345\t\352\361/\002tM\004\300\243\022\374]\237\336\377\246@i/\3743G\223\000kk\373\226\370\003\270\252\250\032\352\000\361\371\317\253\202\r6V\243e\237\216zkd^@ht\n7\334\237t\277M \030\322\300M&\246\224J[\306#\306\353\271\363\305\352\2029\035\247\215\315\350\366\374\377a\315\357\373U\337\367\000|_[\327\370\330\316:$\256\222\206\203\232\363RhdwV\305\251\004[Jiu\244%62\342\256\033e-2;\241\264\240\254\305\316\342\"\216\347\372O\027|\205\361\256-\211\336\306\351rW2b*Ei\200\334X\341\342\035,x\244: C\307\367\240}\2306r\026/r\030Ot\260U'<\014\344_\365\364D\336\000SH\024\341\221+\265O\2715\304k\267\365C\003\360\016\000HH\034!\2606\260.\033\306\337\376l\273$&e\217\272\023\373\353U\222\365\235\314\233\253D\353\373f\023m&\354\253\001\236\205\000\266\244\352\204\333\210\246\225j\276E\3620B>\033\324\001\016\"\361L\326\244\010m\310\024\224+E\213\213\235\245*\355\344X\251\032t\022\037vE\266\365\273>\234\212\254\202\366E\325EH\362o\230\001z(h\2576\312\233\004\221_\323eF\014\3711\342\231\354 \0175\352Z\213\330\367td\221'\300\374B<\335@R\240\271$\2675%1\261\361\2047\332\340\037L\347\010\335n\217\366zY\"\273\343,c\177\301\231\203U\271\303\304\240`\252\324\262\367\177\207bi\256\216\346\221\1776\" \031\000\321\2204\301\316\306s\260\201\247ii\030z\343\340=\232Dy\274\r\251L(Yl\347^,\205\237kp\353\354<\253k\033$K\222Lf\023\206\\\"\255\364\373\347\233\203,:\202-\274\3306\320\341L\263\243H\201\004~\256\000\220Dl)\235\306\204\371\220\261.\330\220D""\245\325\341=\202\246$\372\003A\004\020\217WJ\371Y8c\244\031\313\262\301\270\225\202D\023\276\273:\272\220&\030\264\326]\263\2445<\304o2\335j\243\023T/\343\323\273\032\352@\261\230[q1ca7\314\322\371\325\211\207\250\327\364h\023^\207\377\027rE8P\220\331q;x";
+    PyObject *data = __Pyx_DecompressString(cstring, 2936, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (2647 bytes) */
-const char* const cstring = "x\332\225X\333s\023\327\031\307\r\001\003v\202\013\264Ig\332YO\322`\265T\256\031HJ'\236\214\n&qZ\010F$\231N\246\263\263Hk{cY\222\265+\0335\351\214 \030\326\027\241%\330f\261M\263&$l X\362p\363E\016<\366\321\217~\364\264\273+\351\311\374\t\375\3169\273\253\325JvS\215\255\335s\316w\375}\267c{wR\360\321r\223\205\314\315\374\360c#y>?;\223\227.\345\347\226\326s\243\3711U[\274Bv\364\331[\206\370$\177/\343$\376O\362\302N,\341\337\223\312\372|\232\362\2657\353\271\244\236\276ZH\016\032\017T\343bz=7iL\177\017\342\264\371\224!g\214G\351\302\035Q\277\241R\241H\200\t\371\205H\214\351bA\2141\2365R\263\372}\331\230N\351\3033@\241_\032\204%X\201\025\030\243CT \304\261a\201\013\256\347D[\016\230\010f\255\347\206\212\223c\371o\221\321\266\200\342\345\224.e\364\324\003c~0\377\335\"\262\025K\262X\215\321\363\332\302\240>:\0012(\236\367:-j\362\254\347\246\nOL\361\372\340\234\266x\317$c\242QK\224>;j\214?D4\017\306\013w\316\203\243\206:\243\337\274N\371\333\374\376\366\017N\322\376\243\357\265\235\360\331\232\257+\306\375\333\224\357T;\0107\245\361,\317s\221\2607\036\r2\002\333\324\323\322z2\022f\017P^\257\327C\025\223Rql\026\374\310/\317\2261\203Vm\371\032r\360\322\r@\270$\347\223\0366\3617\252\2252&\262A. \0242Kzz\002@\0011\020\000\300S\237V\365t\246\360\305\2621<E\375\231M\264\305b\221XU\262\302\3231}\352\237\0242\307\230\376\312\230\2362C4\255\332\010\352\342\023P\324l\244n\025f\177\320o_\326\245+\332R\n(\366\033\231\2646\177\227\240gL\017\345G\276\317\337\033\321\2072\000\021\250\321\026\277\314O\315\347\247G\22021\253g\026\214\211\205\374\344E\355\351\2541\266\360\316~/e\244\245\374\355\305?Rv0\013O\245\302\014\304\366\253\342\365\207 \320\030\0277\t5B\250\334F\224}\370\010\302D1Q\216\322\357_7f\037\351\342u\375\362\"h\316\337\037\322\226\236\000\232\020Icx\030H\242\224\236\226\213\227\323\372\3625c(\211|p\246\302\344\305\302\354\014\000\2022\360aF\037V\300i\304\344\215& +&\265\205!]\274\251\337\031\321\2239\222)\213c\300\237_\274C\370\211h\344\001\026]\234yT\274y\013\305\005\002""\201\":\212\200\221F]Y^\270|W\037VI\242\333\225\247-?E\247\023\013z\016\025\033\336\303\032K\006\025g\036\027\277P]f9iIV{\2710'4q<\035\212tu\261A\232\013\267\036gB<$c \302\205yZ\210\004\231D\353\357=;\235:\264\245%my\2348`Y_)\330!\023\222\363L,\316\242\323\327(miP_\236\323\257\245\000e}(\345\362\327\026\323\317\204\200\315\024\3460\306<~\215\"\tL\204\020^\210\220\205\275\303\020\263\312\316\265\266\034\240\022\255\007=\224-\301\030Z\200\210\030S\017!YH\261\342\334r\365;\324\3156nT\320\243\\\0364Y-\313\343\214\035\021\341\354h\2246\377\215\241\344\3101\001\023\362\\\313)z\372\002xb\333B\362\306\230S\210\266\037\331\021Q=c\033KYh\346\337$$\2316\237\264R[%\004\256,4O\245\213\340CE-\213enX*\207\002\221\030\373;^\000\2607\353-A\266\223\211\207\004$\345\212ZHI\300\210\332b\210\r79Z#\2644\276\311\343\241ln\260\273\360\364\006\232&\026.$:\320G\ns3\304\356\rgM\365]\347;U\374\372\n\004\003\265\332\222\316\377I\000N\230\006SD=\221\317\023\026\360\014g\025\231\250@N\202\254-\214\2208\027\223_\"\370\347\222$2\250#\341\tl\214e`L\351\013\217a\246\2228\270\312\337\034\274\245\014!\201\266\372\313fH@\227\334x\200\235\371\340t\233k|\355\247\"g?e\003\002\325\315\360T8B1\202\020\343\316\306\005\226\332oy\256\247\357VV\006\236t\026\001t\014GR\021\377IO$U\301s\275\321\020\013\231\023\023\274<O\243<\362\236e\200\275\264\337l\3567[\t\022M@\266\370Q\262\2212\337pn;\373\\Ok?\231\262\346f\017\325lu\211.\026\216\017X\331Y\"h\245\372m\242Oz\320\230\355/\357+0\275\373\241\263\364\034l\355?\350\371\321\367\214\321\202\264\234\237B0\231\275e\361Z\025*\021\254\002\217\205\346@\210eb\250\252\257.\353R\nF\032 X\026W\257\003+\310;G%\201\210v\201\355Eb\3603\306\366F\372Y\374\212\245\226\2236A\341\225\241\260\341\031e\210\023\224\353\022\342\240\307x\177\006X\377\303\343\276\2514S\256B\257\270\311\364W\320\230\270\273\351\230P\234u]\252H\347\240\320h\030Ta\004B\013\2528E\033\200\033k=\253{\216O\\~\240=\247\027\230\306\364\241tV\362\300)\335\263)\221\303I\274\266\342e\306O\350\346x\n~z#\301x\210\245Je""\340;u\212\376\310w\332o\026.M\237J\234\203\337cp\023\244O\262\347\204\323l'm]MO\264\373?\364\267\321\2763gN\373\313\257\253\316\332\2079\240\017~\343\032\254d\"\332\327#\347\221y\237\201Kk\331\020\303\224\325\256@\371\245\213\332\322ct\001X\034\203\013L~\351*\\S\354\202A\235\354\202Jl \003\332\274\276@-\301\225\364\376\327Uoff#M\215k?\214T\261\037\027\014\231J\316\241or\215e`\036\222:t\026$$\270~{\002\335\242\260I\264\375\327\220\313VW\353!\233%)\345>8qd\202A\006F(\035\205\256\312\306\302<\334Q\241\261\300\017\335\017ui=\2754\r9\200\032/M\227\357q\220\027e{(Y\3136\370*\214|%#\033\346\3431\226&#\235\206\266\306\330gH\265\343\335\232\372\366\036Ri/P!\330\013\322\037\031>\021\016p\021\270\301\305\"q\201\013\263<\352\354\0018\351\212\304\0224\350d\240\265\333\316\340\226d)\201g\230\005\247h!\306\004\330\263L\240' \234\243\255Sl'\376%5K\233O\236\246\203\221\000MW\361\252\223;G\323\235\361p\000\303gV\026<`\264\204\005\250\025d8Z\232\325E\343\313\214\003~\373\025\217@\274\262\255)\371\320\315\241\r\264+$\254\230\240o\374\206\240\2419<\314\010\036\210\207\007\340\020v=\003\240\237\207\253P\227\320\035\342:A`/h\351e\000\002\370\364\202n\002\027Z\340>\000\317D4\006\372z\023e6\273\226\316\024\252zD\014\257<\"\306W\356\363\033K\263\323\313}F\273`E\001q\263CE\270\267\300\272*[\364\246\356:\342\342>B\036\271\367\020\364a\006Am~G\004\232\211\014\204\331X\024F+\016\231\375\342\204\322\265I\334vn\022\370\234;|5\336\022d\366.\215\341)\021\201\370\262\205\345^i\023\351*\255\220K\321H\024$\306\330(\003U\000\237\2768\023\"\016\306\330\020\370\035,]\005x6\324ibR\036$\370\263K`\302\001\326\234F\330V\023%\2073\360b\025a\311\231j\267:K\207\271\304\251\013\013\222\314\274\227E\377\230\3401\013?\300\t\335dH\307\243,\350\200\213\036H'M%\036\347\202x\366\343/\276\237\343\271\263!\026\212'L\343/l;\\\\\351^\216\217\363\354@wb \026\tw%k\326\266\356Z\331E)[\025\237\322\261\272u{\262o\265\266~\245\376\r\205Y\255\255\023}\342\307\322Q\251o\345\025\337\263}\317`\347%1,\373d\277R\263\322\370\247g\215""\317\336\376W\337\312\251\216\244\357\371K[v\354\225\336Q\032\225\226\325\332]\342\021\304\263Z\267GjY\253}Y\354K\372Vk\367X\247/\213\237\313G\224\243\312\200\312\240\375]\342!\3613\271QnA\344\207\345\237\254\374\342\267j\213\n\007\277\224;\344O\325\032\304 Ho\313}J\r\250\331\215\324\034\222>/SS\277V[\267R\327\2504(\036`}/\353\003\302\275\325\010\261=h\365\256|H.\255\017K\333%A~\013\233W\267\033\026}\362\016\020\326\2446\256a\345o\201yG\020:\226\237U\344b3W\3664\2515j\303\246\352m\262W\263\215\331\026\202L%\341!\351\357\312^\245C\351DH`\226\375J\037\002\003Y\373\002\340\364\202|X\331\2568tK-\222o3i\373P<\235\222\020\317ay\033\302\270:\337ni'8\376\007\004J}\245\021\333\tI\215\364\212\334\260I`\034h\023d\353\024\037\204K|\027\354m\207\010w+\214\013U3\224\007Pz \261uV\202\254\3255H?\305\231\260Ma\236o\333R\337 \325A.~\244\264\270\362\310A\266\006Zm\24225\245\300\266\341\210\271\316\254\030\375:\333G\244;C]\346\3246\211\301\\\360\372\242\364W9\250\374F=\236m\\\335\275W:n\346\315\307f\020\2457\345\006\271\021\211\003\037_W \\\010\2116\351U\371\rd\353\252i\353\207\n\241\021\337\227\020\004;\267\354\250\207\327.\000\313\204\252^\374\213\\\263j\262z\2247\325\206\n\326\023r\003z\264K\035$\031\177\005\334=@WVL\346~Hmt\354\257l\375\271\324\367\374g\325\363\327JKVm\251\226\226-\216t<\004\261~Q\356\330H\\L\336#\267\0032\307\2625\016&\022\220c\200\374>\225\371\277X\255x\275\236e\262\361y\337\177\001\002\360z\212";
-    PyObject *data = __Pyx_DecompressString(cstring, 2647, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (2791 bytes) */
+const char* const cstring = "x\332\225X\335S\033\327\0257\215\343O\210\255b7qf\332Y&i@\255+\212\007'u'LF\265qB[;`9\311t2\235\235\265\264\300\006\241\025\332\025\240\306\235\221\035\260\005\006k\035\003^>\334.\216So\355\030\211\361\027 \210\375\330G\036ydZ\355J<\341?\241\347\336\273\273Z\255\004M\031\320\356\275\367\234s\317\371\235O\341\331G\301Ovy*\237\272\235\033~\252\307/\345\346fs\322\225\334|fsy$7\246f\227\256\223\035m\356\216\236x\226{\220\262\023\377'~y\037\226\360\357)es!Iy[\352\265\345\270\226\274\221\217\017\352\217T} \271\271<\245\317|\007\342\262\013\243\272\234\322\237$\363\367\022\332\244J\005y?\023\364\211|\204\351`A\214>\236\326G\347\264\207\262>3\252\r\317\002\205ve\020\226\240\005\276@\037\031\242\374A\216\r\211\\`s9a\311\001\025A\255\315\345\241\215\251\261\334?\220\322\226\200\215\253\243\232\224\322F\037\351\013\203\271\177.!]\261$\223U\037\271\224]\034\324F&@\006%\010\036\273Fu\356\315\345\351\3743C\27468\237]z`\2201\341\260)J\233\033\321\307\037#\232G\343\371{\227\300P]\235\325n\337\242|\315>_\313\307gi\337\311\217\232\317x\255\233o)\372\303\273\224\267\265\005\204\033\322\004V\0208>\344\211\206\003\214\310\326u54\235\345C\354Q\312\343\361\270\251\215\270\26416\007v\344V\346\212\230\341\326\354\312Md\340\225I@\270 \347\363.6\366g\252\211\322'\322\001\316/\346S\031-9\001\240\200\030p\000\340\251\315\250Z2\225\377jE\037\236\246\376\300\306\232#\021>R\226,\377|L\233\376\033\205\324\261 \315?\227\362\263\200\360\3377n=\326g\206\364\361\3046\200#=M\254\265\3043P\211\252\247|\255^\n\264\337\230}\202\2503@\224\340\303l(\2140\217\260A\236\t4\235\217DY\200\177\010E\214)(7\231\321\256.\025cF\373\203,\023\251s\023\"m\345\24664J\374EB\024D#\266\225q\010T-)\353\323\217\353\211\030mfI\237L\301\r`\210>3m\204\336\214\352\320\266^\037\275\223\237\373^\273{U\223\256g3\243@Q\253\247\222\331\205\373\344\026\000 w\355\273\334\203k\332P\n\\\017Hd\227\276\316M/\344f\256!\020\023i-\265\250O,\346\246\006\262\317\347\364\261\305\017j=\224\236\224rw\227~KA\264PL\230\243\264\207\267\364\271'Z\342""\026\262nj \367p(\233y\006N\205\200\322\207\207\201$L\201\352\033W\223`\236>\024GW\332#rj ?7\013\372\243Dx\234\322\206\025\320\0211y\3021\010\316\251\354\342\220\226\270\255\335\273\246\305\227I\300.\215\001\177n\351\036\341'\242\221\013\261h\344\224\333wPx@<\240\300\032AvH#\216d\313_\275\257\r\253$\337\254\002\220]y\216N'\026\265e\224\363x\017\337XPhc\366\351\306W\252C-;-I.\017\027\342\304:N\240\203|G\007\033\240\271P\323i&(@N\370y.$\320\"\037`bM\277v\357\263\337\221\315d\262+\343\304\000S\373R\3016\231\220#(\316\320\351[T63\250\255\314k7GI\0209\354\265\304\3642A`3\204\331\2241\216\337\242H\036\331#\021<dboS\304H\366\376\246\206\243T\254\351\230\233\262$\350C\213\340\021\010U\210?R3pr9\312.*\252[\327K(\225\016\013\352\314\312\351\266\373\216\210\260\027V*\273\360\255\256,\223c\002&$zvY\321\222\227\301\022K\027\0227\372\274Bn\373\201\205\031\225\025\254c!\n\215\370\233\202 \313.\304\315\320V\t\201#\n\215Si\000l(I\275D\221\031\346\225C~>\302\376J\020\001\354\355J\\\200mg\242A\021I\271\256\346G%`D\225&\310\206\352l\025\032*\253P\347vS\0267\350\235\177>\211\232\232\211\013\361\016\244}~~\226\350\275e\313+\277k\177\2476\276\271\016\316@\025\277p\347\377$\000#\014\205)r=\221/\020\026\260\014G\025i\354@N\234\234]\274F\374\274\021\377\032\301?\037'\236A\025\t\017\002\372X\n\272\245\266\370\024Z;\361\203#\375\215\376_\210\020\342h\263\276l\207\004T\367\255\373\350\371\217\3175;\272h-\305_\370\202\365\213T'#P!\236bD1\302]\210\212,UkZ\256%\357\227f\006n\036&\001T\014[P\021\373IM$Y!p\335\341 \013\221\023\021=\202@\2438\362\\`\200\275\260_o\354\327\233\001\022\216A\264\370P\260\2214\337r|\260\327\271\256\246^\322\354\215\315.\350\221\306k\007\013\307G\315\350,\0204Q\275\026\321\347]\250\333\367\026\327\025\030\"z\241\262t\035k\352=\346\376\301\343\316H^Z\311M#\230\214\332\262t\263\014U\002\264\002\213\305z\334|QV\337X\321\244Qh\300\200`\221_=6\254 \356J\373\266-\267@h\213\310v#\301\370\031a\273\371^\026\277b\342b\322:H\305\"\\\266<\243\364\304\004\345\230\216l\364\330\003_\002""\372\177u;G\250z\312\221\372%#Vo\t\215\341\t'\035\023\214\262\216i\217\324\022\n5\213A\025\232\"\024\245\222S\264\001H\262\346\263\274\345\370\304a\007\332\263[\201i\014\033\ng\005\013\354\322\335\333\022\331\214\304k\323_\206\377\304NN\240\340\267\233\017D\203,UH\014ok+\375\251\367\234\317He\232n\215\365\303\337)\030Q\351\263l\277x\216m\247\315\231\371L\213\357\023_3\355=\177\376\234\257x\216\266W\003G\2235\006\030\030\226\213\272\026\236\234\312\315<\271\314@6\363\024u\374\2451\230Xr\231\0330\227X\031\202J\327e(\033\223\332\340\267\244#\033\363\n$\017\214\214\017\277);\212\031\225st<\373\3755\302[\244$\316\020\322\206\354]\336\340\032KA\003$\211g\317@\210_\355\356\004\032\233\260J\264\365-\314\241\253\243\326\220\315\202\224b\033\310(a\240S\252(\314\2536\002&\020`\240\251\322a\250\263l$$\300\324\n\245\006~\351^\310K\363\351\241i\210\001T\212i\272x\217\203\270(\332C\301Z\264!\224a\024J\031\331\220\020\215\2604i\3624\024:\306:CW\333\336\3159\300\332CWZ\013\224\010\326\202TLF\210\205\374\034\0173]\204\217\212\\\210\025P\255\367\303I\007\037\211\321p'\003\305\3362\006\227$\363\022x\206X0\212\026#\214\237\275\300\370\273\374b?m\236b=\361\037\311Y\332x\n4\035\340\3754]\306*\266\237\023@\207\216v\256\237\246\333\243!?\206\321\3100x@\323\t\211\2203\310\000\2644\253*\036sln\260^qs\304+K\253\202-\235\034\332@\273b\314\364\r\372\304o\010\"\232\303m\216\340\202x\004\000\020a\330\325\007\367\0130$u\210\235A\256\035\004v\303-\335\014@\001?\335p7\201\r-p=\200g,\034\201\373\272cE:;\226\366P*{D\024/=\"\312\227\356\013[K\263\302\314yF;`E\216q\262Cf8\267@\2732[\364\266\346\332\374\342<B\0269\367\020\364!\006Am|\262}\264\300\373\273X1\304\2134\303\367\205\330\010\3726\215\235g\275\330Aul\022\000\354\233\004H\373\216P\216\267\000\236\265Kc\240\nD \276ha\032Z\330Dw\025V\310\2700\037\006\211\0216\314@^\300OO\224\t\022S#l\020\020\010\024\206\003\201\r\266\033\350\024\273\013\276\232\211L\310\317\032\375\t\353j\340e3\006^\314\264,\030Sn\3623\357\3000\233\2338\224aA\202[\360\260\350?)\002f""\024\3728\261\023kB:x4\314\302uhE\323\244\342D\243\\\000\017\006\370C\350\345\004\356B\220\205\214\n\321\370\0033\303\234KwsBT`\373:c}\021>\324\021\257X\337\271\177u?\245\354T\274J\333\332\316\335\361\236\265=U\253U\357(\314\332\236\312\2047\361\231tR\352Y}\303\373\342\360\013\330y-\021\222\275\262O\251X\255\371\335\213\232\027\357\377\253g\265\265-\356}\371\332\216\275\207\244\017\224\032\245am\317\376\304\t\304\263VY-5\254\3579\220\350\211{\327\366T\233\247\007\022\027\345\023\312I\245Oe\200\357M\304\327(]D'\325R\343\352\353G\325S\351\212\264\213H\371PnX\253<\262z\244^\355M\237_p-\324\254U\036H|)\327*\256\227\273v\270\216\310\273dF\276\250\002M\025\350\272ZY\243\270\224\243H,\342n\004\302\032\304_-\035\227\177\264\372\346/\325\006\025\016~*\267\311_\250\025H\017Qz_\356Q*@\213\2036-,\355\253\326M\231n`\375(\355\005\302C\345\010\261\231D\335F\271\260>.\355\226D\371=lu\345AX\364\310{AX\235Z\263\216/\177\017\324;\201@7\341+#\027\253\271Z]\247V\250\256m\257\267\310\216\244k\322\r\004\360R\302F\351/\312!\245MiGH`\226Z\245\007\201\201\264}\005pzE>\256\354VlwK\r\222w;i\207Q\230\330%!\236\343\340\030\300\270<\337Ai\037\030\376\033\205x\315\251\304nBR!\275!\273\266q\214\rm\202l\245\342\005w%>\004}[\300\303\235\nC\270+\3158X\257tI?\306\016\337\2450\020=U.\251\022\"\371S\245\301\021.6\262u\020n\021\025\371\250\340\277f\354\030\307\231\351\212\237\247{\210t\273G\213t\337%1\230\013^_\225\376$\007\224_\250\247\3235k\007\017I\247\215\360\370\314\360\225\364\256\354\222k\2208\210\312\267\025\360\n2\270Y:\"\277\203t]3t\375D!4\211\337K\010\202};\366V\301k\007`\302\020=\253\022\177\224+\326\014V\267\362\256\352*a=#\273\320\243Ej#1\3673\340\356\002\272\242\2341\366\203j\215m\177u\347\353R\317\313\237\224\017S3\372X\265\241\\\3645\330\242\256\021\\\372\252\334\266\225\270\210\\-\267\0002P*lL\304!\247\000\371\303*\363\177\261\232\376z;\315\244\243\013\336\377\002\355\035\364\215";
+    PyObject *data = __Pyx_DecompressString(cstring, 2791, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (6095 bytes) */
-const char* const bytes = ".\n    \344\274\232\350\257\235\347\212\266\346\200\201\347\256\241\347\220\206\347\261\273\357\274\214\347\224\250\344\272\216\347\256\241\347\220\206\345\256\242\346\210\267\347\253\257\344\274\232\350\257\235\347\212\266\346\200\201\343\200\202\n\n    \342\232\240\357\270\217 AI/\345\274\200\345\217\221\350\200\205\346\263\250\346\204\217\357\274\232\346\234\254\347\261\273\344\270\215\346\230\257\346\265\217\350\247\210\345\231\250 localStorage\343\200\202\346\225\260\346\215\256\345\255\230\346\234\215\345\212\241\345\231\250\345\206\205\345\255\230\357\274\214\n    \346\214\211 clientid\357\274\210\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\357\274\211\351\232\224\347\246\273\357\274\214\346\234\215\345\212\241\345\231\250\351\207\215\345\220\257\345\215\263\346\270\205\347\251\272\343\200\202\n    \346\265\217\350\247\210\345\231\250\346\214\201\344\271\205\345\214\226\347\224\250 ss.localStorage()\357\274\233\350\267\250\347\224\250\346\210\267\345\205\261\344\272\253\347\224\250 ss.app\343\200\202\n    \345\256\214\346\225\264\347\224\250\346\263\225\350\247\201\346\234\254\346\250\241\345\235\227 SESSION_SCHEMA\343\200\202\n    \346\227\240\346\255\244 API\357\274\233\347\224\250 ss.session.update(k1=None, ...) \351\200\220\351\224\256\351\207\215\347\275\256\346\227\240\346\255\244 API\357\274\233\346\225\264\344\275\223\351\207\215\345\206\231\357\274\232ss.session[key] = \346\226\260dict\350\257\273\345\217\226\357\274\214\351\224\256\344\270\215\345\255\230\345\234\250\345\217\257\350\203\275\346\212\233 KeyError\350\257\273\345\217\226\357\274\214\351\224\256\344\270\215\345\255\230\345\234\250\350\277\224\345\233\236 None\346\234\237\346\234\233\346\225\260\346\215\256\345\234\250\346\265\217\350\247\210\345\231\250\345\210\267\346\226\260/\346\215\242\350\256\276\345\244\207\345\220\216\344\273\215\345\234\250'\346\257\217\344\270\252\347\224\250\346\210\267\346\234\211\347\213\254\347\253\213\345\211\257\346\234\254\357\274\214""\344\272\222\347\233\270\347\234\213\344\270\215\345\210\260\345\257\271\346\226\271\347\232\204\344\277\256\346\224\271?'. \346\217\220\347\244\272: \346\234\215\345\212\241\345\231\250\350\277\220\350\241\214\346\234\237\351\227\264\346\234\211\346\225\210\357\274\214\346\234\215\345\212\241\345\231\250\351\207\215\345\220\257\345\215\263\346\270\205\347\251\272\357\274\233\346\265\217\350\247\210\345\231\250\345\210\267\346\226\260\344\270\215\346\270\205\347\251\272\350\247\201 api \345\255\227\346\256\265\345\210\227\345\207\272\347\232\204\347\255\211\344\273\267\345\206\231\346\263\225\346\212\212 app \345\217\230\351\207\217\345\275\223\346\211\200\346\234\211\347\224\250\346\210\267\345\205\261\344\272\253\347\232\204\350\256\241\346\225\260\345\231\250\347\264\257\345\212\240\345\234\250 app.py \345\256\232\344\271\211\345\210\235\345\247\213\345\200\274\n    \345\272\224\347\224\250\347\272\247\345\205\261\344\272\253\345\217\230\351\207\217\357\274\214\346\211\200\346\234\211\351\241\265\351\235\242\345\217\257\350\257\273\345\206\231\357\274\214\344\270\215\345\220\214\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\350\207\252\345\212\250\351\232\224\347\246\273\343\200\202\n\n    \344\275\277\347\224\250\346\226\271\345\274\217\357\274\232\n        \345\234\250 app.py \351\241\266\351\203\250\345\256\232\344\271\211\345\210\235\345\247\213\345\200\274\357\274\232\n        ss.app.init(is_logged_in=False, coins_today=0)\n\n        \345\234\250\344\273\273\344\275\225\351\241\265\351\235\242\350\257\273\345\206\231\357\274\232\n        ss.app.is_logged_in = True    # \344\273\205\345\275\261\345\223\215\345\275\223\345\211\215\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\n        val = ss.app.coins_today       # \350\257\273\345\217\226\345\275\223\345\211\215\347\224\250\346\210\267\347\232\204\345\200\274\n        ss.app.update(x=1, y=2)        # \346\211\271\351\207\217\346\233\264\346\226\260\n    \346\234\215\345\212\241""\347\253\257\344\274\232\350\257\235\347\212\266\346\200\201\357\274\232\346\225\260\346\215\256\345\255\230\346\234\215\345\212\241\345\231\250\345\206\205\345\255\230\357\274\214\346\214\211\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267(clientid)\350\207\252\345\212\250\351\232\224\347\246\273\346\225\260\346\215\256\346\214\211 clientid \344\270\245\346\240\274\351\232\224\347\246\273\351\241\265\351\235\242\351\227\264\344\274\240\345\217\202\347\232\204\346\234\215\345\212\241\347\253\257\345\217\230\351\207\217\346\261\240\357\274\214\346\214\211 clientid\357\274\210\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\357\274\211\351\232\224\347\246\273\357\274\214\345\255\230\345\206\205\345\255\230\345\272\224\347\224\250\347\272\247\345\217\230\351\207\217\357\274\232\345\220\214\344\270\200\347\224\250\346\210\267\345\205\250\345\272\224\347\224\250\350\257\273\345\206\231\357\274\214\344\270\215\345\220\214\347\224\250\346\210\267\345\220\204\350\207\252\346\234\211\347\213\254\347\253\213\345\211\257\346\234\254\357\274\210\346\214\211 clientid \351\232\224\347\246\273\357\274\211core-state\350\257\273\345\217\226\357\274\214\351\224\256\344\270\215\345\255\230\345\234\250\350\277\224\345\233\236 default\357\274\210\346\216\250\350\215\220\357\274\211\347\224\250 len(ss.session.keys()) \344\270\215\345\255\230\345\234\250\357\274\232\350\277\231\346\230\257\346\234\215\345\212\241\347\253\257\347\212\266\346\200\201\345\257\271\350\261\241\357\274\214\344\270\215\346\230\257\346\265\217\350\247\210\345\231\250 localStorage\346\265\217\350\247\210\345\231\250 localStoragelocalStorage \351\243\216\346\240\274 API \344\270\215\345\255\230\345\234\250localStorage \351\243\216\346\240\274 API \344\270\215\345\255\230\345\234\250\357\274\210session \344\270\215\346\230\257 localstorage\357\274\211\n    \347\224\250\344\272\216\345\234\250\351\241\265\351\235\242\344\271\213\351\227\264\344\274\240\351\200\222\345\205\250\345\261\200\345""\217\230\351\207\217\347\232\204\347\261\273\357\274\214\346\224\257\346\214\201\345\271\266\345\217\221\347\224\250\346\210\267\351\232\224\347\246\273\343\200\202\n\n    \342\232\240\357\270\217 \346\234\215\345\212\241\347\253\257\345\206\205\345\255\230\345\217\230\351\207\217\357\274\214\344\270\215\346\230\257\346\265\217\350\247\210\345\231\250 localStorage\357\274\233\345\256\214\346\225\264\347\224\250\346\263\225\350\247\201\346\234\254\346\250\241\345\235\227 STORE_SCHEMA\343\200\202\n    ' object has no attribute 'session \345\217\252\345\255\230\346\234\215\345\212\241\345\231\250\345\206\205\345\255\230\347\224\250 session \345\234\250\344\270\215\345\220\214\347\224\250\346\210\267\344\271\213\351\227\264\345\205\261\344\272\253\346\225\260\346\215\256simplestart.ss_core.basesimplestart/ss_core/session.pyss.Statess.app\350\267\250\347\224\250\346\210\267\345\205\261\344\272\253\347\224\250 ss.appss.app.init(k=v, ...)ss.app.k / ss.app.get(k, default)ss.app.k = v / ss.app[k] = vss.app.update(k1=v1, k2=v2)\346\265\217\350\247\210\345\231\250\346\214\201\344\271\205\345\214\226\347\224\250 ss.localStorage()\357\274\214\350\220\275\347\233\230\347\224\250\346\225\260\346\215\256\345\272\223ss.localStorage()\357\274\210get/set/clear\357\274\214\345\221\275\345\220\215\347\251\272\351\227\264 localStorage.simplestart\357\274\211ss.session.getItem/setItem/removeItem/clearss.session.get(key, default)ss.session.get(key, default) \346\210\226 ss.session[key]ss.session.init({...})ss.session[key] / ss.session.keyss.session[key] = v / ss.session.key = vss.session[key] = value\347\224\250 ss.session.keys() \345\217\226\345\205\250\351\203\250\351\224\256ss.session.keys()ss.storess.store.get(key, default)ss.store.init({...})ss.store[key] / ss.store.keyss.store[key] = v / ss.store.get(key)ss.store[key] = v / ss.store.key = vss.store.setItem/getItemthis is module session.pyAPP_VARS_SCHEMA__Pyx_PyDict_NextRef_SESSION_MISUSE_ATTRSSESSION_SCHEMASTORE_SCHEMA\345\206\231""\345\205\245\345\275\223\345\211\215\347\224\250\346\210\267\347\232\204\344\274\232\350\257\235\345\217\230\351\207\217\345\275\223\345\211\215\347\224\250\346\210\267\347\232\204\346\211\200\346\234\211\351\224\256\351\241\265\351\235\242\351\227\264\344\274\240\345\217\230\351\207\217\345\272\224\347\224\250\347\272\247\345\205\261\344\272\253\345\217\230\351\207\217\347\273\204\344\273\266\345\223\215\345\272\224\345\274\217\347\273\221\345\256\232\346\214\201\344\271\205\345\214\226\345\255\230\345\202\250\345\206\231\345\205\245\346\211\271\351\207\217\345\210\235\345\247\213\345\214\226\347\234\237\346\255\243\346\211\200\346\234\211\347\224\250\346\210\267\345\205\261\344\272\253\347\232\204\345\205\250\345\261\200\345\215\225\344\276\213\345\206\231\345\205\245\345\275\223\345\211\215\347\224\250\346\210\267\347\251\272\351\227\264\350\257\273\345\217\226\346\211\271\351\207\217\346\233\264\346\226\260\345\205\250\345\261\200\345\224\257\344\270\200\346\225\260\346\215\256\347\224\250\346\225\260\346\215\256\345\272\223\346\210\226\345\244\226\351\203\250\345\255\230\345\202\250_\345\256\242\346\210\267\347\253\257\346\214\201\344\271\205\345\214\226\345\255\230\345\202\250\350\267\250\347\224\250\346\210\267\345\205\261\344\272\253\345\255\230\345\202\250\346\225\260\346\215\256\345\272\223\346\211\271\351\207\217\345\210\235\345\247\213\345\214\226\344\274\232\350\257\235\345\217\230\351\207\217addanti_patternsapiappapp_varsapp_vars.__getattr__app_vars.__getitem__app_vars.__init__app_vars.__setattr__app_vars.__setitem__app_vars._ensure_client_dataapp_vars.getapp_vars.getclientidapp_vars.initapp_vars.keysapp_vars.updateasyncio.coroutinesbasecategory__class_getitem__clearclientidcline_in_tracebackctx_clientid_datadatadefault_defaults__doc___ensure_client_datafix__func__getgetItemget_context_varget_session_state__getattr____getattribute__getclientid__getitem__hintidentity__init__initinit_vars_is_coroutineitemskeykeyskwargslengthlifetime__main____metaclass___""_module__myprintmysession_statemysession_state.__getattr__mysession_state.__getitem__mysession_state.__init__mysession_state.__setattr__mysession_state.__setitem___mysession_state__session_state_datamysession_state.addmysession_state.getmysession_state.get_session_statemysession_state.getclientidmysession_state.initmysession_state.keysname__name__not_aownerpage_varspage_vars.__getattr__page_vars.__getitem__page_vars.__init__page_vars.__setattr__page_vars.__setitem___page_vars__datapage_vars.getpage_vars.getclientidpage_vars.initpage_vars.keyspop__prepare____qualname__relatedremoveItemselfsessionsession_state_instancesetItem__set_name____setattr__setdefault__setitem__simplestart.ss_core.sessionss_core.printss_modules.errorsstartswithstoresuper__test__updateuuidvaluevaluesvisiblewarn_warn_stateobj_misusewhywrong\200\001\340\004\013\320\013 \240\004\240A\240Q\330\004\007\200q\330\010\r\320\r&\240a\330\010\014\210A\210W\220C\220q\320\030A\300\025\300a\330\010\016\210n\230A\230S\240\001\320!B\300!\300<\310q\320PQ\200A\360\016\000\t\024\220?\240!\2401\330\010\013\2109\220C\220q\330\014\023\2201\340\010\017\210q\200A\330\010\023\220?\240!\2401\330\010\017\210|\2309\240C\240w\250a\200A\330\010\013\2104\210{\230!\2301\330\014\023\2205\230\002\320\032+\2501\250A\330\010\035\230Q\230j\250\001\330\010\017\210t\220<\230q\240\001\200A\360\020\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\r\340\010\014\320\014!\240\021\240)\2501\250H\260A\200A\360\024\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2201\340\010\013\2109\220G\2304\230q\330\014\023\2201\340\010\013\2105\220\007\220t\2307\240!\2401\330\014\020\220\007\220q\230\t\240\021\240(\250!\340\010\017\210t\2207\230!\2309\240A\240Q\200A\360\016\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2201\330\010\017\210t\320\023(\250\001\250\021\200A\360\024\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2201\340\010\017\210t\320\023(\250\001\250\031\260!\2601\200A\330\010""\023\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2204\220z\240\024\240Q\240f\250A\330\010\017\210t\320\023'\240q\250\001\330\010\013\2105\220\003\2205\230\003\2305\240\007\240q\330\014\023\2201\330\010\017\210t\2201\220A\200A\330\010\023\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2204\220z\240\025\240a\330\010\017\210t\320\023'\240q\250\001\330\010\017\210t\2205\230\006\230j\250\001\200A\330\010\023\2204\220|\2401\330\010\013\2109\220C\220q\330\014\020\220\n\230!\2308\2401\330\014\r\330\010\017\210t\320\023'\240q\250\001\330\010\013\2105\220\007\220q\330\014\020\220\001\220\030\230\021\200A\360\020\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\r\340\010\013\2109\220G\2304\230q\330\014\020\220\007\220q\230\014\240A\340\010\014\210G\2201\220I\230Q\230h\240a\200A\360\016\000\t\024\2204\220|\2401\330\010\014\320\014!\240\021\240,\250a\200A\360\020\000\t\014\2104\210{\230!\2301\340\014\021\220\022\220<\230q\240\006\240a\360\006\000\r\021\220\014\230A\230V\2401\200A\330\010\013\2104\210{\230!\2301\330\014\021\220\022\220<\230q\240\006\240a\340\014\020\220\014\230A\230V\2401\200A\360\016\000\t\024\2204\220|\2401\330\010\017\210t\2207\230!\2309\240E\250\021\200A\360\016\000\t\024\2204\220|\2401\330\010\017\210t\320\023(\250\001\250\031\260%\260q\200A\330\010\013\2109\220C\220q\330\014\023\2201\330\010\013\2109\220G\2304\230q\330\014\020\220\006\220a\220|\2401\330\014\020\220\005\220Y\230d\240*\250F\260!\330\020\024\220F\230!\2309\240A\240W\250A\330\010\017\210t\2206\230\021\230!\200A\330\010\014\320\014$\240A\200A\340\010\014\210E\220\031\230&\240\006\240a\330\014\020\220\014\230A\230U\240!\200A\330\010\014\210J\220a\200A\360\n\000\t\r\210J\220g\230Q\230a\200A\360\016\000\t\r\210L\230\001\330\010\014\210E\220\031\230)\2406\250\021\330\014\020\220\014\230A\230U\240!\200A\330\010\014\210M\230\021\330\010\014\210I\220Q\200A\360\024\000\t\036\230Q\230k\250\021\330\010\017\210t\220<\230q\240\001\200A\360\024\000\t\036\230Q\230l\250!\330\010""\017\210t\220<\230q\240\001\320\004\027\220q\360\026\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2204\220z\240\024\240Q\240e\2501\330\010\017\210t\320\023'\240q\250\001\330\010\013\2105\220\003\2201\330\014\023\2201\330\010\017\210t\2204\220q\230\005\230Q\320\004\027\220q\360\026\000\t\024\2204\220|\2401\330\010\013\2109\220C\220r\230\023\230I\240W\250D\260\001\330\014\023\2201\330\010\017\210t\2207\230!\2309\240D\250\001\250\025\250a\320\004\027\220q\360\026\000\t\024\2204\220|\2401\330\010\013\2109\220C\220r\230\023\230I\240W\250D\260\001\330\014\023\2201\330\010\017\210t\320\023(\250\001\250\031\260$\260a\260u\270A";
+    #else /* compression: none (6339 bytes) */
+const char* const bytes = ".\n    \344\274\232\350\257\235\347\212\266\346\200\201\347\256\241\347\220\206\347\261\273\357\274\214\347\224\250\344\272\216\347\256\241\347\220\206\345\256\242\346\210\267\347\253\257\344\274\232\350\257\235\347\212\266\346\200\201\343\200\202\n\n    \342\232\240\357\270\217 AI/\345\274\200\345\217\221\350\200\205\346\263\250\346\204\217\357\274\232\346\234\254\347\261\273\344\270\215\346\230\257\346\265\217\350\247\210\345\231\250 localStorage\343\200\202\346\225\260\346\215\256\345\255\230\346\234\215\345\212\241\345\231\250\345\206\205\345\255\230\357\274\214\n    \346\214\211 clientid\357\274\210\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\357\274\211\351\232\224\347\246\273\357\274\214\346\234\215\345\212\241\345\231\250\351\207\215\345\220\257\345\215\263\346\270\205\347\251\272\343\200\202\n    \346\265\217\350\247\210\345\231\250\346\214\201\344\271\205\345\214\226\347\224\250 ss.localStorage()\357\274\233\350\267\250\347\224\250\346\210\267\345\205\261\344\272\253\347\224\250 ss.app\343\200\202\n    \345\256\214\346\225\264\347\224\250\346\263\225\350\247\201\346\234\254\346\250\241\345\235\227 SESSION_SCHEMA\343\200\202\n    \346\227\240\346\255\244 API\357\274\233\347\224\250 ss.session.update(k1=None, ...) \351\200\220\351\224\256\351\207\215\347\275\256\346\227\240\346\255\244 API\357\274\233\346\225\264\344\275\223\351\207\215\345\206\231\357\274\232ss.session[key] = \346\226\260dict\350\257\273\345\217\226\357\274\214\351\224\256\344\270\215\345\255\230\345\234\250\345\217\257\350\203\275\346\212\233 KeyError\350\257\273\345\217\226\357\274\214\351\224\256\344\270\215\345\255\230\345\234\250\350\277\224\345\233\236 None\346\234\215\345\212\241\345\231\250\350\277\220\350\241\214\346\234\237\351\227\264\346\234\211\346\225\210\357\274\214\346\234\215\345\212\241\345\231\250\351\207\215\345\220\257\345\215\263\346\270\205\347\251\272\357\274\233\346\265\217\350\247\210\345\231\250\345\210\267\346\226\260 / SPA \346\225\264\351\241""\265\351\207\215\345\273\272\357\274\210openpage(reload=True)\357\274\211\344\270\215\346\270\205\347\251\272\357\274\233\347\231\273\345\207\272\347\224\250 ss.session_clear()\346\270\205\347\251\272\345\275\223\345\211\215\347\224\250\346\210\267\344\274\232\350\257\235\357\274\210\347\231\273\345\275\225\346\200\201\345\217\230\346\233\264/\347\231\273\345\207\272\345\234\272\346\231\257\357\274\211\346\234\237\346\234\233\346\225\260\346\215\256\345\234\250\346\265\217\350\247\210\345\231\250\345\210\267\346\226\260/\346\215\242\350\256\276\345\244\207\345\220\216\344\273\215\345\234\250'\346\257\217\344\270\252\347\224\250\346\210\267\346\234\211\347\213\254\347\253\213\345\211\257\346\234\254\357\274\214\344\272\222\347\233\270\347\234\213\344\270\215\345\210\260\345\257\271\346\226\271\347\232\204\344\277\256\346\224\271?'. \346\217\220\347\244\272: \350\247\201 api \345\255\227\346\256\265\345\210\227\345\207\272\347\232\204\347\255\211\344\273\267\345\206\231\346\263\225\346\212\212 app \345\217\230\351\207\217\345\275\223\346\211\200\346\234\211\347\224\250\346\210\267\345\205\261\344\272\253\347\232\204\350\256\241\346\225\260\345\231\250\347\264\257\345\212\240\345\234\250 app.py \345\256\232\344\271\211\345\210\235\345\247\213\345\200\274\n    \345\272\224\347\224\250\347\272\247\345\205\261\344\272\253\345\217\230\351\207\217\357\274\214\346\211\200\346\234\211\351\241\265\351\235\242\345\217\257\350\257\273\345\206\231\357\274\214\344\270\215\345\220\214\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\350\207\252\345\212\250\351\232\224\347\246\273\343\200\202\n\n    \344\275\277\347\224\250\346\226\271\345\274\217\357\274\232\n        \345\234\250 app.py \351\241\266\351\203\250\345\256\232\344\271\211\345\210\235\345\247\213\345\200\274\357\274\232\n        ss.app.init(is_logged_in=False, coins_today=0)\n\n        \345\234\250\344\273\273\344\275\225\351\241\265\351\235\242\350\257\273\345\206\231\357\274\232\n        ss.app.is_logged_in"" = True    # \344\273\205\345\275\261\345\223\215\345\275\223\345\211\215\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\n        val = ss.app.coins_today       # \350\257\273\345\217\226\345\275\223\345\211\215\347\224\250\346\210\267\347\232\204\345\200\274\n        ss.app.update(x=1, y=2)        # \346\211\271\351\207\217\346\233\264\346\226\260\n    \346\234\215\345\212\241\347\253\257\344\274\232\350\257\235\347\212\266\346\200\201\357\274\232\346\225\260\346\215\256\345\255\230\346\234\215\345\212\241\345\231\250\345\206\205\345\255\230\357\274\214\346\214\211\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267(clientid)\350\207\252\345\212\250\351\232\224\347\246\273\346\225\260\346\215\256\346\214\211 clientid \344\270\245\346\240\274\351\232\224\347\246\273\351\241\265\351\235\242\351\227\264\344\274\240\345\217\202\347\232\204\346\234\215\345\212\241\347\253\257\345\217\230\351\207\217\346\261\240\357\274\214\346\214\211 clientid\357\274\210\346\265\217\350\247\210\345\231\250\347\224\250\346\210\267\357\274\211\351\232\224\347\246\273\357\274\214\345\255\230\345\206\205\345\255\230\345\272\224\347\224\250\347\272\247\345\217\230\351\207\217\357\274\232\345\220\214\344\270\200\347\224\250\346\210\267\345\205\250\345\272\224\347\224\250\350\257\273\345\206\231\357\274\214\344\270\215\345\220\214\347\224\250\346\210\267\345\220\204\350\207\252\346\234\211\347\213\254\347\253\213\345\211\257\346\234\254\357\274\210\346\214\211 clientid \351\232\224\347\246\273\357\274\211core-state\350\257\273\345\217\226\357\274\214\351\224\256\344\270\215\345\255\230\345\234\250\350\277\224\345\233\236 default\357\274\210\346\216\250\350\215\220\357\274\211\347\224\250 len(ss.session.keys()) \344\270\215\345\255\230\345\234\250\357\274\232\350\277\231\346\230\257\346\234\215\345\212\241\347\253\257\347\212\266\346\200\201\345\257\271\350\261\241\357\274\214\344\270\215\346\230\257\346\265\217\350\247\210\345\231\250 localStorage\346\265\217\350\247\210""\345\231\250 localStoragelocalStorage \351\243\216\346\240\274 API \344\270\215\345\255\230\345\234\250localStorage \351\243\216\346\240\274 API \344\270\215\345\255\230\345\234\250\357\274\210session \344\270\215\346\230\257 localstorage\357\274\211\n    \347\224\250\344\272\216\345\234\250\351\241\265\351\235\242\344\271\213\351\227\264\344\274\240\351\200\222\345\205\250\345\261\200\345\217\230\351\207\217\347\232\204\347\261\273\357\274\214\346\224\257\346\214\201\345\271\266\345\217\221\347\224\250\346\210\267\351\232\224\347\246\273\343\200\202\n\n    \342\232\240\357\270\217 \346\234\215\345\212\241\347\253\257\345\206\205\345\255\230\345\217\230\351\207\217\357\274\214\344\270\215\346\230\257\346\265\217\350\247\210\345\231\250 localStorage\357\274\233\345\256\214\346\225\264\347\224\250\346\263\225\350\247\201\346\234\254\346\250\241\345\235\227 STORE_SCHEMA\343\200\202\n    ' object has no attribute 'session \345\217\252\345\255\230\346\234\215\345\212\241\345\231\250\345\206\205\345\255\230\347\224\250 session \345\234\250\344\270\215\345\220\214\347\224\250\346\210\267\344\271\213\351\227\264\345\205\261\344\272\253\346\225\260\346\215\256simplestart.ss_core.basesimplestart/ss_core/session.pyss.Statess.app\350\267\250\347\224\250\346\210\267\345\205\261\344\272\253\347\224\250 ss.appss.app.init(k=v, ...)ss.app.k / ss.app.get(k, default)ss.app.k = v / ss.app[k] = vss.app.update(k1=v1, k2=v2)\346\265\217\350\247\210\345\231\250\346\214\201\344\271\205\345\214\226\347\224\250 ss.localStorage()\357\274\214\350\220\275\347\233\230\347\224\250\346\225\260\346\215\256\345\272\223ss.localStorage()\357\274\210get/set/clear\357\274\214\345\221\275\345\220\215\347\251\272\351\227\264 localStorage.simplestart\357\274\211ss.session_clear()ss.session.getItem/setItem/removeItem/clearss.session.get(key, default)ss.session.get(key, default) \346\210\226 ss.session[key]ss.session.init({...})ss.session[key] / ss.session.keyss.session[key] = v / ss.session.key = vss.session""[key] = value\347\224\250 ss.session.keys() \345\217\226\345\205\250\351\203\250\351\224\256ss.session.keys()ss.storess.store.get(key, default)ss.store.init({...})ss.store[key] / ss.store.keyss.store[key] = v / ss.store.get(key)ss.store[key] = v / ss.store.key = vss.store.setItem/getItemthis is module session.pyAPP_VARS_SCHEMA__Pyx_PyDict_NextRef_SESSION_MISUSE_ATTRSSESSION_SCHEMASTORE_SCHEMA\345\275\223\345\211\215\347\224\250\346\210\267\347\232\204\346\211\200\346\234\211\351\224\256\351\241\265\351\235\242\351\227\264\344\274\240\345\217\230\351\207\217\345\272\224\347\224\250\347\272\247\345\205\261\344\272\253\345\217\230\351\207\217\347\273\204\344\273\266\345\223\215\345\272\224\345\274\217\347\273\221\345\256\232\346\214\201\344\271\205\345\214\226\345\255\230\345\202\250\345\206\231\345\205\245\346\211\271\351\207\217\345\210\235\345\247\213\345\214\226\347\234\237\346\255\243\346\211\200\346\234\211\347\224\250\346\210\267\345\205\261\344\272\253\347\232\204\345\205\250\345\261\200\345\215\225\344\276\213\345\206\231\345\205\245\345\275\223\345\211\215\347\224\250\346\210\267\347\251\272\351\227\264\350\257\273\345\217\226\346\211\271\351\207\217\346\233\264\346\226\260\345\205\250\345\261\200\345\224\257\344\270\200\346\225\260\346\215\256\347\224\250\346\225\260\346\215\256\345\272\223\346\210\226\345\244\226\351\203\250\345\255\230\345\202\250_\345\256\242\346\210\267\347\253\257\346\214\201\344\271\205\345\214\226\345\255\230\345\202\250\350\267\250\347\224\250\346\210\267\345\205\261\344\272\253\345\255\230\345\202\250\346\225\260\346\215\256\345\272\223\346\211\271\351\207\217\345\210\235\345\247\213\345\214\226\344\274\232\350\257\235\345\217\230\351\207\217\345\206\231\345\205\245\345\275\223\345\211\215\347\224\250\346\210\267\347\232\204\344\274\232\350\257\235\345\217\230\351\207\217addanti_patternsapiappapp_varsapp_vars.__getattr__app_vars.__getitem__app_vars.__init__app_vars.__setattr__app_vars.__setitem__app_vars._ensure_client_dataapp_vars.""getapp_vars.getclientidapp_vars.initapp_vars.keysapp_vars.updateasyncio.coroutinesbasecategory__class_getitem__clearclientidcline_in_tracebackctx_clientid_datadatadefault_defaults__doc___ensure_client_dataexistingfix__func__getgetItemget_context_varget_session_state__getattr____getattribute__getclientid__getitem__hintidentity__init__initinit_vars_is_coroutineitemskeykeyskwargslengthlifetime__main____metaclass____module__myprintmysession_statemysession_state.__getattr__mysession_state.__getitem__mysession_state.__init__mysession_state.__setattr__mysession_state.__setitem___mysession_state__session_state_datamysession_state.addmysession_state.getmysession_state.get_session_statemysession_state.getclientidmysession_state.initmysession_state.keysname__name__new_socketnot_aownerpage_varspage_vars.__getattr__page_vars.__getitem__page_vars.__init__page_vars.__setattr__page_vars.__setitem___page_vars__datapage_vars.getpage_vars.getclientidpage_vars.initpage_vars.keyspop__prepare____qualname__relatedremoveItemselfsessionsession_state_instancesetItem__set_name____setattr__setdefault__setitem__simplestart.ss_core.sessionsocketss_core.printss_modules.errorsstartswithstatestoresuper__test__updateuuidvaluevaluesvisiblewarn_warn_stateobj_misusewhywrong\200\001\340\004\013\320\013 \240\004\240A\240Q\330\004\007\200q\330\010\r\320\r&\240a\330\010\014\210A\210W\220C\220q\320\030A\300\025\300a\330\010\016\210n\230A\230S\240\001\320!B\300!\300<\310q\320PQ\200A\360\016\000\t\024\220?\240!\2401\330\010\013\2109\220C\220q\330\014\023\2201\340\010\017\210q\200A\330\010\023\220?\240!\2401\330\010\017\210|\2309\240C\240w\250a\200A\360\032\000\t\024\2204\220|\2401\330\010\023\2204\320\027,\250D\260\001\260\021\330\010\013\2109\220G\2301\330\014\031\320\031/\250v\260T\270\021\270!\330\014\017\210{\230'\240\021\360\006\000\021\031\230\006\230a\230|\2501\330\014\r\330\010\014\320\014!\240\021\240,\250a\200A\330\010\013\2104\210{\230!\2301\330\014\023\2205\230\002\320\032+\2501\250A\330\010\035""\230Q\230j\250\001\330\010\017\210t\220<\230q\240\001\200A\360\020\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\r\340\010\014\320\014!\240\021\240)\2501\250H\260A\200A\360\024\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2201\340\010\013\2109\220G\2304\230q\330\014\023\2201\340\010\013\2105\220\007\220t\2307\240!\2401\330\014\020\220\007\220q\230\t\240\021\240(\250!\340\010\017\210t\2207\230!\2309\240A\240Q\200A\360\016\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2201\330\010\017\210t\320\023(\250\001\250\021\200A\360\024\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2201\340\010\017\210t\320\023(\250\001\250\031\260!\2601\200A\330\010\023\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2204\220z\240\024\240Q\240f\250A\330\010\017\210t\320\023'\240q\250\001\330\010\013\2105\220\003\2205\230\003\2305\240\007\240q\330\014\023\2201\330\010\017\210t\2201\220A\200A\330\010\023\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2204\220z\240\025\240a\330\010\017\210t\320\023'\240q\250\001\330\010\017\210t\2205\230\006\230j\250\001\200A\330\010\023\2204\220|\2401\330\010\013\2109\220C\220q\330\014\020\220\n\230!\2308\2401\330\014\r\330\010\017\210t\320\023'\240q\250\001\330\010\013\2105\220\007\220q\330\014\020\220\001\220\030\230\021\200A\360\020\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\r\340\010\013\2109\220G\2304\230q\330\014\020\220\007\220q\230\014\240A\340\010\014\210G\2201\220I\230Q\230h\240a\200A\360\020\000\t\014\2104\210{\230!\2301\340\014\021\220\022\220<\230q\240\006\240a\360\006\000\r\021\220\014\230A\230V\2401\200A\330\010\013\2104\210{\230!\2301\330\014\021\220\022\220<\230q\240\006\240a\340\014\020\220\014\230A\230V\2401\200A\360\016\000\t\024\2204\220|\2401\330\010\017\210t\2207\230!\2309\240E\250\021\200A\360\016\000\t\024\2204\220|\2401\330\010\017\210t\320\023(\250\001\250\031\260%\260q\200A\330\010\013\2109\220C\220q\330\014\023\2201\330\010\013\2109""\220G\2304\230q\330\014\020\220\006\220a\220|\2401\330\014\020\220\005\220Y\230d\240*\250F\260!\330\020\024\220F\230!\2309\240A\240W\250A\330\010\017\210t\2206\230\021\230!\200A\330\010\014\320\014$\240A\200A\340\010\014\210E\220\031\230&\240\006\240a\330\014\020\220\014\230A\230U\240!\200A\330\010\014\210J\220a\200A\360\n\000\t\r\210J\220g\230Q\230a\200A\360\016\000\t\r\210L\230\001\330\010\014\210E\220\031\230)\2406\250\021\330\014\020\220\014\230A\230U\240!\200A\330\010\014\210M\230\021\330\010\014\210I\220Q\200A\360\024\000\t\036\230Q\230k\250\021\330\010\017\210t\220<\230q\240\001\200A\360\024\000\t\036\230Q\230l\250!\330\010\017\210t\220<\230q\240\001\320\004\027\220q\360\026\000\t\024\2204\220|\2401\330\010\013\2109\220C\220q\330\014\023\2204\220z\240\024\240Q\240e\2501\330\010\017\210t\320\023'\240q\250\001\330\010\013\2105\220\003\2201\330\014\023\2201\330\010\017\210t\2204\220q\230\005\230Q\320\004\027\220q\360\026\000\t\024\2204\220|\2401\330\010\013\2109\220C\220r\230\023\230I\240W\250D\260\001\330\014\023\2201\330\010\017\210t\2207\230!\2309\240D\250\001\250\025\250a\320\004\027\220q\360\026\000\t\024\2204\220|\2401\330\010\013\2109\220C\220r\230\023\230I\240W\250D\260\001\330\014\023\2201\330\010\017\210t\320\023(\250\001\250\031\260$\260a\260u\270A";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 195; i++) {
+    for (int i = 0; i < 201; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
-      if (likely(string) && i >= 59) PyUnicode_InternInPlace(&string);
+      if (likely(string) && i >= 61) PyUnicode_InternInPlace(&string);
       if (unlikely(!string)) {
         Py_XDECREF(data);
         __PYX_ERR(0, 1, __pyx_L1_error)
@@ -11268,7 +11389,7 @@ const char* const bytes = ".\n    \344\274\232\350\257\235\347\212\266\346\200\2
       stringtab[i] = string;
       pos += bytes_length;
     }
-    for (int i = 195; i < 224; i++) {
+    for (int i = 201; i < 230; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyBytes_FromStringAndSize(bytes + pos, bytes_length);
       stringtab[i] = string;
@@ -11279,14 +11400,14 @@ const char* const bytes = ".\n    \344\274\232\350\257\235\347\212\266\346\200\2
       }
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 224; i++) {
+    for (Py_ssize_t i = 0; i < 230; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }
     }
     #if CYTHON_IMMORTAL_CONSTANTS
     {
-      PyObject **table = stringtab + 195;
+      PyObject **table = stringtab + 201;
       for (Py_ssize_t i=0; i<29; ++i) {
         #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
         #if PY_VERSION_HEX < 0x030E0000
@@ -11364,157 +11485,157 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_warn_stateobj_misuse, __pyx_mstate->__pyx_kp_b_iso88591_AQ_q_a_AWCq_A_a_nAS_B_qPQ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 66};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 67};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_init, __pyx_mstate->__pyx_kp_b_iso88591_A_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 69};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 70};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getclientid, __pyx_mstate->__pyx_kp_b_iso88591_A_1_9Cq_1_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 83};
-    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_session_state_instance, __pyx_mstate->__pyx_n_u_clientid};
-    __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_add, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 84};
+    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_session_state_instance, __pyx_mstate->__pyx_n_u_clientid, __pyx_mstate->__pyx_n_u_existing, __pyx_mstate->__pyx_n_u_new_socket};
+    __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_add, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_4_D_9G1_vT_a_1_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 94};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 109};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_get_session_state, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_1_t, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 106};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 121};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getitem, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_1_t_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 122};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 137};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_setitem, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_1HA, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 137};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 152};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name};
     __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getattr, __pyx_mstate->__pyx_kp_b_iso88591_A_Qk_t_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 150};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 165};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[8] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_setattr, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_q_a_AV1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[8])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 165};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 180};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_default, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[9] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_get, __pyx_mstate->__pyx_kp_b_iso88591_q_4_1_9Cr_IWD_1_t_auA, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[9])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 181};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 196};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[10] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_keys, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_t_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[10])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 191};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 206};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_init_vars, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[11] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_init_2, __pyx_mstate->__pyx_kp_b_iso88591_A_L_E_6_AU, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[11])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 211};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 226};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[12] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_init, __pyx_mstate->__pyx_kp_b_iso88591_A_Ja, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[12])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 214};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 229};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[13] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getclientid, __pyx_mstate->__pyx_kp_b_iso88591_A_1_9Cq_1_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[13])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 227};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 242};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[14] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getitem, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_1_9G4q_1_5_t7_1_q_t7_9, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[14])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 249};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 264};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[15] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_setitem, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_9G4q_q_A_G1IQha, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[15])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 268};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 283};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name};
     __pyx_mstate_global->__pyx_codeobj_tab[16] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getattr, __pyx_mstate->__pyx_kp_b_iso88591_A_Ql_t_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[16])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 281};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 296};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[17] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_setattr, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_q_a_AV1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[17])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 296};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 311};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_default, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[18] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_get, __pyx_mstate->__pyx_kp_b_iso88591_q_4_1_9Cr_IWD_1_t7_9D_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[18])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 312};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 327};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[19] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_keys, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_t7_9E, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[19])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 322};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 337};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_init_vars, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[20] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_init_2, __pyx_mstate->__pyx_kp_b_iso88591_A_L_E_6_AU, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[20])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 384};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 399};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[21] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_init, __pyx_mstate->__pyx_kp_b_iso88591_A_M_IQ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[21])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 388};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 403};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_kwargs};
     __pyx_mstate_global->__pyx_codeobj_tab[22] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_init_2, __pyx_mstate->__pyx_kp_b_iso88591_A_JgQa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[22])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 395};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 410};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid};
     __pyx_mstate_global->__pyx_codeobj_tab[23] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getclientid, __pyx_mstate->__pyx_kp_b_iso88591_A_1_9Cwa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[23])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 399};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 414};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[24] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_ensure_client_data, __pyx_mstate->__pyx_kp_b_iso88591_A_9Cq_1_9G4q_a_1_Yd_F_F_9AWA_t6, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[24])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 408};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 423};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_clientid, __pyx_mstate->__pyx_n_u_data_2};
     __pyx_mstate_global->__pyx_codeobj_tab[25] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getitem, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_4z_QfA_t_q_5_5_5_q_1_t, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[25])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 417};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 432};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_clientid, __pyx_mstate->__pyx_n_u_data_2};
     __pyx_mstate_global->__pyx_codeobj_tab[26] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_setitem, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_81_t_q_5_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[26])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 426};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 441};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name};
     __pyx_mstate_global->__pyx_codeobj_tab[27] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_getattr, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_5_1A_Qj_t_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[27])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 432};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 447};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[28] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_setattr, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_q_a_AV1_2, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[28])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 438};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 453};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_value};
     __pyx_mstate_global->__pyx_codeobj_tab[29] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_update, __pyx_mstate->__pyx_kp_b_iso88591_A_E_a_AU, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[29])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 443};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 458};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_key, __pyx_mstate->__pyx_n_u_default, __pyx_mstate->__pyx_n_u_clientid, __pyx_mstate->__pyx_n_u_data_2};
     __pyx_mstate_global->__pyx_codeobj_tab[30] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_get, __pyx_mstate->__pyx_kp_b_iso88591_q_4_1_9Cq_4z_Qe1_t_q_5_1_1_t4q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[30])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 462};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 477};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_clientid, __pyx_mstate->__pyx_n_u_data_2};
     __pyx_mstate_global->__pyx_codeobj_tab[31] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_session_py, __pyx_mstate->__pyx_n_u_keys, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_9Cq_4z_a_t_q_t5_j, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[31])) goto bad;
   }

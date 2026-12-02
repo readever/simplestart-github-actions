@@ -1517,7 +1517,7 @@ struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_c
 struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__;
 struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_4_set;
 
-/* "simplestart/ss_core/component.py":391
+/* "simplestart/ss_core/component.py":417
  *                     if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                         #
  *                         callback = lambda v, attr=attr_name: self._on_state_changed(attr, v)             # <<<<<<<<<<<<<<
@@ -1530,7 +1530,7 @@ struct __pyx_defaults {
 };
 
 
-/* "simplestart/ss_core/component.py":100
+/* "simplestart/ss_core/component.py":105
  * 
  * 
  * def padding_utility_class(padding, css_class=""):             # <<<<<<<<<<<<<<
@@ -1544,7 +1544,7 @@ struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct__padding_u
 };
 
 
-/* "simplestart/ss_core/component.py":114
+/* "simplestart/ss_core/component.py":119
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):             # <<<<<<<<<<<<<<
@@ -1559,7 +1559,7 @@ struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr 
 };
 
 
-/* "simplestart/ss_core/component.py":199
+/* "simplestart/ss_core/component.py":225
  *         return entry
  * 
  *     def remove_children_by_pid(self, pid):             # <<<<<<<<<<<<<<
@@ -1573,7 +1573,7 @@ struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_c
 };
 
 
-/* "simplestart/ss_core/component.py":370
+/* "simplestart/ss_core/component.py":396
  *         -  props
  *     """
  *     def __init__(self, res, state_bindings=None):             # <<<<<<<<<<<<<<
@@ -1586,7 +1586,7 @@ struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__
 };
 
 
-/* "simplestart/ss_core/component.py":451
+/* "simplestart/ss_core/component.py":477
  * 
  *     # -
  *     def set(self, prop_name, value):             # <<<<<<<<<<<<<<
@@ -2836,7 +2836,7 @@ typedef struct {
   PyObject *__pyx_slice[1];
   PyObject *__pyx_tuple[13];
   PyObject *__pyx_codeobj_tab[31];
-  PyObject *__pyx_string_tab[292];
+  PyObject *__pyx_string_tab[297];
   PyObject *__pyx_number_tab[10];
 /* #### Code section: module_state_contents ### */
 /* CommonTypesMetaclass.module_state_decls */
@@ -2912,297 +2912,302 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #endif
 /* #### Code section: constant_name_defines ### */
 #define __pyx_kp_u_ __pyx_string_tab[0]
-#define __pyx_kp_u_Did_you_mean __pyx_string_tab[1]
-#define __pyx_kp_u_Parameter __pyx_string_tab[2]
-#define __pyx_kp_u_Streamlit_callback_name_SimpleSt __pyx_string_tab[3]
-#define __pyx_kp_u_Streamlit_component_identity_par __pyx_string_tab[4]
-#define __pyx_kp_u_Streamlit_state_binding_style_us __pyx_string_tab[5]
-#define __pyx_kp_u_UI __pyx_string_tab[6]
-#define __pyx_kp_u_Unrecognized_parameter __pyx_string_tab[7]
-#define __pyx_kp_u_Valid_options __pyx_string_tab[8]
-#define __pyx_kp_u_Value __pyx_string_tab[9]
-#define __pyx_kp_u__3 __pyx_string_tab[10]
-#define __pyx_kp_u__4 __pyx_string_tab[11]
-#define __pyx_kp_u__5 __pyx_string_tab[12]
-#define __pyx_kp_u__6 __pyx_string_tab[13]
-#define __pyx_kp_u_disable __pyx_string_tab[14]
-#define __pyx_kp_u_does_not_exist __pyx_string_tab[15]
-#define __pyx_kp_u_enable __pyx_string_tab[16]
-#define __pyx_kp_u_for_parameter __pyx_string_tab[17]
-#define __pyx_kp_u_gc __pyx_string_tab[18]
-#define __pyx_kp_u_is_invalid __pyx_string_tab[19]
-#define __pyx_kp_u_is_not_supported_and_was_ignore __pyx_string_tab[20]
-#define __pyx_kp_u_isenabled __pyx_string_tab[21]
-#define __pyx_kp_u_pa __pyx_string_tab[22]
-#define __pyx_kp_u_pa_1 __pyx_string_tab[23]
-#define __pyx_kp_u_pa_2 __pyx_string_tab[24]
-#define __pyx_kp_u_pa_3 __pyx_string_tab[25]
-#define __pyx_kp_u_pa_4 __pyx_string_tab[26]
-#define __pyx_kp_u_pa_5 __pyx_string_tab[27]
-#define __pyx_kp_u_pa_6 __pyx_string_tab[28]
-#define __pyx_kp_u_pb __pyx_string_tab[29]
-#define __pyx_kp_u_pl __pyx_string_tab[30]
-#define __pyx_kp_u_pr __pyx_string_tab[31]
-#define __pyx_kp_u_pt __pyx_string_tab[32]
-#define __pyx_kp_u_px __pyx_string_tab[33]
-#define __pyx_kp_u_py __pyx_string_tab[34]
-#define __pyx_kp_u_remove_children_by_pid __pyx_string_tab[35]
-#define __pyx_kp_u_remove_children_by_pid_async __pyx_string_tab[36]
-#define __pyx_kp_u_simplestart_ss_core __pyx_string_tab[37]
-#define __pyx_kp_u_simplestart_ss_core_base __pyx_string_tab[38]
-#define __pyx_kp_u_simplestart_ss_core_component_py __pyx_string_tab[39]
-#define __pyx_kp_u_simplestart_ss_core_main __pyx_string_tab[40]
-#define __pyx_kp_u_simplestart_ss_core_utils __pyx_string_tab[41]
-#define __pyx_kp_u_this_is_module_component_py __pyx_string_tab[42]
-#define __pyx_kp_u_vuetify_vuetify_prop_1_vuetify __pyx_string_tab[43]
-#define __pyx_kp_u_was_ignored_check_the_component __pyx_string_tab[44]
-#define __pyx_n_u_COMMON_KNOWN_KWARGS __pyx_string_tab[45]
-#define __pyx_n_u_ComponentManager __pyx_string_tab[46]
-#define __pyx_n_u_ComponentManager___init __pyx_string_tab[47]
-#define __pyx_n_u_ComponentManager_add_component __pyx_string_tab[48]
-#define __pyx_n_u_ComponentManager_get_active __pyx_string_tab[49]
-#define __pyx_n_u_ComponentManager_get_active_cont __pyx_string_tab[50]
-#define __pyx_n_u_ComponentManager_get_cleared_pid __pyx_string_tab[51]
-#define __pyx_n_u_ComponentManager_is_component_ac __pyx_string_tab[52]
-#define __pyx_n_u_ComponentManager_remove_children __pyx_string_tab[53]
-#define __pyx_n_u_ComponentManager_remove_children_2 __pyx_string_tab[54]
-#define __pyx_n_u_ComponentManager_remove_children_3 __pyx_string_tab[55]
-#define __pyx_n_u_HALLUCINATED_KWARGS __pyx_string_tab[56]
-#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[57]
-#define __pyx_n_u_StatePropBinding __pyx_string_tab[58]
-#define __pyx_n_u_UNKNOWN_KWARGS_WARN __pyx_string_tab[59]
-#define __pyx_n_u__2 __pyx_string_tab[60]
-#define __pyx_n_u__3 __pyx_string_tab[61]
-#define __pyx_n_u_active_components __pyx_string_tab[62]
-#define __pyx_n_u_add __pyx_string_tab[63]
-#define __pyx_n_u_add_callback __pyx_string_tab[64]
-#define __pyx_n_u_add_component __pyx_string_tab[65]
-#define __pyx_n_u_argcount __pyx_string_tab[66]
-#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[67]
-#define __pyx_n_u_attr __pyx_string_tab[68]
-#define __pyx_n_u_attr_name __pyx_string_tab[69]
-#define __pyx_n_u_attr_name_2 __pyx_string_tab[70]
-#define __pyx_n_u_base __pyx_string_tab[71]
-#define __pyx_n_u_bind __pyx_string_tab[72]
-#define __pyx_n_u_binding __pyx_string_tab[73]
-#define __pyx_n_u_c __pyx_string_tab[74]
-#define __pyx_n_u_callback __pyx_string_tab[75]
-#define __pyx_n_u_check_param_value __pyx_string_tab[76]
-#define __pyx_n_u_check_schema_kwargs __pyx_string_tab[77]
-#define __pyx_n_u_cid __pyx_string_tab[78]
-#define __pyx_n_u_class __pyx_string_tab[79]
-#define __pyx_n_u_className __pyx_string_tab[80]
-#define __pyx_n_u_class_2 __pyx_string_tab[81]
-#define __pyx_n_u_class_getitem __pyx_string_tab[82]
-#define __pyx_n_u_clear __pyx_string_tab[83]
-#define __pyx_n_u_cleared_container_pids __pyx_string_tab[84]
-#define __pyx_n_u_cline_in_traceback __pyx_string_tab[85]
-#define __pyx_n_u_close __pyx_string_tab[86]
-#define __pyx_n_u_co_argcount __pyx_string_tab[87]
-#define __pyx_n_u_code __pyx_string_tab[88]
-#define __pyx_n_u_collect_descendants __pyx_string_tab[89]
-#define __pyx_n_u_comp __pyx_string_tab[90]
-#define __pyx_n_u_comp_page __pyx_string_tab[91]
-#define __pyx_n_u_component __pyx_string_tab[92]
-#define __pyx_n_u_component_id __pyx_string_tab[93]
-#define __pyx_n_u_components __pyx_string_tab[94]
-#define __pyx_n_u_conditioner __pyx_string_tab[95]
-#define __pyx_n_u_config __pyx_string_tab[96]
-#define __pyx_n_u_container __pyx_string_tab[97]
-#define __pyx_n_u_container_stack __pyx_string_tab[98]
-#define __pyx_n_u_content __pyx_string_tab[99]
-#define __pyx_n_u_convertPath2Url __pyx_string_tab[100]
-#define __pyx_n_u_cp __pyx_string_tab[101]
-#define __pyx_n_u_css_class __pyx_string_tab[102]
-#define __pyx_n_u_css_name __pyx_string_tab[103]
-#define __pyx_n_u_ctx_clientid __pyx_string_tab[104]
-#define __pyx_n_u_current_page __pyx_string_tab[105]
-#define __pyx_n_u_current_thread __pyx_string_tab[106]
-#define __pyx_n_u_cutoff __pyx_string_tab[107]
-#define __pyx_n_u_data __pyx_string_tab[108]
-#define __pyx_n_u_default __pyx_string_tab[109]
-#define __pyx_n_u_difflib __pyx_string_tab[110]
-#define __pyx_n_u_doc __pyx_string_tab[111]
-#define __pyx_n_u_e __pyx_string_tab[112]
-#define __pyx_n_u_entry __pyx_string_tab[113]
-#define __pyx_n_u_event __pyx_string_tab[114]
-#define __pyx_n_u_func __pyx_string_tab[115]
-#define __pyx_n_u_func_res __pyx_string_tab[116]
-#define __pyx_n_u_genexpr __pyx_string_tab[117]
-#define __pyx_n_u_get __pyx_string_tab[118]
-#define __pyx_n_u_get_active __pyx_string_tab[119]
-#define __pyx_n_u_get_active_container __pyx_string_tab[120]
-#define __pyx_n_u_get_cleared_pids __pyx_string_tab[121]
-#define __pyx_n_u_get_close_matches __pyx_string_tab[122]
-#define __pyx_n_u_get_context_var __pyx_string_tab[123]
-#define __pyx_n_u_get_reactive __pyx_string_tab[124]
-#define __pyx_n_u_getattr __pyx_string_tab[125]
-#define __pyx_n_u_hallucinated_norm __pyx_string_tab[126]
-#define __pyx_n_u_handlers __pyx_string_tab[127]
-#define __pyx_n_u_hint __pyx_string_tab[128]
-#define __pyx_n_u_hit __pyx_string_tab[129]
-#define __pyx_n_u_id __pyx_string_tab[130]
-#define __pyx_n_u_ids __pyx_string_tab[131]
-#define __pyx_n_u_init __pyx_string_tab[132]
-#define __pyx_n_u_is_component_active __pyx_string_tab[133]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[134]
-#define __pyx_n_u_is_shared __pyx_string_tab[135]
-#define __pyx_n_u_item __pyx_string_tab[136]
-#define __pyx_n_u_items __pyx_string_tab[137]
-#define __pyx_n_u_k __pyx_string_tab[138]
-#define __pyx_n_u_key __pyx_string_tab[139]
-#define __pyx_n_u_keys __pyx_string_tab[140]
-#define __pyx_n_u_known __pyx_string_tab[141]
-#define __pyx_n_u_known_set __pyx_string_tab[142]
-#define __pyx_n_u_kwargs __pyx_string_tab[143]
-#define __pyx_n_u_lambda __pyx_string_tab[144]
-#define __pyx_n_u_lm __pyx_string_tab[145]
-#define __pyx_n_u_lower __pyx_string_tab[146]
-#define __pyx_n_u_main __pyx_string_tab[147]
-#define __pyx_n_u_main_2 __pyx_string_tab[148]
-#define __pyx_n_u_main_thread __pyx_string_tab[149]
-#define __pyx_n_u_map __pyx_string_tab[150]
-#define __pyx_n_u_metaclass __pyx_string_tab[151]
-#define __pyx_n_u_min __pyx_string_tab[152]
-#define __pyx_n_u_model __pyx_string_tab[153]
-#define __pyx_n_u_module __pyx_string_tab[154]
-#define __pyx_n_u_myprint __pyx_string_tab[155]
-#define __pyx_n_u_n __pyx_string_tab[156]
-#define __pyx_n_u_name __pyx_string_tab[157]
-#define __pyx_n_u_name_2 __pyx_string_tab[158]
-#define __pyx_n_u_new_value __pyx_string_tab[159]
-#define __pyx_n_u_next __pyx_string_tab[160]
-#define __pyx_n_u_norm __pyx_string_tab[161]
-#define __pyx_n_u_norm_kw __pyx_string_tab[162]
-#define __pyx_n_u_norm_map __pyx_string_tab[163]
-#define __pyx_n_u_old_binding __pyx_string_tab[164]
-#define __pyx_n_u_old_reactive __pyx_string_tab[165]
-#define __pyx_n_u_on_change __pyx_string_tab[166]
-#define __pyx_n_u_on_state_changed __pyx_string_tab[167]
-#define __pyx_n_u_options __pyx_string_tab[168]
-#define __pyx_n_u_p __pyx_string_tab[169]
-#define __pyx_n_u_padding __pyx_string_tab[170]
-#define __pyx_n_u_padding_utility_class __pyx_string_tab[171]
-#define __pyx_n_u_padding_utility_class_locals_gen __pyx_string_tab[172]
-#define __pyx_n_u_padding_utility_class_locals_lam __pyx_string_tab[173]
-#define __pyx_n_u_page __pyx_string_tab[174]
-#define __pyx_n_u_params __pyx_string_tab[175]
-#define __pyx_n_u_parent_comp __pyx_string_tab[176]
-#define __pyx_n_u_passthrough __pyx_string_tab[177]
-#define __pyx_n_u_pid __pyx_string_tab[178]
-#define __pyx_n_u_pids __pyx_string_tab[179]
-#define __pyx_n_u_placeholder __pyx_string_tab[180]
-#define __pyx_n_u_pop __pyx_string_tab[181]
-#define __pyx_n_u_prepare __pyx_string_tab[182]
-#define __pyx_n_u_print __pyx_string_tab[183]
-#define __pyx_n_u_prop_name __pyx_string_tab[184]
-#define __pyx_n_u_property __pyx_string_tab[185]
-#define __pyx_n_u_props __pyx_string_tab[186]
-#define __pyx_n_u_props___getattr __pyx_string_tab[187]
-#define __pyx_n_u_props___init __pyx_string_tab[188]
-#define __pyx_n_u_props___init___locals_lambda __pyx_string_tab[189]
-#define __pyx_n_u_props__name __pyx_string_tab[190]
-#define __pyx_n_u_props__on_state_changed __pyx_string_tab[191]
-#define __pyx_n_u_props_get __pyx_string_tab[192]
-#define __pyx_n_u_props_id __pyx_string_tab[193]
-#define __pyx_n_u_props_set __pyx_string_tab[194]
-#define __pyx_n_u_props_set_locals_lambda __pyx_string_tab[195]
-#define __pyx_n_u_props_tag __pyx_string_tab[196]
-#define __pyx_n_u_props_update __pyx_string_tab[197]
-#define __pyx_n_u_props_update_cm __pyx_string_tab[198]
-#define __pyx_n_u_props_visible __pyx_string_tab[199]
-#define __pyx_n_u_qualname __pyx_string_tab[200]
-#define __pyx_n_u_reactive_callbacks __pyx_string_tab[201]
-#define __pyx_n_u_reactive_obj __pyx_string_tab[202]
-#define __pyx_n_u_remove_callback __pyx_string_tab[203]
-#define __pyx_n_u_remove_children_by_pid_2 __pyx_string_tab[204]
-#define __pyx_n_u_remove_children_by_pid_async_2 __pyx_string_tab[205]
-#define __pyx_n_u_remove_component_children __pyx_string_tab[206]
-#define __pyx_n_u_replace __pyx_string_tab[207]
-#define __pyx_n_u_res __pyx_string_tab[208]
-#define __pyx_n_u_s __pyx_string_tab[209]
-#define __pyx_n_u_schema __pyx_string_tab[210]
-#define __pyx_n_u_sec_id __pyx_string_tab[211]
-#define __pyx_n_u_self __pyx_string_tab[212]
-#define __pyx_n_u_send __pyx_string_tab[213]
-#define __pyx_n_u_send_message __pyx_string_tab[214]
-#define __pyx_n_u_sent __pyx_string_tab[215]
-#define __pyx_n_u_set __pyx_string_tab[216]
-#define __pyx_n_u_set_name __pyx_string_tab[217]
-#define __pyx_n_u_setdefault __pyx_string_tab[218]
-#define __pyx_n_u_setter __pyx_string_tab[219]
-#define __pyx_n_u_shared __pyx_string_tab[220]
-#define __pyx_n_u_simplestart_ss_core_component __pyx_string_tab[221]
-#define __pyx_n_u_src __pyx_string_tab[222]
-#define __pyx_n_u_ss_core_print __pyx_string_tab[223]
-#define __pyx_n_u_ss_modules_errors __pyx_string_tab[224]
-#define __pyx_n_u_startswith __pyx_string_tab[225]
-#define __pyx_n_u_state __pyx_string_tab[226]
-#define __pyx_n_u_state_2 __pyx_string_tab[227]
-#define __pyx_n_u_state_bindings __pyx_string_tab[228]
-#define __pyx_n_u_state_bindings_2 __pyx_string_tab[229]
-#define __pyx_n_u_status_modified __pyx_string_tab[230]
-#define __pyx_n_u_steps __pyx_string_tab[231]
-#define __pyx_n_u_strip __pyx_string_tab[232]
-#define __pyx_n_u_style __pyx_string_tab[233]
-#define __pyx_n_u_super __pyx_string_tab[234]
-#define __pyx_n_u_sys_bar __pyx_string_tab[235]
-#define __pyx_n_u_tag __pyx_string_tab[236]
-#define __pyx_n_u_test __pyx_string_tab[237]
-#define __pyx_n_u_threading __pyx_string_tab[238]
-#define __pyx_n_u_throw __pyx_string_tab[239]
-#define __pyx_n_u_time __pyx_string_tab[240]
-#define __pyx_n_u_to_delete __pyx_string_tab[241]
-#define __pyx_n_u_token __pyx_string_tab[242]
-#define __pyx_n_u_type __pyx_string_tab[243]
-#define __pyx_n_u_u __pyx_string_tab[244]
-#define __pyx_n_u_update __pyx_string_tab[245]
-#define __pyx_n_u_update_cm __pyx_string_tab[246]
-#define __pyx_n_u_utils __pyx_string_tab[247]
-#define __pyx_n_u_uuid __pyx_string_tab[248]
-#define __pyx_n_u_uuid4 __pyx_string_tab[249]
-#define __pyx_n_u_v __pyx_string_tab[250]
-#define __pyx_n_u_value __pyx_string_tab[251]
-#define __pyx_n_u_values __pyx_string_tab[252]
-#define __pyx_n_u_visible __pyx_string_tab[253]
-#define __pyx_n_u_warn __pyx_string_tab[254]
-#define __pyx_n_u_warn_hallucinated_kwargs __pyx_string_tab[255]
-#define __pyx_n_u_warn_unknown_kw __pyx_string_tab[256]
-#define __pyx_n_u_warn_unknown_kwargs __pyx_string_tab[257]
-#define __pyx_n_u_when_condition __pyx_string_tab[258]
-#define __pyx_n_u_with_context __pyx_string_tab[259]
-#define __pyx_n_u_x __pyx_string_tab[260]
-#define __pyx_n_u_xid __pyx_string_tab[261]
-#define __pyx_kp_b_iso88591_1F_HAU_XQe1 __pyx_string_tab[262]
-#define __pyx_kp_b_iso88591_1_t1_Rs_6_A_Q_2WA_A __pyx_string_tab[263]
-#define __pyx_kp_b_iso88591_1_xs_q_z_1_vQ_y_Rs_gWG7_P_Q_Q_q __pyx_string_tab[264]
-#define __pyx_kp_b_iso88591_A_3at_Rq_4_r_1 __pyx_string_tab[265]
-#define __pyx_kp_b_iso88591_A_4_1_5_aq_t4q __pyx_string_tab[266]
-#define __pyx_kp_b_iso88591_A_7_6_D_7_4q_RYYZ_1F_Q_z_A_m1_O1 __pyx_string_tab[267]
-#define __pyx_kp_b_iso88591_A_7_7_t_c_AT_z_D_1_T9I_d_2_1_7_g __pyx_string_tab[268]
-#define __pyx_kp_b_iso88591_A_D_T_F_G1_IT_S_Zs_t_q_A_1A_IQa __pyx_string_tab[269]
-#define __pyx_kp_b_iso88591_A_D_q_q_7wa_A_1A_q __pyx_string_tab[270]
-#define __pyx_kp_b_iso88591_A_G1_Kq_9O3c_a_t1A_1_q_7wa_A_Qa __pyx_string_tab[271]
-#define __pyx_kp_b_iso88591_A_Ja_G1_c_1_K_6fA_xwa_7_9Jd_7_a __pyx_string_tab[272]
-#define __pyx_kp_b_iso88591_A_N_q __pyx_string_tab[273]
-#define __pyx_kp_b_iso88591_A_Qd_1_Qa_3gT_1_D_1A_9AQ_t4_1IQn __pyx_string_tab[274]
-#define __pyx_kp_b_iso88591_A_l_D_1Ja_A_a __pyx_string_tab[275]
-#define __pyx_kp_b_iso88591_A_l_E_AZq_5_aq_a __pyx_string_tab[276]
-#define __pyx_kp_b_iso88591_A_l_a __pyx_string_tab[277]
-#define __pyx_kp_b_iso88591_A_t1D_6_q __pyx_string_tab[278]
-#define __pyx_kp_b_iso88591_A_t4q __pyx_string_tab[279]
-#define __pyx_kp_b_iso88591_A_t4q_Qa __pyx_string_tab[280]
-#define __pyx_kp_b_iso88591_Cq_Rq __pyx_string_tab[281]
-#define __pyx_kp_b_iso88591_G_Qc_Cwa_q_A_4A5K5P___eeffg_A_4 __pyx_string_tab[282]
-#define __pyx_kp_b_iso88591_Q __pyx_string_tab[283]
-#define __pyx_kp_b_iso88591_Q_D_AQ_S_1AQ_S_j_1AQ_1AZq_q __pyx_string_tab[284]
-#define __pyx_kp_b_iso88591_TASSTTZZ __pyx_string_tab[285]
-#define __pyx_kp_b_iso88591_XT_F_4t1M_A_waq_wa_31A_1 __pyx_string_tab[286]
-#define __pyx_kp_b_iso88591_q_wa_t2S_V1_D_Q_WA_z_Q_9Cq_Yaq __pyx_string_tab[287]
-#define __pyx_kp_b_iso88591_t1A_q_A_A_MURS_A_1 __pyx_string_tab[288]
-#define __pyx_kp_b_iso88591_t1_Q_2S_A __pyx_string_tab[289]
-#define __pyx_kp_b_iso88591_t1_V4q_AQ_q_Rt5_G1AXQd_D_Q_b_Cu __pyx_string_tab[290]
-#define __pyx_kp_b_iso88591_z_q_1 __pyx_string_tab[291]
+#define __pyx_kp_u_0 __pyx_string_tab[1]
+#define __pyx_kp_u_Did_you_mean __pyx_string_tab[2]
+#define __pyx_kp_u_Parameter __pyx_string_tab[3]
+#define __pyx_kp_u_Streamlit_callback_name_SimpleSt __pyx_string_tab[4]
+#define __pyx_kp_u_Streamlit_component_identity_par __pyx_string_tab[5]
+#define __pyx_kp_u_Streamlit_state_binding_style_us __pyx_string_tab[6]
+#define __pyx_kp_u_UI __pyx_string_tab[7]
+#define __pyx_kp_u_Unrecognized_parameter __pyx_string_tab[8]
+#define __pyx_kp_u_Valid_options __pyx_string_tab[9]
+#define __pyx_kp_u_Value __pyx_string_tab[10]
+#define __pyx_kp_u__3 __pyx_string_tab[11]
+#define __pyx_kp_u__4 __pyx_string_tab[12]
+#define __pyx_kp_u__5 __pyx_string_tab[13]
+#define __pyx_kp_u__6 __pyx_string_tab[14]
+#define __pyx_kp_u_disable __pyx_string_tab[15]
+#define __pyx_kp_u_does_not_exist __pyx_string_tab[16]
+#define __pyx_kp_u_enable __pyx_string_tab[17]
+#define __pyx_kp_u_for_parameter __pyx_string_tab[18]
+#define __pyx_kp_u_gc __pyx_string_tab[19]
+#define __pyx_kp_u_is_invalid __pyx_string_tab[20]
+#define __pyx_kp_u_is_not_supported_and_was_ignore __pyx_string_tab[21]
+#define __pyx_kp_u_isenabled __pyx_string_tab[22]
+#define __pyx_kp_u_pa __pyx_string_tab[23]
+#define __pyx_kp_u_pa_1 __pyx_string_tab[24]
+#define __pyx_kp_u_pa_2 __pyx_string_tab[25]
+#define __pyx_kp_u_pa_3 __pyx_string_tab[26]
+#define __pyx_kp_u_pa_4 __pyx_string_tab[27]
+#define __pyx_kp_u_pa_5 __pyx_string_tab[28]
+#define __pyx_kp_u_pa_6 __pyx_string_tab[29]
+#define __pyx_kp_u_pb __pyx_string_tab[30]
+#define __pyx_kp_u_pl __pyx_string_tab[31]
+#define __pyx_kp_u_pr __pyx_string_tab[32]
+#define __pyx_kp_u_pt __pyx_string_tab[33]
+#define __pyx_kp_u_px __pyx_string_tab[34]
+#define __pyx_kp_u_py __pyx_string_tab[35]
+#define __pyx_kp_u_remove_children_by_pid __pyx_string_tab[36]
+#define __pyx_kp_u_remove_children_by_pid_async __pyx_string_tab[37]
+#define __pyx_kp_u_simplestart_ss_core __pyx_string_tab[38]
+#define __pyx_kp_u_simplestart_ss_core_base __pyx_string_tab[39]
+#define __pyx_kp_u_simplestart_ss_core_component_py __pyx_string_tab[40]
+#define __pyx_kp_u_simplestart_ss_core_main __pyx_string_tab[41]
+#define __pyx_kp_u_simplestart_ss_core_utils __pyx_string_tab[42]
+#define __pyx_kp_u_this_is_module_component_py __pyx_string_tab[43]
+#define __pyx_kp_u_vuetify_vuetify_prop_1_vuetify __pyx_string_tab[44]
+#define __pyx_kp_u_was_ignored_check_the_component __pyx_string_tab[45]
+#define __pyx_n_u_COMMON_KNOWN_KWARGS __pyx_string_tab[46]
+#define __pyx_n_u_ComponentManager __pyx_string_tab[47]
+#define __pyx_n_u_ComponentManager___init __pyx_string_tab[48]
+#define __pyx_n_u_ComponentManager_add_component __pyx_string_tab[49]
+#define __pyx_n_u_ComponentManager_get_active __pyx_string_tab[50]
+#define __pyx_n_u_ComponentManager_get_active_cont __pyx_string_tab[51]
+#define __pyx_n_u_ComponentManager_get_cleared_pid __pyx_string_tab[52]
+#define __pyx_n_u_ComponentManager_is_component_ac __pyx_string_tab[53]
+#define __pyx_n_u_ComponentManager_remove_children __pyx_string_tab[54]
+#define __pyx_n_u_ComponentManager_remove_children_2 __pyx_string_tab[55]
+#define __pyx_n_u_ComponentManager_remove_children_3 __pyx_string_tab[56]
+#define __pyx_n_u_HALLUCINATED_KWARGS __pyx_string_tab[57]
+#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[58]
+#define __pyx_n_u_SUPPRESSED_CONTAINER_ID __pyx_string_tab[59]
+#define __pyx_n_u_StatePropBinding __pyx_string_tab[60]
+#define __pyx_n_u_UNKNOWN_KWARGS_WARN __pyx_string_tab[61]
+#define __pyx_n_u__2 __pyx_string_tab[62]
+#define __pyx_n_u__3 __pyx_string_tab[63]
+#define __pyx_n_u_active_components __pyx_string_tab[64]
+#define __pyx_n_u_add __pyx_string_tab[65]
+#define __pyx_n_u_add_callback __pyx_string_tab[66]
+#define __pyx_n_u_add_component __pyx_string_tab[67]
+#define __pyx_n_u_argcount __pyx_string_tab[68]
+#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[69]
+#define __pyx_n_u_attr __pyx_string_tab[70]
+#define __pyx_n_u_attr_name __pyx_string_tab[71]
+#define __pyx_n_u_attr_name_2 __pyx_string_tab[72]
+#define __pyx_n_u_base __pyx_string_tab[73]
+#define __pyx_n_u_bind __pyx_string_tab[74]
+#define __pyx_n_u_binding __pyx_string_tab[75]
+#define __pyx_n_u_c __pyx_string_tab[76]
+#define __pyx_n_u_callback __pyx_string_tab[77]
+#define __pyx_n_u_check_param_value __pyx_string_tab[78]
+#define __pyx_n_u_check_schema_kwargs __pyx_string_tab[79]
+#define __pyx_n_u_cid __pyx_string_tab[80]
+#define __pyx_n_u_class __pyx_string_tab[81]
+#define __pyx_n_u_className __pyx_string_tab[82]
+#define __pyx_n_u_class_2 __pyx_string_tab[83]
+#define __pyx_n_u_class_getitem __pyx_string_tab[84]
+#define __pyx_n_u_clear __pyx_string_tab[85]
+#define __pyx_n_u_cleared_container_pids __pyx_string_tab[86]
+#define __pyx_n_u_cline_in_traceback __pyx_string_tab[87]
+#define __pyx_n_u_close __pyx_string_tab[88]
+#define __pyx_n_u_co_argcount __pyx_string_tab[89]
+#define __pyx_n_u_code __pyx_string_tab[90]
+#define __pyx_n_u_collect_descendants __pyx_string_tab[91]
+#define __pyx_n_u_comp __pyx_string_tab[92]
+#define __pyx_n_u_comp_page __pyx_string_tab[93]
+#define __pyx_n_u_component __pyx_string_tab[94]
+#define __pyx_n_u_component_id __pyx_string_tab[95]
+#define __pyx_n_u_components __pyx_string_tab[96]
+#define __pyx_n_u_conditioner __pyx_string_tab[97]
+#define __pyx_n_u_config __pyx_string_tab[98]
+#define __pyx_n_u_container __pyx_string_tab[99]
+#define __pyx_n_u_container_stack __pyx_string_tab[100]
+#define __pyx_n_u_content __pyx_string_tab[101]
+#define __pyx_n_u_convertPath2Url __pyx_string_tab[102]
+#define __pyx_n_u_cp __pyx_string_tab[103]
+#define __pyx_n_u_css_class __pyx_string_tab[104]
+#define __pyx_n_u_css_name __pyx_string_tab[105]
+#define __pyx_n_u_ctx_clientid __pyx_string_tab[106]
+#define __pyx_n_u_current_page __pyx_string_tab[107]
+#define __pyx_n_u_current_thread __pyx_string_tab[108]
+#define __pyx_n_u_cutoff __pyx_string_tab[109]
+#define __pyx_n_u_data __pyx_string_tab[110]
+#define __pyx_n_u_default __pyx_string_tab[111]
+#define __pyx_n_u_difflib __pyx_string_tab[112]
+#define __pyx_n_u_doc __pyx_string_tab[113]
+#define __pyx_n_u_e __pyx_string_tab[114]
+#define __pyx_n_u_entry __pyx_string_tab[115]
+#define __pyx_n_u_event __pyx_string_tab[116]
+#define __pyx_n_u_func __pyx_string_tab[117]
+#define __pyx_n_u_func_res __pyx_string_tab[118]
+#define __pyx_n_u_genexpr __pyx_string_tab[119]
+#define __pyx_n_u_get __pyx_string_tab[120]
+#define __pyx_n_u_get_active __pyx_string_tab[121]
+#define __pyx_n_u_get_active_container __pyx_string_tab[122]
+#define __pyx_n_u_get_cleared_pids __pyx_string_tab[123]
+#define __pyx_n_u_get_close_matches __pyx_string_tab[124]
+#define __pyx_n_u_get_context_var __pyx_string_tab[125]
+#define __pyx_n_u_get_reactive __pyx_string_tab[126]
+#define __pyx_n_u_getattr __pyx_string_tab[127]
+#define __pyx_n_u_hallucinated_norm __pyx_string_tab[128]
+#define __pyx_n_u_handlers __pyx_string_tab[129]
+#define __pyx_n_u_hint __pyx_string_tab[130]
+#define __pyx_n_u_hit __pyx_string_tab[131]
+#define __pyx_n_u_id __pyx_string_tab[132]
+#define __pyx_n_u_ids __pyx_string_tab[133]
+#define __pyx_n_u_init __pyx_string_tab[134]
+#define __pyx_n_u_is_component_active __pyx_string_tab[135]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[136]
+#define __pyx_n_u_is_shared __pyx_string_tab[137]
+#define __pyx_n_u_item __pyx_string_tab[138]
+#define __pyx_n_u_items __pyx_string_tab[139]
+#define __pyx_n_u_k __pyx_string_tab[140]
+#define __pyx_n_u_key __pyx_string_tab[141]
+#define __pyx_n_u_keys __pyx_string_tab[142]
+#define __pyx_n_u_known __pyx_string_tab[143]
+#define __pyx_n_u_known_set __pyx_string_tab[144]
+#define __pyx_n_u_kwargs __pyx_string_tab[145]
+#define __pyx_n_u_lambda __pyx_string_tab[146]
+#define __pyx_n_u_lm __pyx_string_tab[147]
+#define __pyx_n_u_lower __pyx_string_tab[148]
+#define __pyx_n_u_main __pyx_string_tab[149]
+#define __pyx_n_u_main_2 __pyx_string_tab[150]
+#define __pyx_n_u_main_thread __pyx_string_tab[151]
+#define __pyx_n_u_map __pyx_string_tab[152]
+#define __pyx_n_u_metaclass __pyx_string_tab[153]
+#define __pyx_n_u_min __pyx_string_tab[154]
+#define __pyx_n_u_model __pyx_string_tab[155]
+#define __pyx_n_u_module __pyx_string_tab[156]
+#define __pyx_n_u_myprint __pyx_string_tab[157]
+#define __pyx_n_u_n __pyx_string_tab[158]
+#define __pyx_n_u_name __pyx_string_tab[159]
+#define __pyx_n_u_name_2 __pyx_string_tab[160]
+#define __pyx_n_u_new_value __pyx_string_tab[161]
+#define __pyx_n_u_next __pyx_string_tab[162]
+#define __pyx_n_u_norm __pyx_string_tab[163]
+#define __pyx_n_u_norm_kw __pyx_string_tab[164]
+#define __pyx_n_u_norm_map __pyx_string_tab[165]
+#define __pyx_n_u_old_binding __pyx_string_tab[166]
+#define __pyx_n_u_old_reactive __pyx_string_tab[167]
+#define __pyx_n_u_on_change __pyx_string_tab[168]
+#define __pyx_n_u_on_state_changed __pyx_string_tab[169]
+#define __pyx_n_u_options __pyx_string_tab[170]
+#define __pyx_n_u_p __pyx_string_tab[171]
+#define __pyx_n_u_padding __pyx_string_tab[172]
+#define __pyx_n_u_padding_utility_class __pyx_string_tab[173]
+#define __pyx_n_u_padding_utility_class_locals_gen __pyx_string_tab[174]
+#define __pyx_n_u_padding_utility_class_locals_lam __pyx_string_tab[175]
+#define __pyx_n_u_page __pyx_string_tab[176]
+#define __pyx_n_u_params __pyx_string_tab[177]
+#define __pyx_n_u_parent_comp __pyx_string_tab[178]
+#define __pyx_n_u_passthrough __pyx_string_tab[179]
+#define __pyx_n_u_pid __pyx_string_tab[180]
+#define __pyx_n_u_pids __pyx_string_tab[181]
+#define __pyx_n_u_placeholder __pyx_string_tab[182]
+#define __pyx_n_u_pop __pyx_string_tab[183]
+#define __pyx_n_u_prepare __pyx_string_tab[184]
+#define __pyx_n_u_print __pyx_string_tab[185]
+#define __pyx_n_u_prop_name __pyx_string_tab[186]
+#define __pyx_n_u_property __pyx_string_tab[187]
+#define __pyx_n_u_props __pyx_string_tab[188]
+#define __pyx_n_u_props___getattr __pyx_string_tab[189]
+#define __pyx_n_u_props___init __pyx_string_tab[190]
+#define __pyx_n_u_props___init___locals_lambda __pyx_string_tab[191]
+#define __pyx_n_u_props__name __pyx_string_tab[192]
+#define __pyx_n_u_props__on_state_changed __pyx_string_tab[193]
+#define __pyx_n_u_props_get __pyx_string_tab[194]
+#define __pyx_n_u_props_id __pyx_string_tab[195]
+#define __pyx_n_u_props_set __pyx_string_tab[196]
+#define __pyx_n_u_props_set_locals_lambda __pyx_string_tab[197]
+#define __pyx_n_u_props_tag __pyx_string_tab[198]
+#define __pyx_n_u_props_update __pyx_string_tab[199]
+#define __pyx_n_u_props_update_cm __pyx_string_tab[200]
+#define __pyx_n_u_props_visible __pyx_string_tab[201]
+#define __pyx_n_u_qualname __pyx_string_tab[202]
+#define __pyx_n_u_reactive_callbacks __pyx_string_tab[203]
+#define __pyx_n_u_reactive_obj __pyx_string_tab[204]
+#define __pyx_n_u_remove_callback __pyx_string_tab[205]
+#define __pyx_n_u_remove_children_by_pid_2 __pyx_string_tab[206]
+#define __pyx_n_u_remove_children_by_pid_async_2 __pyx_string_tab[207]
+#define __pyx_n_u_remove_component_children __pyx_string_tab[208]
+#define __pyx_n_u_replace __pyx_string_tab[209]
+#define __pyx_n_u_res __pyx_string_tab[210]
+#define __pyx_n_u_s __pyx_string_tab[211]
+#define __pyx_n_u_schema __pyx_string_tab[212]
+#define __pyx_n_u_sec_id __pyx_string_tab[213]
+#define __pyx_n_u_self __pyx_string_tab[214]
+#define __pyx_n_u_send __pyx_string_tab[215]
+#define __pyx_n_u_send_message __pyx_string_tab[216]
+#define __pyx_n_u_sent __pyx_string_tab[217]
+#define __pyx_n_u_set __pyx_string_tab[218]
+#define __pyx_n_u_set_name __pyx_string_tab[219]
+#define __pyx_n_u_setdefault __pyx_string_tab[220]
+#define __pyx_n_u_setter __pyx_string_tab[221]
+#define __pyx_n_u_shared __pyx_string_tab[222]
+#define __pyx_n_u_simplestart_ss_core_component __pyx_string_tab[223]
+#define __pyx_n_u_src __pyx_string_tab[224]
+#define __pyx_n_u_ss_core_print __pyx_string_tab[225]
+#define __pyx_n_u_ss_modules_errors __pyx_string_tab[226]
+#define __pyx_n_u_ss_suppressed_container __pyx_string_tab[227]
+#define __pyx_n_u_startswith __pyx_string_tab[228]
+#define __pyx_n_u_state __pyx_string_tab[229]
+#define __pyx_n_u_state_2 __pyx_string_tab[230]
+#define __pyx_n_u_state_bindings __pyx_string_tab[231]
+#define __pyx_n_u_state_bindings_2 __pyx_string_tab[232]
+#define __pyx_n_u_status_modified __pyx_string_tab[233]
+#define __pyx_n_u_steps __pyx_string_tab[234]
+#define __pyx_n_u_strip __pyx_string_tab[235]
+#define __pyx_n_u_style __pyx_string_tab[236]
+#define __pyx_n_u_super __pyx_string_tab[237]
+#define __pyx_n_u_suppressed __pyx_string_tab[238]
+#define __pyx_n_u_suppressed_containers __pyx_string_tab[239]
+#define __pyx_n_u_sys_bar __pyx_string_tab[240]
+#define __pyx_n_u_tag __pyx_string_tab[241]
+#define __pyx_n_u_test __pyx_string_tab[242]
+#define __pyx_n_u_threading __pyx_string_tab[243]
+#define __pyx_n_u_throw __pyx_string_tab[244]
+#define __pyx_n_u_time __pyx_string_tab[245]
+#define __pyx_n_u_to_delete __pyx_string_tab[246]
+#define __pyx_n_u_token __pyx_string_tab[247]
+#define __pyx_n_u_type __pyx_string_tab[248]
+#define __pyx_n_u_u __pyx_string_tab[249]
+#define __pyx_n_u_update __pyx_string_tab[250]
+#define __pyx_n_u_update_cm __pyx_string_tab[251]
+#define __pyx_n_u_utils __pyx_string_tab[252]
+#define __pyx_n_u_uuid __pyx_string_tab[253]
+#define __pyx_n_u_uuid4 __pyx_string_tab[254]
+#define __pyx_n_u_v __pyx_string_tab[255]
+#define __pyx_n_u_value __pyx_string_tab[256]
+#define __pyx_n_u_values __pyx_string_tab[257]
+#define __pyx_n_u_visible __pyx_string_tab[258]
+#define __pyx_n_u_warn __pyx_string_tab[259]
+#define __pyx_n_u_warn_hallucinated_kwargs __pyx_string_tab[260]
+#define __pyx_n_u_warn_unknown_kw __pyx_string_tab[261]
+#define __pyx_n_u_warn_unknown_kwargs __pyx_string_tab[262]
+#define __pyx_n_u_when_condition __pyx_string_tab[263]
+#define __pyx_n_u_with_context __pyx_string_tab[264]
+#define __pyx_n_u_x __pyx_string_tab[265]
+#define __pyx_n_u_xid __pyx_string_tab[266]
+#define __pyx_kp_b_iso88591_1F_HAU_XQe1 __pyx_string_tab[267]
+#define __pyx_kp_b_iso88591_1_t1_Rs_6_A_Q_2WA_A __pyx_string_tab[268]
+#define __pyx_kp_b_iso88591_1_xs_q_z_1_vQ_y_Rs_gWG7_P_Q_Q_q __pyx_string_tab[269]
+#define __pyx_kp_b_iso88591_A_3at_Rq_4_r_1 __pyx_string_tab[270]
+#define __pyx_kp_b_iso88591_A_4_1_5_aq_t4q __pyx_string_tab[271]
+#define __pyx_kp_b_iso88591_A_7_6_D_7_4q_RYYZ_1F_Q_z_A_m1_O1 __pyx_string_tab[272]
+#define __pyx_kp_b_iso88591_A_7_7_t_c_AT_z_D_1_T9I_d_2_1_7_g __pyx_string_tab[273]
+#define __pyx_kp_b_iso88591_A_D_T_F_G1_IT_S_Zs_t_q_A_1A_IQa __pyx_string_tab[274]
+#define __pyx_kp_b_iso88591_A_D_q_q_7wa_A_1A_q __pyx_string_tab[275]
+#define __pyx_kp_b_iso88591_A_G1_Kq_9O3c_a_t1A_1_q_7wa_A_Qa __pyx_string_tab[276]
+#define __pyx_kp_b_iso88591_A_Ja_G1_c_1_K_6fA_xwa_7_9Jd_7_a __pyx_string_tab[277]
+#define __pyx_kp_b_iso88591_A_N_q __pyx_string_tab[278]
+#define __pyx_kp_b_iso88591_A_Qd_1_Qa_3gT_1_D_1A_9AQ_t4_1IQn __pyx_string_tab[279]
+#define __pyx_kp_b_iso88591_A_l_D_1Ja_A_a __pyx_string_tab[280]
+#define __pyx_kp_b_iso88591_A_l_E_AZq_5_aq_a __pyx_string_tab[281]
+#define __pyx_kp_b_iso88591_A_l_a __pyx_string_tab[282]
+#define __pyx_kp_b_iso88591_A_t1D_6_q __pyx_string_tab[283]
+#define __pyx_kp_b_iso88591_A_t4q __pyx_string_tab[284]
+#define __pyx_kp_b_iso88591_A_t4q_Qa __pyx_string_tab[285]
+#define __pyx_kp_b_iso88591_Cq_Rq __pyx_string_tab[286]
+#define __pyx_kp_b_iso88591_G_Qc_Cwa_q_A_4A5K5P___eeffg_A_4 __pyx_string_tab[287]
+#define __pyx_kp_b_iso88591_Q __pyx_string_tab[288]
+#define __pyx_kp_b_iso88591_Q_D_AQ_S_1AQ_S_j_1AQ_1AZq_q __pyx_string_tab[289]
+#define __pyx_kp_b_iso88591_TASSTTZZ __pyx_string_tab[290]
+#define __pyx_kp_b_iso88591_XT_F_4t1M_A_waq_wa_31A_1 __pyx_string_tab[291]
+#define __pyx_kp_b_iso88591_q_wa_t2S_V1_D_Q_WA_z_Q_9Cq_Yaq __pyx_string_tab[292]
+#define __pyx_kp_b_iso88591_t1A_q_A_A_MURS_A_1 __pyx_string_tab[293]
+#define __pyx_kp_b_iso88591_t1_Q_2S_A __pyx_string_tab[294]
+#define __pyx_kp_b_iso88591_t1_V4q_AQ_q_Rt5_G1AXQd_D_Q_b_Cu __pyx_string_tab[295]
+#define __pyx_kp_b_iso88591_z_q_1 __pyx_string_tab[296]
 #define __pyx_float_0_8 __pyx_number_tab[0]
 #define __pyx_int_0 __pyx_number_tab[1]
 #define __pyx_int_1 __pyx_number_tab[2]
@@ -3242,7 +3247,7 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   for (int i=0; i<1; ++i) { Py_CLEAR(clear_module_state->__pyx_slice[i]); }
   for (int i=0; i<13; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
   for (int i=0; i<31; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<292; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<297; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<10; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* CommonTypesMetaclass.module_state_clear */
@@ -3284,7 +3289,7 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   for (int i=0; i<1; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_slice[i]); }
   for (int i=0; i<13; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
   for (int i=0; i<31; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<292; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<297; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<10; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* CommonTypesMetaclass.module_state_traverse */
@@ -3302,7 +3307,7 @@ return 0;
 #endif
 /* #### Code section: module_code ### */
 
-/* "simplestart/ss_core/component.py":22
+/* "simplestart/ss_core/component.py":27
  * 
  * 
  * def _warn_unknown_kw(component, k):             # <<<<<<<<<<<<<<
@@ -3350,39 +3355,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_component,&__pyx_mstate_global->__pyx_n_u_k,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 22, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 27, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 22, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 27, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 22, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 27, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_warn_unknown_kw", 0) < (0)) __PYX_ERR(0, 22, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_warn_unknown_kw", 0) < (0)) __PYX_ERR(0, 27, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_warn_unknown_kw", 1, 2, 2, i); __PYX_ERR(0, 22, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_warn_unknown_kw", 1, 2, 2, i); __PYX_ERR(0, 27, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 22, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 27, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 22, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 27, __pyx_L3_error)
     }
     __pyx_v_component = values[0];
     __pyx_v_k = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_warn_unknown_kw", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 22, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_warn_unknown_kw", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 27, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3423,7 +3428,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_warn_unknown_kw", 0);
 
-  /* "simplestart/ss_core/component.py":23
+  /* "simplestart/ss_core/component.py":28
  * 
  * def _warn_unknown_kw(component, k):
  *     from ss_modules.errors import warn             # <<<<<<<<<<<<<<
@@ -3432,14 +3437,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_warn};
-    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_ss_modules_errors, __pyx_imported_names, 1, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 23, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_ss_modules_errors, __pyx_imported_names, 1, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 28, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_warn};
     __pyx_t_3 = 0; {
-      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 23, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 28, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       switch (__pyx_t_3) {
         case 0:
@@ -3453,7 +3458,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":24
+  /* "simplestart/ss_core/component.py":29
  * def _warn_unknown_kw(component, k):
  *     from ss_modules.errors import warn
  *     hint = _HALLUCINATED_KWARGS.get(k)             # <<<<<<<<<<<<<<
@@ -3461,9 +3466,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
  *         warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 24, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_get); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 24, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_get); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_t_7 = 1;
@@ -3483,23 +3488,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 24, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 29, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_hint = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":25
+  /* "simplestart/ss_core/component.py":30
  *     from ss_modules.errors import warn
  *     hint = _HALLUCINATED_KWARGS.get(k)
  *     if hint:             # <<<<<<<<<<<<<<
  *         warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
  *     else:
 */
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_hint); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 25, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_hint); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 30, __pyx_L1_error)
   if (__pyx_t_8) {
 
-    /* "simplestart/ss_core/component.py":26
+    /* "simplestart/ss_core/component.py":31
  *     hint = _HALLUCINATED_KWARGS.get(k)
  *     if hint:
  *         warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)             # <<<<<<<<<<<<<<
@@ -3509,13 +3514,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
     __pyx_t_6 = NULL;
     __Pyx_INCREF(__pyx_v_warn);
     __pyx_t_4 = __pyx_v_warn; 
-    __pyx_t_5 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 26, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 31, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_9[0] = __pyx_mstate_global->__pyx_kp_u_Parameter;
     __pyx_t_9[1] = __pyx_t_5;
     __pyx_t_9[2] = __pyx_mstate_global->__pyx_kp_u_is_not_supported_and_was_ignore;
     __pyx_t_10 = __Pyx_PyUnicode_Join(__pyx_t_9, 3, 10 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_5) + 33, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_5));
-    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 26, __pyx_L1_error)
+    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 31, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __pyx_t_7 = 1;
@@ -3532,20 +3537,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
     #endif
     {
       PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_6, __pyx_v_component, __pyx_t_10};
-      __pyx_t_5 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 26, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 31, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_v_hint, __pyx_t_5, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 26, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_v_hint, __pyx_t_5, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 31, __pyx_L1_error)
       __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_5);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 26, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 31, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":25
+    /* "simplestart/ss_core/component.py":30
  *     from ss_modules.errors import warn
  *     hint = _HALLUCINATED_KWARGS.get(k)
  *     if hint:             # <<<<<<<<<<<<<<
@@ -3555,7 +3560,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
     goto __pyx_L3;
   }
 
-  /* "simplestart/ss_core/component.py":28
+  /* "simplestart/ss_core/component.py":33
  *         warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
  *     else:
  *         warn(component, f"Unrecognized parameter {k!r} was ignored; check the component docs")             # <<<<<<<<<<<<<<
@@ -3566,13 +3571,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
     __pyx_t_4 = NULL;
     __Pyx_INCREF(__pyx_v_warn);
     __pyx_t_5 = __pyx_v_warn; 
-    __pyx_t_10 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 28, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 33, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __pyx_t_9[0] = __pyx_mstate_global->__pyx_kp_u_Unrecognized_parameter;
     __pyx_t_9[1] = __pyx_t_10;
     __pyx_t_9[2] = __pyx_mstate_global->__pyx_kp_u_was_ignored_check_the_component;
     __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_9, 3, 23 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_10) + 38, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_10));
-    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 28, __pyx_L1_error)
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 33, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
     __pyx_t_7 = 1;
@@ -3593,14 +3598,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 28, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 33, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
   __pyx_L3:;
 
-  /* "simplestart/ss_core/component.py":22
+  /* "simplestart/ss_core/component.py":27
  * 
  * 
  * def _warn_unknown_kw(component, k):             # <<<<<<<<<<<<<<
@@ -3627,7 +3632,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component__warn_unknown_kw(CYT
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":31
+/* "simplestart/ss_core/component.py":36
  * 
  * 
  * def warn_hallucinated_kwargs(component, kwargs):             # <<<<<<<<<<<<<<
@@ -3676,39 +3681,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_component,&__pyx_mstate_global->__pyx_n_u_kwargs,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 31, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 36, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 31, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 36, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 31, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 36, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "warn_hallucinated_kwargs", 0) < (0)) __PYX_ERR(0, 31, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "warn_hallucinated_kwargs", 0) < (0)) __PYX_ERR(0, 36, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("warn_hallucinated_kwargs", 1, 2, 2, i); __PYX_ERR(0, 31, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("warn_hallucinated_kwargs", 1, 2, 2, i); __PYX_ERR(0, 36, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 31, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 36, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 31, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 36, __pyx_L3_error)
     }
     __pyx_v_component = values[0];
     __pyx_v_kwargs = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("warn_hallucinated_kwargs", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 31, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("warn_hallucinated_kwargs", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 36, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3747,21 +3752,21 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("warn_hallucinated_kwargs", 0);
 
-  /* "simplestart/ss_core/component.py":33
+  /* "simplestart/ss_core/component.py":38
  * def warn_hallucinated_kwargs(component, kwargs):
  *     """ API model/key/on_change vuetify() """
  *     if not UNKNOWN_KWARGS_WARN:             # <<<<<<<<<<<<<<
  *         return
  *     for k in kwargs:
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 33, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 38, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 33, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 38, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_3 = (!__pyx_t_2);
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_core/component.py":34
+    /* "simplestart/ss_core/component.py":39
  *     """ API model/key/on_change vuetify() """
  *     if not UNKNOWN_KWARGS_WARN:
  *         return             # <<<<<<<<<<<<<<
@@ -3772,7 +3777,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":33
+    /* "simplestart/ss_core/component.py":38
  * def warn_hallucinated_kwargs(component, kwargs):
  *     """ API model/key/on_change vuetify() """
  *     if not UNKNOWN_KWARGS_WARN:             # <<<<<<<<<<<<<<
@@ -3781,7 +3786,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
 */
   }
 
-  /* "simplestart/ss_core/component.py":35
+  /* "simplestart/ss_core/component.py":40
  *     if not UNKNOWN_KWARGS_WARN:
  *         return
  *     for k in kwargs:             # <<<<<<<<<<<<<<
@@ -3793,9 +3798,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
     __pyx_t_4 = 0;
     __pyx_t_5 = NULL;
   } else {
-    __pyx_t_4 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_kwargs); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 35, __pyx_L1_error)
+    __pyx_t_4 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_kwargs); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 40, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_5 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 35, __pyx_L1_error)
+    __pyx_t_5 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 40, __pyx_L1_error)
   }
   for (;;) {
     if (likely(!__pyx_t_5)) {
@@ -3803,7 +3808,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 35, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 40, __pyx_L1_error)
           #endif
           if (__pyx_t_4 >= __pyx_temp) break;
         }
@@ -3813,7 +3818,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 35, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 40, __pyx_L1_error)
           #endif
           if (__pyx_t_4 >= __pyx_temp) break;
         }
@@ -3824,13 +3829,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
         #endif
         ++__pyx_t_4;
       }
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 35, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 40, __pyx_L1_error)
     } else {
       __pyx_t_6 = __pyx_t_5(__pyx_t_1);
       if (unlikely(!__pyx_t_6)) {
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
-          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 35, __pyx_L1_error)
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 40, __pyx_L1_error)
           PyErr_Clear();
         }
         break;
@@ -3840,20 +3845,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
     __Pyx_XDECREF_SET(__pyx_v_k, __pyx_t_6);
     __pyx_t_6 = 0;
 
-    /* "simplestart/ss_core/component.py":36
+    /* "simplestart/ss_core/component.py":41
  *         return
  *     for k in kwargs:
  *         if k in _HALLUCINATED_KWARGS:             # <<<<<<<<<<<<<<
  *             _warn_unknown_kw(component, k)
  * 
 */
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 36, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 41, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_t_6, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 36, __pyx_L1_error)
+    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_t_6, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 41, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     if (__pyx_t_3) {
 
-      /* "simplestart/ss_core/component.py":37
+      /* "simplestart/ss_core/component.py":42
  *     for k in kwargs:
  *         if k in _HALLUCINATED_KWARGS:
  *             _warn_unknown_kw(component, k)             # <<<<<<<<<<<<<<
@@ -3861,7 +3866,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
  * 
 */
       __pyx_t_7 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 37, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 42, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __pyx_t_9 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -3880,12 +3885,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_9, (3-__pyx_t_9) | (__pyx_t_9*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 37, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 42, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":36
+      /* "simplestart/ss_core/component.py":41
  *         return
  *     for k in kwargs:
  *         if k in _HALLUCINATED_KWARGS:             # <<<<<<<<<<<<<<
@@ -3894,7 +3899,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
 */
     }
 
-    /* "simplestart/ss_core/component.py":35
+    /* "simplestart/ss_core/component.py":40
  *     if not UNKNOWN_KWARGS_WARN:
  *         return
  *     for k in kwargs:             # <<<<<<<<<<<<<<
@@ -3904,7 +3909,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":31
+  /* "simplestart/ss_core/component.py":36
  * 
  * 
  * def warn_hallucinated_kwargs(component, kwargs):             # <<<<<<<<<<<<<<
@@ -3929,7 +3934,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_2warn_hallucinated_k
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":40
+/* "simplestart/ss_core/component.py":45
  * 
  * 
  * def warn_unknown_kwargs(component, kwargs, known=None):             # <<<<<<<<<<<<<<
@@ -3979,41 +3984,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_component,&__pyx_mstate_global->__pyx_n_u_kwargs,&__pyx_mstate_global->__pyx_n_u_known,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 40, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 45, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 40, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 45, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 40, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 45, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 40, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 45, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "warn_unknown_kwargs", 0) < (0)) __PYX_ERR(0, 40, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "warn_unknown_kwargs", 0) < (0)) __PYX_ERR(0, 45, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("warn_unknown_kwargs", 0, 2, 3, i); __PYX_ERR(0, 40, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("warn_unknown_kwargs", 0, 2, 3, i); __PYX_ERR(0, 45, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 40, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 45, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 40, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 45, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 40, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 45, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -4025,7 +4030,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("warn_unknown_kwargs", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 40, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("warn_unknown_kwargs", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 45, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4065,21 +4070,21 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("warn_unknown_kwargs", 0);
 
-  /* "simplestart/ss_core/component.py":42
+  /* "simplestart/ss_core/component.py":47
  * def warn_unknown_kwargs(component, kwargs, known=None):
  *     """ kwargs API known """
  *     if not UNKNOWN_KWARGS_WARN:             # <<<<<<<<<<<<<<
  *         return
  *     known_set = _COMMON_KNOWN_KWARGS | set(known or ())
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 42, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 47, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 42, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 47, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_3 = (!__pyx_t_2);
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_core/component.py":43
+    /* "simplestart/ss_core/component.py":48
  *     """ kwargs API known """
  *     if not UNKNOWN_KWARGS_WARN:
  *         return             # <<<<<<<<<<<<<<
@@ -4090,7 +4095,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":42
+    /* "simplestart/ss_core/component.py":47
  * def warn_unknown_kwargs(component, kwargs, known=None):
  *     """ kwargs API known """
  *     if not UNKNOWN_KWARGS_WARN:             # <<<<<<<<<<<<<<
@@ -4099,16 +4104,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
 */
   }
 
-  /* "simplestart/ss_core/component.py":44
+  /* "simplestart/ss_core/component.py":49
  *     if not UNKNOWN_KWARGS_WARN:
  *         return
  *     known_set = _COMMON_KNOWN_KWARGS | set(known or ())             # <<<<<<<<<<<<<<
  *     for k in kwargs:
  *         if k not in known_set:
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 44, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 49, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_v_known); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 44, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_v_known); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 49, __pyx_L1_error)
   if (!__pyx_t_3) {
   } else {
     __Pyx_INCREF(__pyx_v_known);
@@ -4118,17 +4123,17 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
   __Pyx_INCREF(__pyx_mstate_global->__pyx_empty_tuple);
   __pyx_t_4 = __pyx_mstate_global->__pyx_empty_tuple;
   __pyx_L4_bool_binop_done:;
-  __pyx_t_5 = PySet_New(__pyx_t_4); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 44, __pyx_L1_error)
+  __pyx_t_5 = PySet_New(__pyx_t_4); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 49, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  __pyx_t_4 = PyNumber_Or(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 44, __pyx_L1_error)
+  __pyx_t_4 = PyNumber_Or(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 49, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_v_known_set = __pyx_t_4;
   __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":45
+  /* "simplestart/ss_core/component.py":50
  *         return
  *     known_set = _COMMON_KNOWN_KWARGS | set(known or ())
  *     for k in kwargs:             # <<<<<<<<<<<<<<
@@ -4140,9 +4145,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
     __pyx_t_6 = 0;
     __pyx_t_7 = NULL;
   } else {
-    __pyx_t_6 = -1; __pyx_t_4 = PyObject_GetIter(__pyx_v_kwargs); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 45, __pyx_L1_error)
+    __pyx_t_6 = -1; __pyx_t_4 = PyObject_GetIter(__pyx_v_kwargs); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 50, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_7 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_4); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 45, __pyx_L1_error)
+    __pyx_t_7 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_4); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 50, __pyx_L1_error)
   }
   for (;;) {
     if (likely(!__pyx_t_7)) {
@@ -4150,7 +4155,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_4);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 45, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 50, __pyx_L1_error)
           #endif
           if (__pyx_t_6 >= __pyx_temp) break;
         }
@@ -4160,7 +4165,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_4);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 45, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 50, __pyx_L1_error)
           #endif
           if (__pyx_t_6 >= __pyx_temp) break;
         }
@@ -4171,13 +4176,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
         #endif
         ++__pyx_t_6;
       }
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 45, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 50, __pyx_L1_error)
     } else {
       __pyx_t_5 = __pyx_t_7(__pyx_t_4);
       if (unlikely(!__pyx_t_5)) {
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
-          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 45, __pyx_L1_error)
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 50, __pyx_L1_error)
           PyErr_Clear();
         }
         break;
@@ -4187,17 +4192,17 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
     __Pyx_XDECREF_SET(__pyx_v_k, __pyx_t_5);
     __pyx_t_5 = 0;
 
-    /* "simplestart/ss_core/component.py":46
+    /* "simplestart/ss_core/component.py":51
  *     known_set = _COMMON_KNOWN_KWARGS | set(known or ())
  *     for k in kwargs:
  *         if k not in known_set:             # <<<<<<<<<<<<<<
  *             _warn_unknown_kw(component, k)
  * 
 */
-    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_v_known_set, Py_NE)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 46, __pyx_L1_error)
+    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_v_known_set, Py_NE)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 51, __pyx_L1_error)
     if (__pyx_t_3) {
 
-      /* "simplestart/ss_core/component.py":47
+      /* "simplestart/ss_core/component.py":52
  *     for k in kwargs:
  *         if k not in known_set:
  *             _warn_unknown_kw(component, k)             # <<<<<<<<<<<<<<
@@ -4205,7 +4210,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
  * 
 */
       __pyx_t_1 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 47, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 52, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __pyx_t_9 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -4224,12 +4229,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
         __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_9, (3-__pyx_t_9) | (__pyx_t_9*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 47, __pyx_L1_error)
+        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 52, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
       }
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "simplestart/ss_core/component.py":46
+      /* "simplestart/ss_core/component.py":51
  *     known_set = _COMMON_KNOWN_KWARGS | set(known or ())
  *     for k in kwargs:
  *         if k not in known_set:             # <<<<<<<<<<<<<<
@@ -4238,7 +4243,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
 */
     }
 
-    /* "simplestart/ss_core/component.py":45
+    /* "simplestart/ss_core/component.py":50
  *         return
  *     known_set = _COMMON_KNOWN_KWARGS | set(known or ())
  *     for k in kwargs:             # <<<<<<<<<<<<<<
@@ -4248,7 +4253,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
   }
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":40
+  /* "simplestart/ss_core/component.py":45
  * 
  * 
  * def warn_unknown_kwargs(component, kwargs, known=None):             # <<<<<<<<<<<<<<
@@ -4274,7 +4279,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_4warn_unknown_kwargs
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":50
+/* "simplestart/ss_core/component.py":55
  * 
  * 
  * def _norm_kw(s):             # <<<<<<<<<<<<<<
@@ -4321,32 +4326,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_s,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 50, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 55, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 50, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 55, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_norm_kw", 0) < (0)) __PYX_ERR(0, 50, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_norm_kw", 0) < (0)) __PYX_ERR(0, 55, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_norm_kw", 1, 1, 1, i); __PYX_ERR(0, 50, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_norm_kw", 1, 1, 1, i); __PYX_ERR(0, 55, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 50, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 55, __pyx_L3_error)
     }
     __pyx_v_s = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_norm_kw", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 50, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_norm_kw", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 55, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4378,7 +4383,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_6_norm_kw(CYTHON_UNU
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_norm_kw", 0);
 
-  /* "simplestart/ss_core/component.py":51
+  /* "simplestart/ss_core/component.py":56
  * 
  * def _norm_kw(s):
  *     return s.lower().replace("_", "").replace("-", "")             # <<<<<<<<<<<<<<
@@ -4393,26 +4398,26 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_6_norm_kw(CYTHON_UNU
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_lower, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 51, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 56, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[0], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[0], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_replace); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[1], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[1], NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":50
+  /* "simplestart/ss_core/component.py":55
  * 
  * 
  * def _norm_kw(s):             # <<<<<<<<<<<<<<
@@ -4432,7 +4437,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_6_norm_kw(CYTHON_UNU
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":54
+/* "simplestart/ss_core/component.py":59
  * 
  * 
  * def _check_param_value(component, k, v, options, difflib):             # <<<<<<<<<<<<<<
@@ -4484,50 +4489,50 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_component,&__pyx_mstate_global->__pyx_n_u_k,&__pyx_mstate_global->__pyx_n_u_v,&__pyx_mstate_global->__pyx_n_u_options,&__pyx_mstate_global->__pyx_n_u_difflib,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 54, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 59, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  5:
         values[4] = __Pyx_ArgRef_FASTCALL(__pyx_args, 4);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 54, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 59, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 54, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 59, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 54, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 59, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 54, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 59, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 54, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 59, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_check_param_value", 0) < (0)) __PYX_ERR(0, 54, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_check_param_value", 0) < (0)) __PYX_ERR(0, 59, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 5; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_check_param_value", 1, 5, 5, i); __PYX_ERR(0, 54, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_check_param_value", 1, 5, 5, i); __PYX_ERR(0, 59, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 5)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 54, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 59, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 54, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 59, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 54, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 59, __pyx_L3_error)
       values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 54, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 59, __pyx_L3_error)
       values[4] = __Pyx_ArgRef_FASTCALL(__pyx_args, 4);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 54, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 59, __pyx_L3_error)
     }
     __pyx_v_component = values[0];
     __pyx_v_k = values[1];
@@ -4537,7 +4542,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_check_param_value", 1, 5, 5, __pyx_nargs); __PYX_ERR(0, 54, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_check_param_value", 1, 5, 5, __pyx_nargs); __PYX_ERR(0, 59, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4580,7 +4585,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_check_param_value", 0);
 
-  /* "simplestart/ss_core/component.py":56
+  /* "simplestart/ss_core/component.py":61
  * def _check_param_value(component, k, v, options, difflib):
  *     """ options """
  *     from ss_modules.errors import warn             # <<<<<<<<<<<<<<
@@ -4589,14 +4594,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_warn};
-    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_ss_modules_errors, __pyx_imported_names, 1, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 56, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_ss_modules_errors, __pyx_imported_names, 1, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_warn};
     __pyx_t_3 = 0; {
-      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 56, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 61, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       switch (__pyx_t_3) {
         case 0:
@@ -4610,7 +4615,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":57
+  /* "simplestart/ss_core/component.py":62
  *     """ options """
  *     from ss_modules.errors import warn
  *     close = difflib.get_close_matches(v, options, n=1, cutoff=0.8)             # <<<<<<<<<<<<<<
@@ -4622,30 +4627,30 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
   __pyx_t_5 = 0;
   {
     PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 2 : 0)] = {__pyx_t_4, __pyx_v_v, __pyx_v_options};
-    __pyx_t_6 = __Pyx_MakeVectorcallBuilderKwds(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_MakeVectorcallBuilderKwds(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 62, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_n, __pyx_mstate_global->__pyx_int_1, __pyx_t_6, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 57, __pyx_L1_error)
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_cutoff, __pyx_mstate_global->__pyx_float_0_8, __pyx_t_6, __pyx_callargs+3, 1) < (0)) __PYX_ERR(0, 57, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_n, __pyx_mstate_global->__pyx_int_1, __pyx_t_6, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 62, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_cutoff, __pyx_mstate_global->__pyx_float_0_8, __pyx_t_6, __pyx_callargs+3, 1) < (0)) __PYX_ERR(0, 62, __pyx_L1_error)
     __pyx_t_1 = __Pyx_Object_VectorcallMethod_CallFromBuilder((PyObject*)__pyx_mstate_global->__pyx_n_u_get_close_matches, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_6);
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 57, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 62, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_close = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":58
+  /* "simplestart/ss_core/component.py":63
  *     from ss_modules.errors import warn
  *     close = difflib.get_close_matches(v, options, n=1, cutoff=0.8)
  *     if close:             # <<<<<<<<<<<<<<
  *         warn(component, f"Value {v!r} for parameter {k!r} does not exist", hint=f"Did you mean {close[0]!r}?")
  *     else:
 */
-  __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_v_close); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 58, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_v_close); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 63, __pyx_L1_error)
   if (__pyx_t_7) {
 
-    /* "simplestart/ss_core/component.py":59
+    /* "simplestart/ss_core/component.py":64
  *     close = difflib.get_close_matches(v, options, n=1, cutoff=0.8)
  *     if close:
  *         warn(component, f"Value {v!r} for parameter {k!r} does not exist", hint=f"Did you mean {close[0]!r}?")             # <<<<<<<<<<<<<<
@@ -4655,9 +4660,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     __pyx_t_6 = NULL;
     __Pyx_INCREF(__pyx_v_warn);
     __pyx_t_4 = __pyx_v_warn; 
-    __pyx_t_8 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_v), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 59, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_v), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 64, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
-    __pyx_t_9 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 59, __pyx_L1_error)
+    __pyx_t_9 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 64, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_9);
     __pyx_t_10[0] = __pyx_mstate_global->__pyx_kp_u_Value;
     __pyx_t_10[1] = __pyx_t_8;
@@ -4665,20 +4670,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     __pyx_t_10[3] = __pyx_t_9;
     __pyx_t_10[4] = __pyx_mstate_global->__pyx_kp_u_does_not_exist;
     __pyx_t_11 = __Pyx_PyUnicode_Join(__pyx_t_10, 5, 6 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_8) + 15 * 2 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_9), 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_8) | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_9));
-    if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 59, __pyx_L1_error)
+    if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 64, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_11);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-    __pyx_t_9 = __Pyx_GetItemInt(__pyx_v_close, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 59, __pyx_L1_error)
+    __pyx_t_9 = __Pyx_GetItemInt(__pyx_v_close, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 64, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_9);
-    __pyx_t_8 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_t_9), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 59, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_t_9), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 64, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
     __pyx_t_12[0] = __pyx_mstate_global->__pyx_kp_u_Did_you_mean;
     __pyx_t_12[1] = __pyx_t_8;
     __pyx_t_12[2] = __pyx_mstate_global->__pyx_kp_u__5;
     __pyx_t_9 = __Pyx_PyUnicode_Join(__pyx_t_12, 3, 13 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_8) + 1, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_8));
-    if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 59, __pyx_L1_error)
+    if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 64, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_9);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     __pyx_t_5 = 1;
@@ -4695,21 +4700,21 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     #endif
     {
       PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_6, __pyx_v_component, __pyx_t_11};
-      __pyx_t_8 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 59, __pyx_L1_error)
+      __pyx_t_8 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 64, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_9, __pyx_t_8, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 59, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_9, __pyx_t_8, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 64, __pyx_L1_error)
       __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_8);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
       __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 59, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 64, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":58
+    /* "simplestart/ss_core/component.py":63
  *     from ss_modules.errors import warn
  *     close = difflib.get_close_matches(v, options, n=1, cutoff=0.8)
  *     if close:             # <<<<<<<<<<<<<<
@@ -4719,7 +4724,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     goto __pyx_L3;
   }
 
-  /* "simplestart/ss_core/component.py":61
+  /* "simplestart/ss_core/component.py":66
  *         warn(component, f"Value {v!r} for parameter {k!r} does not exist", hint=f"Did you mean {close[0]!r}?")
  *     else:
  *         warn(component, f"Value {v!r} for parameter {k!r} is invalid", hint=f"Valid options: {', '.join(map(str, options))}")             # <<<<<<<<<<<<<<
@@ -4730,9 +4735,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     __pyx_t_4 = NULL;
     __Pyx_INCREF(__pyx_v_warn);
     __pyx_t_8 = __pyx_v_warn; 
-    __pyx_t_9 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_v), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 61, __pyx_L1_error)
+    __pyx_t_9 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_v), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 66, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_9);
-    __pyx_t_11 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 61, __pyx_L1_error)
+    __pyx_t_11 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 66, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_11);
     __pyx_t_10[0] = __pyx_mstate_global->__pyx_kp_u_Value;
     __pyx_t_10[1] = __pyx_t_9;
@@ -4740,7 +4745,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     __pyx_t_10[3] = __pyx_t_11;
     __pyx_t_10[4] = __pyx_mstate_global->__pyx_kp_u_is_invalid;
     __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_10, 5, 6 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_9) + 15 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_11) + 11, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_9) | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_11));
-    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 61, __pyx_L1_error)
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 66, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
     __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
@@ -4750,13 +4755,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
       PyObject *__pyx_callargs[3] = {__pyx_t_9, ((PyObject *)(&PyUnicode_Type)), __pyx_v_options};
       __pyx_t_11 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_map, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
-      if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 61, __pyx_L1_error)
+      if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 66, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_11);
     }
-    __pyx_t_9 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__6, __pyx_t_11); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 61, __pyx_L1_error)
+    __pyx_t_9 = PyUnicode_Join(__pyx_mstate_global->__pyx_kp_u__6, __pyx_t_11); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 66, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_9);
     __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-    __pyx_t_11 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_Valid_options, __pyx_t_9); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 61, __pyx_L1_error)
+    __pyx_t_11 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_Valid_options, __pyx_t_9); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 66, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_11);
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
     __pyx_t_5 = 1;
@@ -4773,23 +4778,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
     #endif
     {
       PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_4, __pyx_v_component, __pyx_t_6};
-      __pyx_t_9 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 61, __pyx_L1_error)
+      __pyx_t_9 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 66, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_9);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_11, __pyx_t_9, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 61, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_11, __pyx_t_9, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 66, __pyx_L1_error)
       __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_9);
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
       __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 61, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 66, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
   __pyx_L3:;
 
-  /* "simplestart/ss_core/component.py":54
+  /* "simplestart/ss_core/component.py":59
  * 
  * 
  * def _check_param_value(component, k, v, options, difflib):             # <<<<<<<<<<<<<<
@@ -4817,7 +4822,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_8_check_param_value(
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":64
+/* "simplestart/ss_core/component.py":69
  * 
  * 
  * def check_schema_kwargs(component, kwargs, schema):             # <<<<<<<<<<<<<<
@@ -4867,38 +4872,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_component,&__pyx_mstate_global->__pyx_n_u_kwargs,&__pyx_mstate_global->__pyx_n_u_schema,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 64, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 69, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 64, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 69, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 64, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 69, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 64, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 69, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "check_schema_kwargs", 0) < (0)) __PYX_ERR(0, 64, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "check_schema_kwargs", 0) < (0)) __PYX_ERR(0, 69, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("check_schema_kwargs", 1, 3, 3, i); __PYX_ERR(0, 64, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("check_schema_kwargs", 1, 3, 3, i); __PYX_ERR(0, 69, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 64, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 69, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 64, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 69, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 64, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 69, __pyx_L3_error)
     }
     __pyx_v_component = values[0];
     __pyx_v_kwargs = values[1];
@@ -4906,7 +4911,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("check_schema_kwargs", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 64, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("check_schema_kwargs", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 69, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4969,34 +4974,34 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("check_schema_kwargs", 0);
 
-  /* "simplestart/ss_core/component.py":68
+  /* "simplestart/ss_core/component.py":73
  *      API
  *     schema  passthrough"""
  *     import difflib             # <<<<<<<<<<<<<<
  *     if not UNKNOWN_KWARGS_WARN:
  *         return
 */
-  __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_difflib, 0, 0, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 68, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_difflib, 0, 0, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 73, __pyx_L1_error)
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_difflib = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":69
+  /* "simplestart/ss_core/component.py":74
  *     schema  passthrough"""
  *     import difflib
  *     if not UNKNOWN_KWARGS_WARN:             # <<<<<<<<<<<<<<
  *         return
  *     params = schema.get("params", {})
 */
-  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 69, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 74, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 69, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 74, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_4 = (!__pyx_t_3);
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/component.py":70
+    /* "simplestart/ss_core/component.py":75
  *     import difflib
  *     if not UNKNOWN_KWARGS_WARN:
  *         return             # <<<<<<<<<<<<<<
@@ -5007,7 +5012,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":69
+    /* "simplestart/ss_core/component.py":74
  *     schema  passthrough"""
  *     import difflib
  *     if not UNKNOWN_KWARGS_WARN:             # <<<<<<<<<<<<<<
@@ -5016,7 +5021,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
   }
 
-  /* "simplestart/ss_core/component.py":71
+  /* "simplestart/ss_core/component.py":76
  *     if not UNKNOWN_KWARGS_WARN:
  *         return
  *     params = schema.get("params", {})             # <<<<<<<<<<<<<<
@@ -5025,7 +5030,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
   __pyx_t_5 = __pyx_v_schema;
   __Pyx_INCREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 71, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 76, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __pyx_t_7 = 0;
   {
@@ -5033,13 +5038,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 71, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 76, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_params = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":72
+  /* "simplestart/ss_core/component.py":77
  *         return
  *     params = schema.get("params", {})
  *     passthrough = schema.get("passthrough")             # <<<<<<<<<<<<<<
@@ -5053,13 +5058,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_n_u_passthrough};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 72, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 77, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_passthrough = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":73
+  /* "simplestart/ss_core/component.py":78
  *     params = schema.get("params", {})
  *     passthrough = schema.get("passthrough")
  *     norm_map = {_norm_kw(k): k for k in params}             # <<<<<<<<<<<<<<
@@ -5067,16 +5072,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
  *     hallucinated_norm = {_norm_kw(k): v for k, v in _HALLUCINATED_KWARGS.items()}
 */
   { /* enter inner scope */
-    __pyx_t_1 = PyDict_New(); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 73, __pyx_L6_error)
+    __pyx_t_1 = PyDict_New(); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 78, __pyx_L6_error)
     __Pyx_GOTREF(__pyx_t_1);
     if (likely(PyList_CheckExact(__pyx_v_params)) || PyTuple_CheckExact(__pyx_v_params)) {
       __pyx_t_6 = __pyx_v_params; __Pyx_INCREF(__pyx_t_6);
       __pyx_t_8 = 0;
       __pyx_t_9 = NULL;
     } else {
-      __pyx_t_8 = -1; __pyx_t_6 = PyObject_GetIter(__pyx_v_params); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 73, __pyx_L6_error)
+      __pyx_t_8 = -1; __pyx_t_6 = PyObject_GetIter(__pyx_v_params); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 78, __pyx_L6_error)
       __Pyx_GOTREF(__pyx_t_6);
-      __pyx_t_9 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_6); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 73, __pyx_L6_error)
+      __pyx_t_9 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_6); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 78, __pyx_L6_error)
     }
     for (;;) {
       if (likely(!__pyx_t_9)) {
@@ -5084,7 +5089,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           {
             Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_6);
             #if !CYTHON_ASSUME_SAFE_SIZE
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 73, __pyx_L6_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 78, __pyx_L6_error)
             #endif
             if (__pyx_t_8 >= __pyx_temp) break;
           }
@@ -5094,7 +5099,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           {
             Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_6);
             #if !CYTHON_ASSUME_SAFE_SIZE
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 73, __pyx_L6_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 78, __pyx_L6_error)
             #endif
             if (__pyx_t_8 >= __pyx_temp) break;
           }
@@ -5105,13 +5110,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           #endif
           ++__pyx_t_8;
         }
-        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 73, __pyx_L6_error)
+        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 78, __pyx_L6_error)
       } else {
         __pyx_t_5 = __pyx_t_9(__pyx_t_6);
         if (unlikely(!__pyx_t_5)) {
           PyObject* exc_type = PyErr_Occurred();
           if (exc_type) {
-            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 73, __pyx_L6_error)
+            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 78, __pyx_L6_error)
             PyErr_Clear();
           }
           break;
@@ -5121,7 +5126,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __Pyx_XDECREF_SET(__pyx_7genexpr__pyx_v_k, __pyx_t_5);
       __pyx_t_5 = 0;
       __pyx_t_10 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 73, __pyx_L6_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 78, __pyx_L6_error)
       __Pyx_GOTREF(__pyx_t_11);
       __pyx_t_7 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -5140,10 +5145,10 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_11, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 73, __pyx_L6_error)
+        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 78, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_5);
       }
-      if (unlikely(PyDict_SetItem(__pyx_t_1, (PyObject*)__pyx_t_5, (PyObject*)__pyx_7genexpr__pyx_v_k))) __PYX_ERR(0, 73, __pyx_L6_error)
+      if (unlikely(PyDict_SetItem(__pyx_t_1, (PyObject*)__pyx_t_5, (PyObject*)__pyx_7genexpr__pyx_v_k))) __PYX_ERR(0, 78, __pyx_L6_error)
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     }
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -5157,7 +5162,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
   __pyx_v_norm_map = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":74
+  /* "simplestart/ss_core/component.py":79
  *     passthrough = schema.get("passthrough")
  *     norm_map = {_norm_kw(k): k for k in params}
  *     norm_map.update({_norm_kw(k): k for k in _COMMON_KNOWN_KWARGS})             # <<<<<<<<<<<<<<
@@ -5165,18 +5170,18 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
  *     for k in kwargs:
 */
   { /* enter inner scope */
-    __pyx_t_1 = PyDict_New(); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 74, __pyx_L13_error)
+    __pyx_t_1 = PyDict_New(); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 79, __pyx_L13_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 74, __pyx_L13_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 79, __pyx_L13_error)
     __Pyx_GOTREF(__pyx_t_6);
     if (likely(PyList_CheckExact(__pyx_t_6)) || PyTuple_CheckExact(__pyx_t_6)) {
       __pyx_t_5 = __pyx_t_6; __Pyx_INCREF(__pyx_t_5);
       __pyx_t_8 = 0;
       __pyx_t_9 = NULL;
     } else {
-      __pyx_t_8 = -1; __pyx_t_5 = PyObject_GetIter(__pyx_t_6); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 74, __pyx_L13_error)
+      __pyx_t_8 = -1; __pyx_t_5 = PyObject_GetIter(__pyx_t_6); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 79, __pyx_L13_error)
       __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_9 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_5); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 74, __pyx_L13_error)
+      __pyx_t_9 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_5); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 79, __pyx_L13_error)
     }
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     for (;;) {
@@ -5185,7 +5190,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           {
             Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_5);
             #if !CYTHON_ASSUME_SAFE_SIZE
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 74, __pyx_L13_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 79, __pyx_L13_error)
             #endif
             if (__pyx_t_8 >= __pyx_temp) break;
           }
@@ -5195,7 +5200,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           {
             Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_5);
             #if !CYTHON_ASSUME_SAFE_SIZE
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 74, __pyx_L13_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 79, __pyx_L13_error)
             #endif
             if (__pyx_t_8 >= __pyx_temp) break;
           }
@@ -5206,13 +5211,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           #endif
           ++__pyx_t_8;
         }
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 74, __pyx_L13_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 79, __pyx_L13_error)
       } else {
         __pyx_t_6 = __pyx_t_9(__pyx_t_5);
         if (unlikely(!__pyx_t_6)) {
           PyObject* exc_type = PyErr_Occurred();
           if (exc_type) {
-            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 74, __pyx_L13_error)
+            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 79, __pyx_L13_error)
             PyErr_Clear();
           }
           break;
@@ -5222,7 +5227,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __Pyx_XDECREF_SET(__pyx_8genexpr1__pyx_v_k, __pyx_t_6);
       __pyx_t_6 = 0;
       __pyx_t_11 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 74, __pyx_L13_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 79, __pyx_L13_error)
       __Pyx_GOTREF(__pyx_t_10);
       __pyx_t_7 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -5241,10 +5246,10 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_10, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 74, __pyx_L13_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 79, __pyx_L13_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
-      if (unlikely(PyDict_SetItem(__pyx_t_1, (PyObject*)__pyx_t_6, (PyObject*)__pyx_8genexpr1__pyx_v_k))) __PYX_ERR(0, 74, __pyx_L13_error)
+      if (unlikely(PyDict_SetItem(__pyx_t_1, (PyObject*)__pyx_t_6, (PyObject*)__pyx_8genexpr1__pyx_v_k))) __PYX_ERR(0, 79, __pyx_L13_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
@@ -5255,12 +5260,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     goto __pyx_L1_error;
     __pyx_L17_exit_scope:;
   } /* exit inner scope */
-  __pyx_t_5 = __Pyx_CallUnboundCMethod1(&__pyx_mstate_global->__pyx_umethod_PyDict_Type__update, __pyx_v_norm_map, __pyx_t_1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 74, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CallUnboundCMethod1(&__pyx_mstate_global->__pyx_umethod_PyDict_Type__update, __pyx_v_norm_map, __pyx_t_1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 79, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":75
+  /* "simplestart/ss_core/component.py":80
  *     norm_map = {_norm_kw(k): k for k in params}
  *     norm_map.update({_norm_kw(k): k for k in _COMMON_KNOWN_KWARGS})
  *     hallucinated_norm = {_norm_kw(k): v for k, v in _HALLUCINATED_KWARGS.items()}             # <<<<<<<<<<<<<<
@@ -5268,16 +5273,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
  *         if k in params or k in _COMMON_KNOWN_KWARGS or k in _HALLUCINATED_KWARGS:
 */
   { /* enter inner scope */
-    __pyx_t_5 = PyDict_New(); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 75, __pyx_L20_error)
+    __pyx_t_5 = PyDict_New(); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 80, __pyx_L20_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_8 = 0;
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 75, __pyx_L20_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 80, __pyx_L20_error)
     __Pyx_GOTREF(__pyx_t_6);
     if (unlikely(__pyx_t_6 == Py_None)) {
       PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-      __PYX_ERR(0, 75, __pyx_L20_error)
+      __PYX_ERR(0, 80, __pyx_L20_error)
     }
-    __pyx_t_10 = __Pyx_dict_iterator(__pyx_t_6, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_12), (&__pyx_t_13)); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 75, __pyx_L20_error)
+    __pyx_t_10 = __Pyx_dict_iterator(__pyx_t_6, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_12), (&__pyx_t_13)); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 80, __pyx_L20_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_XDECREF(__pyx_t_1);
@@ -5286,7 +5291,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     while (1) {
       __pyx_t_14 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_12, &__pyx_t_8, &__pyx_t_10, &__pyx_t_6, NULL, __pyx_t_13);
       if (unlikely(__pyx_t_14 == 0)) break;
-      if (unlikely(__pyx_t_14 == -1)) __PYX_ERR(0, 75, __pyx_L20_error)
+      if (unlikely(__pyx_t_14 == -1)) __PYX_ERR(0, 80, __pyx_L20_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_XDECREF_SET(__pyx_8genexpr2__pyx_v_k, __pyx_t_10);
@@ -5294,7 +5299,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __Pyx_XDECREF_SET(__pyx_8genexpr2__pyx_v_v, __pyx_t_6);
       __pyx_t_6 = 0;
       __pyx_t_10 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 75, __pyx_L20_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 80, __pyx_L20_error)
       __Pyx_GOTREF(__pyx_t_11);
       __pyx_t_7 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -5313,10 +5318,10 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_11, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 75, __pyx_L20_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 80, __pyx_L20_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
-      if (unlikely(PyDict_SetItem(__pyx_t_5, (PyObject*)__pyx_t_6, (PyObject*)__pyx_8genexpr2__pyx_v_v))) __PYX_ERR(0, 75, __pyx_L20_error)
+      if (unlikely(PyDict_SetItem(__pyx_t_5, (PyObject*)__pyx_t_6, (PyObject*)__pyx_8genexpr2__pyx_v_v))) __PYX_ERR(0, 80, __pyx_L20_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -5332,7 +5337,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
   __pyx_v_hallucinated_norm = ((PyObject*)__pyx_t_5);
   __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":76
+  /* "simplestart/ss_core/component.py":81
  *     norm_map.update({_norm_kw(k): k for k in _COMMON_KNOWN_KWARGS})
  *     hallucinated_norm = {_norm_kw(k): v for k, v in _HALLUCINATED_KWARGS.items()}
  *     for k in kwargs:             # <<<<<<<<<<<<<<
@@ -5344,9 +5349,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     __pyx_t_12 = 0;
     __pyx_t_9 = NULL;
   } else {
-    __pyx_t_12 = -1; __pyx_t_5 = PyObject_GetIter(__pyx_v_kwargs); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 76, __pyx_L1_error)
+    __pyx_t_12 = -1; __pyx_t_5 = PyObject_GetIter(__pyx_v_kwargs); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 81, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_9 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_5); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 76, __pyx_L1_error)
+    __pyx_t_9 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_5); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 81, __pyx_L1_error)
   }
   for (;;) {
     if (likely(!__pyx_t_9)) {
@@ -5354,7 +5359,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_5);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 76, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 81, __pyx_L1_error)
           #endif
           if (__pyx_t_12 >= __pyx_temp) break;
         }
@@ -5364,7 +5369,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_5);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 76, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 81, __pyx_L1_error)
           #endif
           if (__pyx_t_12 >= __pyx_temp) break;
         }
@@ -5375,13 +5380,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         #endif
         ++__pyx_t_12;
       }
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 76, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 81, __pyx_L1_error)
     } else {
       __pyx_t_1 = __pyx_t_9(__pyx_t_5);
       if (unlikely(!__pyx_t_1)) {
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
-          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 76, __pyx_L1_error)
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 81, __pyx_L1_error)
           PyErr_Clear();
         }
         break;
@@ -5391,37 +5396,37 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     __Pyx_XDECREF_SET(__pyx_v_k, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":77
+    /* "simplestart/ss_core/component.py":82
  *     hallucinated_norm = {_norm_kw(k): v for k, v in _HALLUCINATED_KWARGS.items()}
  *     for k in kwargs:
  *         if k in params or k in _COMMON_KNOWN_KWARGS or k in _HALLUCINATED_KWARGS:             # <<<<<<<<<<<<<<
  *             options = params.get(k, {}).get("options")
  *             v = kwargs[k]
 */
-    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_v_params, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 77, __pyx_L1_error)
+    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_v_params, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 82, __pyx_L1_error)
     if (!__pyx_t_3) {
     } else {
       __pyx_t_4 = __pyx_t_3;
       goto __pyx_L27_bool_binop_done;
     }
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 77, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 82, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 77, __pyx_L1_error)
+    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 82, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     if (!__pyx_t_3) {
     } else {
       __pyx_t_4 = __pyx_t_3;
       goto __pyx_L27_bool_binop_done;
     }
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 77, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 82, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 77, __pyx_L1_error)
+    __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_k, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 82, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __pyx_t_4 = __pyx_t_3;
     __pyx_L27_bool_binop_done:;
     if (__pyx_t_4) {
 
-      /* "simplestart/ss_core/component.py":78
+      /* "simplestart/ss_core/component.py":83
  *     for k in kwargs:
  *         if k in params or k in _COMMON_KNOWN_KWARGS or k in _HALLUCINATED_KWARGS:
  *             options = params.get(k, {}).get("options")             # <<<<<<<<<<<<<<
@@ -5430,7 +5435,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
       __pyx_t_10 = __pyx_v_params;
       __Pyx_INCREF(__pyx_t_10);
-      __pyx_t_15 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 78, __pyx_L1_error)
+      __pyx_t_15 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 83, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
       __pyx_t_7 = 0;
       {
@@ -5438,7 +5443,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_11 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-        if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 78, __pyx_L1_error)
+        if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 83, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
       }
       __pyx_t_6 = __pyx_t_11;
@@ -5449,32 +5454,32 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 78, __pyx_L1_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 83, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
       __Pyx_XDECREF_SET(__pyx_v_options, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":79
+      /* "simplestart/ss_core/component.py":84
  *         if k in params or k in _COMMON_KNOWN_KWARGS or k in _HALLUCINATED_KWARGS:
  *             options = params.get(k, {}).get("options")
  *             v = kwargs[k]             # <<<<<<<<<<<<<<
  *             if options and isinstance(v, str) and v and v not in options:
  *                 _check_param_value(component, k, v, options, difflib)
 */
-      __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_kwargs, __pyx_v_k); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 79, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_kwargs, __pyx_v_k); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 84, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_XDECREF_SET(__pyx_v_v, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":80
+      /* "simplestart/ss_core/component.py":85
  *             options = params.get(k, {}).get("options")
  *             v = kwargs[k]
  *             if options and isinstance(v, str) and v and v not in options:             # <<<<<<<<<<<<<<
  *                 _check_param_value(component, k, v, options, difflib)
  *             continue
 */
-      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_v_options); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 80, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_v_options); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 85, __pyx_L1_error)
       if (__pyx_t_3) {
       } else {
         __pyx_t_4 = __pyx_t_3;
@@ -5486,18 +5491,18 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_4 = __pyx_t_3;
         goto __pyx_L31_bool_binop_done;
       }
-      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_v_v); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 80, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_v_v); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 85, __pyx_L1_error)
       if (__pyx_t_3) {
       } else {
         __pyx_t_4 = __pyx_t_3;
         goto __pyx_L31_bool_binop_done;
       }
-      __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_v, __pyx_v_options, Py_NE)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 80, __pyx_L1_error)
+      __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_v, __pyx_v_options, Py_NE)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 85, __pyx_L1_error)
       __pyx_t_4 = __pyx_t_3;
       __pyx_L31_bool_binop_done:;
       if (__pyx_t_4) {
 
-        /* "simplestart/ss_core/component.py":81
+        /* "simplestart/ss_core/component.py":86
  *             v = kwargs[k]
  *             if options and isinstance(v, str) and v and v not in options:
  *                 _check_param_value(component, k, v, options, difflib)             # <<<<<<<<<<<<<<
@@ -5505,7 +5510,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
  *         norm = _norm_kw(k)
 */
         __pyx_t_11 = NULL;
-        __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_check_param_value); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 81, __pyx_L1_error)
+        __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_check_param_value); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 86, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
         __pyx_t_7 = 1;
         #if CYTHON_UNPACK_METHODS
@@ -5524,12 +5529,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
           __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (6-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 81, __pyx_L1_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 86, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_1);
         }
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-        /* "simplestart/ss_core/component.py":80
+        /* "simplestart/ss_core/component.py":85
  *             options = params.get(k, {}).get("options")
  *             v = kwargs[k]
  *             if options and isinstance(v, str) and v and v not in options:             # <<<<<<<<<<<<<<
@@ -5538,7 +5543,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
       }
 
-      /* "simplestart/ss_core/component.py":82
+      /* "simplestart/ss_core/component.py":87
  *             if options and isinstance(v, str) and v and v not in options:
  *                 _check_param_value(component, k, v, options, difflib)
  *             continue             # <<<<<<<<<<<<<<
@@ -5547,7 +5552,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
       goto __pyx_L24_continue;
 
-      /* "simplestart/ss_core/component.py":77
+      /* "simplestart/ss_core/component.py":82
  *     hallucinated_norm = {_norm_kw(k): v for k, v in _HALLUCINATED_KWARGS.items()}
  *     for k in kwargs:
  *         if k in params or k in _COMMON_KNOWN_KWARGS or k in _HALLUCINATED_KWARGS:             # <<<<<<<<<<<<<<
@@ -5556,7 +5561,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
     }
 
-    /* "simplestart/ss_core/component.py":83
+    /* "simplestart/ss_core/component.py":88
  *                 _check_param_value(component, k, v, options, difflib)
  *             continue
  *         norm = _norm_kw(k)             # <<<<<<<<<<<<<<
@@ -5564,7 +5569,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
  *         hit = norm_map.get(norm)
 */
     __pyx_t_6 = NULL;
-    __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 83, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_mstate_global->__pyx_n_u_norm_kw); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 88, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_11);
     __pyx_t_7 = 1;
     #if CYTHON_UNPACK_METHODS
@@ -5583,13 +5588,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_11, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 83, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 88, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_XDECREF_SET(__pyx_v_norm, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":84
+    /* "simplestart/ss_core/component.py":89
  *             continue
  *         norm = _norm_kw(k)
  *         from ss_modules.errors import warn             # <<<<<<<<<<<<<<
@@ -5598,14 +5603,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
     {
       PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_warn};
-      __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_ss_modules_errors, __pyx_imported_names, 1, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 84, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_ss_modules_errors, __pyx_imported_names, 1, NULL, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 89, __pyx_L1_error)
     }
     __pyx_t_1 = __pyx_t_2;
     __Pyx_GOTREF(__pyx_t_1);
     {
       PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_warn};
       __pyx_t_8 = 0; {
-        __pyx_t_11 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_8]); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 84, __pyx_L1_error)
+        __pyx_t_11 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_8]); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 89, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
         switch (__pyx_t_8) {
           case 0:
@@ -5619,29 +5624,29 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":85
+    /* "simplestart/ss_core/component.py":90
  *         norm = _norm_kw(k)
  *         from ss_modules.errors import warn
  *         hit = norm_map.get(norm)             # <<<<<<<<<<<<<<
  *         if hit:
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {hit!r}?")
 */
-    __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_norm_map, __pyx_v_norm, Py_None); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 85, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_norm_map, __pyx_v_norm, Py_None); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 90, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_hit, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":86
+    /* "simplestart/ss_core/component.py":91
  *         from ss_modules.errors import warn
  *         hit = norm_map.get(norm)
  *         if hit:             # <<<<<<<<<<<<<<
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {hit!r}?")
  *             continue
 */
-    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_hit); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 86, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_hit); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 91, __pyx_L1_error)
     if (__pyx_t_4) {
 
-      /* "simplestart/ss_core/component.py":87
+      /* "simplestart/ss_core/component.py":92
  *         hit = norm_map.get(norm)
  *         if hit:
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {hit!r}?")             # <<<<<<<<<<<<<<
@@ -5651,22 +5656,22 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __pyx_t_11 = NULL;
       __Pyx_INCREF(__pyx_v_warn);
       __pyx_t_6 = __pyx_v_warn; 
-      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 87, __pyx_L1_error)
+      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 92, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
       __pyx_t_16[0] = __pyx_mstate_global->__pyx_kp_u_Parameter;
       __pyx_t_16[1] = __pyx_t_15;
       __pyx_t_16[2] = __pyx_mstate_global->__pyx_kp_u_does_not_exist;
       __pyx_t_10 = __Pyx_PyUnicode_Join(__pyx_t_16, 3, 10 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_15) + 15, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_15));
-      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 87, __pyx_L1_error)
+      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 92, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_hit), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 87, __pyx_L1_error)
+      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_hit), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 92, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
       __pyx_t_16[0] = __pyx_mstate_global->__pyx_kp_u_Did_you_mean;
       __pyx_t_16[1] = __pyx_t_15;
       __pyx_t_16[2] = __pyx_mstate_global->__pyx_kp_u__5;
       __pyx_t_17 = __Pyx_PyUnicode_Join(__pyx_t_16, 3, 13 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_15) + 1, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_15));
-      if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 87, __pyx_L1_error)
+      if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 92, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_17);
       __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
       __pyx_t_7 = 1;
@@ -5683,21 +5688,21 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       #endif
       {
         PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_11, __pyx_v_component, __pyx_t_10};
-        __pyx_t_15 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 87, __pyx_L1_error)
+        __pyx_t_15 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 92, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_15);
-        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_17, __pyx_t_15, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 87, __pyx_L1_error)
+        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_17, __pyx_t_15, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 92, __pyx_L1_error)
         __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_15);
         __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 87, __pyx_L1_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 92, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":88
+      /* "simplestart/ss_core/component.py":93
  *         if hit:
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {hit!r}?")
  *             continue             # <<<<<<<<<<<<<<
@@ -5706,7 +5711,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
       goto __pyx_L24_continue;
 
-      /* "simplestart/ss_core/component.py":86
+      /* "simplestart/ss_core/component.py":91
  *         from ss_modules.errors import warn
  *         hit = norm_map.get(norm)
  *         if hit:             # <<<<<<<<<<<<<<
@@ -5715,29 +5720,29 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
     }
 
-    /* "simplestart/ss_core/component.py":89
+    /* "simplestart/ss_core/component.py":94
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {hit!r}?")
  *             continue
  *         hint = hallucinated_norm.get(norm)             # <<<<<<<<<<<<<<
  *         if hint:
  *             warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
 */
-    __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_hallucinated_norm, __pyx_v_norm, Py_None); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 89, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyDict_GetItemDefault(__pyx_v_hallucinated_norm, __pyx_v_norm, Py_None); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 94, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_hint, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":90
+    /* "simplestart/ss_core/component.py":95
  *             continue
  *         hint = hallucinated_norm.get(norm)
  *         if hint:             # <<<<<<<<<<<<<<
  *             warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
  *             continue
 */
-    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_hint); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 90, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_hint); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 95, __pyx_L1_error)
     if (__pyx_t_4) {
 
-      /* "simplestart/ss_core/component.py":91
+      /* "simplestart/ss_core/component.py":96
  *         hint = hallucinated_norm.get(norm)
  *         if hint:
  *             warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)             # <<<<<<<<<<<<<<
@@ -5747,13 +5752,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __pyx_t_6 = NULL;
       __Pyx_INCREF(__pyx_v_warn);
       __pyx_t_15 = __pyx_v_warn; 
-      __pyx_t_17 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 91, __pyx_L1_error)
+      __pyx_t_17 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 96, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_17);
       __pyx_t_16[0] = __pyx_mstate_global->__pyx_kp_u_Parameter;
       __pyx_t_16[1] = __pyx_t_17;
       __pyx_t_16[2] = __pyx_mstate_global->__pyx_kp_u_is_not_supported_and_was_ignore;
       __pyx_t_10 = __Pyx_PyUnicode_Join(__pyx_t_16, 3, 10 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_17) + 33, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_17));
-      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 91, __pyx_L1_error)
+      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 96, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
       __pyx_t_7 = 1;
@@ -5770,20 +5775,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       #endif
       {
         PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_6, __pyx_v_component, __pyx_t_10};
-        __pyx_t_17 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 91, __pyx_L1_error)
+        __pyx_t_17 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 96, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_17);
-        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_v_hint, __pyx_t_17, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 91, __pyx_L1_error)
+        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_v_hint, __pyx_t_17, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 96, __pyx_L1_error)
         __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_15, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_17);
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 91, __pyx_L1_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 96, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":92
+      /* "simplestart/ss_core/component.py":97
  *         if hint:
  *             warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
  *             continue             # <<<<<<<<<<<<<<
@@ -5792,7 +5797,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
       goto __pyx_L24_continue;
 
-      /* "simplestart/ss_core/component.py":90
+      /* "simplestart/ss_core/component.py":95
  *             continue
  *         hint = hallucinated_norm.get(norm)
  *         if hint:             # <<<<<<<<<<<<<<
@@ -5801,7 +5806,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
     }
 
-    /* "simplestart/ss_core/component.py":93
+    /* "simplestart/ss_core/component.py":98
  *             warn(component, f"Parameter {k!r} is not supported and was ignored", hint=hint)
  *             continue
  *         close = difflib.get_close_matches(norm, norm_map.keys(), n=1, cutoff=0.8)             # <<<<<<<<<<<<<<
@@ -5810,36 +5815,36 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
 */
     __pyx_t_15 = __pyx_v_difflib;
     __Pyx_INCREF(__pyx_t_15);
-    __pyx_t_17 = __Pyx_PyDict_Keys(__pyx_v_norm_map); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 93, __pyx_L1_error)
+    __pyx_t_17 = __Pyx_PyDict_Keys(__pyx_v_norm_map); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 98, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_17);
     __pyx_t_7 = 0;
     {
       PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 2 : 0)] = {__pyx_t_15, __pyx_v_norm, __pyx_t_17};
-      __pyx_t_10 = __Pyx_MakeVectorcallBuilderKwds(2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 93, __pyx_L1_error)
+      __pyx_t_10 = __Pyx_MakeVectorcallBuilderKwds(2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 98, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_n, __pyx_mstate_global->__pyx_int_1, __pyx_t_10, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 93, __pyx_L1_error)
-      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_cutoff, __pyx_mstate_global->__pyx_float_0_8, __pyx_t_10, __pyx_callargs+3, 1) < (0)) __PYX_ERR(0, 93, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_n, __pyx_mstate_global->__pyx_int_1, __pyx_t_10, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 98, __pyx_L1_error)
+      if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_cutoff, __pyx_mstate_global->__pyx_float_0_8, __pyx_t_10, __pyx_callargs+3, 1) < (0)) __PYX_ERR(0, 98, __pyx_L1_error)
       __pyx_t_1 = __Pyx_Object_VectorcallMethod_CallFromBuilder((PyObject*)__pyx_mstate_global->__pyx_n_u_get_close_matches, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_10);
       __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
       __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 98, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_XDECREF_SET(__pyx_v_close, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_core/component.py":94
+    /* "simplestart/ss_core/component.py":99
  *             continue
  *         close = difflib.get_close_matches(norm, norm_map.keys(), n=1, cutoff=0.8)
  *         if close:             # <<<<<<<<<<<<<<
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {norm_map[close[0]]!r}?")
  *         elif not passthrough:
 */
-    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_close); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 94, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_close); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 99, __pyx_L1_error)
     if (__pyx_t_4) {
 
-      /* "simplestart/ss_core/component.py":95
+      /* "simplestart/ss_core/component.py":100
  *         close = difflib.get_close_matches(norm, norm_map.keys(), n=1, cutoff=0.8)
  *         if close:
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {norm_map[close[0]]!r}?")             # <<<<<<<<<<<<<<
@@ -5849,28 +5854,28 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       __pyx_t_10 = NULL;
       __Pyx_INCREF(__pyx_v_warn);
       __pyx_t_17 = __pyx_v_warn; 
-      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 95, __pyx_L1_error)
+      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_v_k), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
       __pyx_t_16[0] = __pyx_mstate_global->__pyx_kp_u_Parameter;
       __pyx_t_16[1] = __pyx_t_15;
       __pyx_t_16[2] = __pyx_mstate_global->__pyx_kp_u_does_not_exist;
       __pyx_t_6 = __Pyx_PyUnicode_Join(__pyx_t_16, 3, 10 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_15) + 15, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_15));
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 95, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-      __pyx_t_15 = __Pyx_GetItemInt(__pyx_v_close, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 95, __pyx_L1_error)
+      __pyx_t_15 = __Pyx_GetItemInt(__pyx_v_close, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
-      __pyx_t_11 = __Pyx_PyDict_GetItem(__pyx_v_norm_map, __pyx_t_15); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 95, __pyx_L1_error)
+      __pyx_t_11 = __Pyx_PyDict_GetItem(__pyx_v_norm_map, __pyx_t_15); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_11);
       __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_t_11), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 95, __pyx_L1_error)
+      __pyx_t_15 = __Pyx_PyObject_FormatSimpleAndDecref(PyObject_Repr(__pyx_t_11), __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
       __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
       __pyx_t_16[0] = __pyx_mstate_global->__pyx_kp_u_Did_you_mean;
       __pyx_t_16[1] = __pyx_t_15;
       __pyx_t_16[2] = __pyx_mstate_global->__pyx_kp_u__5;
       __pyx_t_11 = __Pyx_PyUnicode_Join(__pyx_t_16, 3, 13 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_15) + 1, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_15));
-      if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 95, __pyx_L1_error)
+      if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_11);
       __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
       __pyx_t_7 = 1;
@@ -5887,21 +5892,21 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       #endif
       {
         PyObject *__pyx_callargs[3 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_10, __pyx_v_component, __pyx_t_6};
-        __pyx_t_15 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 95, __pyx_L1_error)
+        __pyx_t_15 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 100, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_15);
-        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_11, __pyx_t_15, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 95, __pyx_L1_error)
+        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_hint, __pyx_t_11, __pyx_t_15, __pyx_callargs+3, 0) < (0)) __PYX_ERR(0, 100, __pyx_L1_error)
         __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_17, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_15);
         __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
         __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 95, __pyx_L1_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 100, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":94
+      /* "simplestart/ss_core/component.py":99
  *             continue
  *         close = difflib.get_close_matches(norm, norm_map.keys(), n=1, cutoff=0.8)
  *         if close:             # <<<<<<<<<<<<<<
@@ -5911,18 +5916,18 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
       goto __pyx_L37;
     }
 
-    /* "simplestart/ss_core/component.py":96
+    /* "simplestart/ss_core/component.py":101
  *         if close:
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {norm_map[close[0]]!r}?")
  *         elif not passthrough:             # <<<<<<<<<<<<<<
  *             _warn_unknown_kw(component, k)
  * 
 */
-    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_passthrough); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 96, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_passthrough); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 101, __pyx_L1_error)
     __pyx_t_3 = (!__pyx_t_4);
     if (__pyx_t_3) {
 
-      /* "simplestart/ss_core/component.py":97
+      /* "simplestart/ss_core/component.py":102
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {norm_map[close[0]]!r}?")
  *         elif not passthrough:
  *             _warn_unknown_kw(component, k)             # <<<<<<<<<<<<<<
@@ -5930,7 +5935,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
  * 
 */
       __pyx_t_17 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_15, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 97, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_15, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 102, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_15);
       __pyx_t_7 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -5949,12 +5954,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
         __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_15, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_17); __pyx_t_17 = 0;
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 102, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":96
+      /* "simplestart/ss_core/component.py":101
  *         if close:
  *             warn(component, f"Parameter {k!r} does not exist", hint=f"Did you mean {norm_map[close[0]]!r}?")
  *         elif not passthrough:             # <<<<<<<<<<<<<<
@@ -5964,7 +5969,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
     }
     __pyx_L37:;
 
-    /* "simplestart/ss_core/component.py":76
+    /* "simplestart/ss_core/component.py":81
  *     norm_map.update({_norm_kw(k): k for k in _COMMON_KNOWN_KWARGS})
  *     hallucinated_norm = {_norm_kw(k): v for k, v in _HALLUCINATED_KWARGS.items()}
  *     for k in kwargs:             # <<<<<<<<<<<<<<
@@ -5975,7 +5980,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
   }
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":64
+  /* "simplestart/ss_core/component.py":69
  * 
  * 
  * def check_schema_kwargs(component, kwargs, schema):             # <<<<<<<<<<<<<<
@@ -6019,7 +6024,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_10check_schema_kwarg
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":100
+/* "simplestart/ss_core/component.py":105
  * 
  * 
  * def padding_utility_class(padding, css_class=""):             # <<<<<<<<<<<<<<
@@ -6068,35 +6073,35 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_padding,&__pyx_mstate_global->__pyx_n_u_css_class,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 100, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 105, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 100, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 105, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 100, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 105, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "padding_utility_class", 0) < (0)) __PYX_ERR(0, 100, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "padding_utility_class", 0) < (0)) __PYX_ERR(0, 105, __pyx_L3_error)
       if (!values[1]) values[1] = __Pyx_NewRef(((PyObject *)((PyObject*)__pyx_mstate_global->__pyx_kp_u__3)));
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("padding_utility_class", 0, 1, 2, i); __PYX_ERR(0, 100, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("padding_utility_class", 0, 1, 2, i); __PYX_ERR(0, 105, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 100, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 105, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 100, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 105, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -6107,7 +6112,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("padding_utility_class", 0, 1, 2, __pyx_nargs); __PYX_ERR(0, 100, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("padding_utility_class", 0, 1, 2, __pyx_nargs); __PYX_ERR(0, 105, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6129,7 +6134,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 }
 static PyObject *__pyx_gb_11simplestart_7ss_core_9component_21padding_utility_class_2generator(__pyx_CoroutineObject *__pyx_generator, CYTHON_UNUSED PyThreadState *__pyx_tstate, PyObject *__pyx_sent_value); /* proto */
 
-/* "simplestart/ss_core/component.py":114
+/* "simplestart/ss_core/component.py":119
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):             # <<<<<<<<<<<<<<
@@ -6149,7 +6154,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_21padding_utility_cl
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 114, __pyx_L1_error)
+    __PYX_ERR(0, 119, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -6160,7 +6165,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_21padding_utility_cl
   __Pyx_INCREF(__pyx_cur_scope->__pyx_genexpr_arg_0);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_genexpr_arg_0);
   {
-    __pyx_CoroutineObject *gen = __Pyx_Generator_New((__pyx_coroutine_body_t) __pyx_gb_11simplestart_7ss_core_9component_21padding_utility_class_2generator, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_genexpr, __pyx_mstate_global->__pyx_n_u_padding_utility_class_locals_gen, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component); if (unlikely(!gen)) __PYX_ERR(0, 114, __pyx_L1_error)
+    __pyx_CoroutineObject *gen = __Pyx_Generator_New((__pyx_coroutine_body_t) __pyx_gb_11simplestart_7ss_core_9component_21padding_utility_class_2generator, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_genexpr, __pyx_mstate_global->__pyx_n_u_padding_utility_class_locals_gen, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component); if (unlikely(!gen)) __PYX_ERR(0, 119, __pyx_L1_error)
     __Pyx_DECREF(__pyx_cur_scope);
     __Pyx_RefNannyFinishContext();
     return (PyObject *) gen;
@@ -6196,15 +6201,15 @@ static PyObject *__pyx_gb_11simplestart_7ss_core_9component_21padding_utility_cl
     return NULL;
   }
   __pyx_L3_first_run:;
-  if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 114, __pyx_L1_error)
-  if (unlikely(!__pyx_cur_scope->__pyx_genexpr_arg_0)) { __Pyx_RaiseUnboundLocalError(".0"); __PYX_ERR(0, 114, __pyx_L1_error) }
+  if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 119, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_genexpr_arg_0)) { __Pyx_RaiseUnboundLocalError(".0"); __PYX_ERR(0, 119, __pyx_L1_error) }
   __pyx_t_1 = __pyx_cur_scope->__pyx_genexpr_arg_0; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
   for (;;) {
     {
       Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 114, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 119, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
@@ -6214,14 +6219,14 @@ static PyObject *__pyx_gb_11simplestart_7ss_core_9component_21padding_utility_cl
     __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_2);
     #endif
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 114, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 119, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XGOTREF(__pyx_cur_scope->__pyx_v_p);
     __Pyx_XDECREF_SET(__pyx_cur_scope->__pyx_v_p, ((PyObject*)__pyx_t_3));
     __Pyx_GIVEREF(__pyx_t_3);
     __pyx_t_3 = 0;
-    if (unlikely(!__pyx_cur_scope->__pyx_outer_scope->__pyx_v_css_class)) { __Pyx_RaiseClosureNameError("css_class"); __PYX_ERR(0, 114, __pyx_L1_error) }
-    __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_p, __pyx_cur_scope->__pyx_outer_scope->__pyx_v_css_class, Py_EQ)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 114, __pyx_L1_error)
+    if (unlikely(!__pyx_cur_scope->__pyx_outer_scope->__pyx_v_css_class)) { __Pyx_RaiseClosureNameError("css_class"); __PYX_ERR(0, 119, __pyx_L1_error) }
+    __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_p, __pyx_cur_scope->__pyx_outer_scope->__pyx_v_css_class, Py_EQ)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 119, __pyx_L1_error)
     if (__pyx_t_4) {
       __Pyx_XDECREF(__pyx_r);
       __Pyx_INCREF(Py_True);
@@ -6259,7 +6264,7 @@ static PyObject *__pyx_gb_11simplestart_7ss_core_9component_21padding_utility_cl
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":117
+/* "simplestart/ss_core/component.py":122
  *         return ""
  *     steps = [(4, "pa-1"), (8, "pa-2"), (12, "pa-3"), (16, "pa-4"), (24, "pa-5"), (48, "pa-6")]
  *     return min(steps, key=lambda s: abs(s[0] - padding))[1]             # <<<<<<<<<<<<<<
@@ -6306,32 +6311,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_s,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 117, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 122, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 117, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 122, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "lambda1", 0) < (0)) __PYX_ERR(0, 117, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "lambda1", 0) < (0)) __PYX_ERR(0, 122, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("lambda1", 1, 1, 1, i); __PYX_ERR(0, 117, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("lambda1", 1, 1, 1, i); __PYX_ERR(0, 122, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 117, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 122, __pyx_L3_error)
     }
     __pyx_v_s = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("lambda1", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 117, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("lambda1", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 122, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6366,13 +6371,13 @@ static PyObject *__pyx_lambda_funcdef_lambda1(PyObject *__pyx_self, PyObject *__
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_s, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_FunctionArgument); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_s, 0, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_FunctionArgument); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_padding)) { __Pyx_RaiseClosureNameError("padding"); __PYX_ERR(0, 117, __pyx_L1_error) }
-  __pyx_t_2 = PyNumber_Subtract(__pyx_t_1, __pyx_cur_scope->__pyx_v_padding); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 117, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_padding)) { __Pyx_RaiseClosureNameError("padding"); __PYX_ERR(0, 122, __pyx_L1_error) }
+  __pyx_t_2 = PyNumber_Subtract(__pyx_t_1, __pyx_cur_scope->__pyx_v_padding); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyNumber_Absolute(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyNumber_Absolute(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_r = __pyx_t_1;
@@ -6391,7 +6396,7 @@ static PyObject *__pyx_lambda_funcdef_lambda1(PyObject *__pyx_self, PyObject *__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":100
+/* "simplestart/ss_core/component.py":105
  * 
  * 
  * def padding_utility_class(padding, css_class=""):             # <<<<<<<<<<<<<<
@@ -6421,7 +6426,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 100, __pyx_L1_error)
+    __PYX_ERR(0, 105, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -6432,7 +6437,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_css_class);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_css_class);
 
-  /* "simplestart/ss_core/component.py":108
+  /* "simplestart/ss_core/component.py":113
  * 
  *     """
  *     if padding is None:             # <<<<<<<<<<<<<<
@@ -6442,7 +6447,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
   __pyx_t_1 = (__pyx_cur_scope->__pyx_v_padding == Py_None);
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":109
+    /* "simplestart/ss_core/component.py":114
  *     """
  *     if padding is None:
  *         return ""             # <<<<<<<<<<<<<<
@@ -6454,7 +6459,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
     __pyx_r = __pyx_mstate_global->__pyx_kp_u__3;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":108
+    /* "simplestart/ss_core/component.py":113
  * 
  *     """
  *     if padding is None:             # <<<<<<<<<<<<<<
@@ -6463,7 +6468,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
 */
   }
 
-  /* "simplestart/ss_core/component.py":110
+  /* "simplestart/ss_core/component.py":115
  *     if padding is None:
  *         return ""
  *     if isinstance(padding, str):             # <<<<<<<<<<<<<<
@@ -6476,7 +6481,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":111
+    /* "simplestart/ss_core/component.py":116
  *         return ""
  *     if isinstance(padding, str):
  *         token = padding.strip()             # <<<<<<<<<<<<<<
@@ -6490,13 +6495,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_strip, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 111, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 116, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
     }
     __pyx_v_token = __pyx_t_2;
     __pyx_t_2 = 0;
 
-    /* "simplestart/ss_core/component.py":112
+    /* "simplestart/ss_core/component.py":117
  *     if isinstance(padding, str):
  *         token = padding.strip()
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""             # <<<<<<<<<<<<<<
@@ -6504,45 +6509,45 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_3 = __Pyx_PyObject_GetSlice(__pyx_v_token, 0, 3, NULL, NULL, &__pyx_mstate_global->__pyx_slice[0], 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetSlice(__pyx_v_token, 0, 3, NULL, NULL, &__pyx_mstate_global->__pyx_slice[0], 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 117, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pa, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pa, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     if (!__pyx_t_5) {
     } else {
       __pyx_t_1 = __pyx_t_5;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_px, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_px, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     if (!__pyx_t_5) {
     } else {
       __pyx_t_1 = __pyx_t_5;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_py, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_py, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     if (!__pyx_t_5) {
     } else {
       __pyx_t_1 = __pyx_t_5;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pt, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pt, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     if (!__pyx_t_5) {
     } else {
       __pyx_t_1 = __pyx_t_5;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pb, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pb, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     if (!__pyx_t_5) {
     } else {
       __pyx_t_1 = __pyx_t_5;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pl, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pl, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     if (!__pyx_t_5) {
     } else {
       __pyx_t_1 = __pyx_t_5;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pr, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 112, __pyx_L1_error)
+    __pyx_t_5 = (__Pyx_PyUnicode_Equals(__pyx_t_3, __pyx_mstate_global->__pyx_kp_u_pr, Py_EQ)); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 117, __pyx_L1_error)
     __pyx_t_1 = __pyx_t_5;
     __pyx_L5_bool_binop_done:;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
@@ -6558,7 +6563,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
     __pyx_t_2 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":110
+    /* "simplestart/ss_core/component.py":115
  *     if padding is None:
  *         return ""
  *     if isinstance(padding, str):             # <<<<<<<<<<<<<<
@@ -6567,14 +6572,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
 */
   }
 
-  /* "simplestart/ss_core/component.py":113
+  /* "simplestart/ss_core/component.py":118
  *         token = padding.strip()
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""
  *     css_class = css_class or ""             # <<<<<<<<<<<<<<
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):
  *         return ""
 */
-  __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_css_class); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 113, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_css_class); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 118, __pyx_L1_error)
   if (!__pyx_t_5) {
   } else {
     __Pyx_INCREF(__pyx_cur_scope->__pyx_v_css_class);
@@ -6589,23 +6594,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
   __Pyx_GIVEREF(__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":114
+  /* "simplestart/ss_core/component.py":119
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):             # <<<<<<<<<<<<<<
  *         return ""
  *     steps = [(4, "pa-1"), (8, "pa-2"), (12, "pa-3"), (16, "pa-4"), (24, "pa-5"), (48, "pa-6")]
 */
-  __pyx_t_2 = __pyx_pf_11simplestart_7ss_core_9component_21padding_utility_class_genexpr(((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_tuple[2]); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_t_2 = __pyx_pf_11simplestart_7ss_core_9component_21padding_utility_class_genexpr(((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_tuple[2]); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_Generator_GetInlinedResult(__pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_Generator_GetInlinedResult(__pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   if (__pyx_t_5) {
 
-    /* "simplestart/ss_core/component.py":115
+    /* "simplestart/ss_core/component.py":120
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):
  *         return ""             # <<<<<<<<<<<<<<
@@ -6617,7 +6622,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
     __pyx_r = __pyx_mstate_global->__pyx_kp_u__3;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":114
+    /* "simplestart/ss_core/component.py":119
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):             # <<<<<<<<<<<<<<
@@ -6626,37 +6631,37 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
 */
   }
 
-  /* "simplestart/ss_core/component.py":116
+  /* "simplestart/ss_core/component.py":121
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):
  *         return ""
  *     steps = [(4, "pa-1"), (8, "pa-2"), (12, "pa-3"), (16, "pa-4"), (24, "pa-5"), (48, "pa-6")]             # <<<<<<<<<<<<<<
  *     return min(steps, key=lambda s: abs(s[0] - padding))[1]
  * 
 */
-  __pyx_t_3 = PyList_New(6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_t_3 = PyList_New(6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_tuple[3]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[3]);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 0, __pyx_mstate_global->__pyx_tuple[3]) != (0)) __PYX_ERR(0, 116, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 0, __pyx_mstate_global->__pyx_tuple[3]) != (0)) __PYX_ERR(0, 121, __pyx_L1_error);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_tuple[4]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[4]);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 1, __pyx_mstate_global->__pyx_tuple[4]) != (0)) __PYX_ERR(0, 116, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 1, __pyx_mstate_global->__pyx_tuple[4]) != (0)) __PYX_ERR(0, 121, __pyx_L1_error);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_tuple[5]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[5]);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 2, __pyx_mstate_global->__pyx_tuple[5]) != (0)) __PYX_ERR(0, 116, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 2, __pyx_mstate_global->__pyx_tuple[5]) != (0)) __PYX_ERR(0, 121, __pyx_L1_error);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_tuple[6]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[6]);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 3, __pyx_mstate_global->__pyx_tuple[6]) != (0)) __PYX_ERR(0, 116, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 3, __pyx_mstate_global->__pyx_tuple[6]) != (0)) __PYX_ERR(0, 121, __pyx_L1_error);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_tuple[7]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[7]);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 4, __pyx_mstate_global->__pyx_tuple[7]) != (0)) __PYX_ERR(0, 116, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 4, __pyx_mstate_global->__pyx_tuple[7]) != (0)) __PYX_ERR(0, 121, __pyx_L1_error);
   __Pyx_INCREF(__pyx_mstate_global->__pyx_tuple[8]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[8]);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 5, __pyx_mstate_global->__pyx_tuple[8]) != (0)) __PYX_ERR(0, 116, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_3, 5, __pyx_mstate_global->__pyx_tuple[8]) != (0)) __PYX_ERR(0, 121, __pyx_L1_error);
   __pyx_v_steps = ((PyObject*)__pyx_t_3);
   __pyx_t_3 = 0;
 
-  /* "simplestart/ss_core/component.py":117
+  /* "simplestart/ss_core/component.py":122
  *         return ""
  *     steps = [(4, "pa-1"), (8, "pa-2"), (12, "pa-3"), (16, "pa-4"), (24, "pa-5"), (48, "pa-6")]
  *     return min(steps, key=lambda s: abs(s[0] - padding))[1]             # <<<<<<<<<<<<<<
@@ -6665,29 +6670,29 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
 */
   __Pyx_XDECREF(__pyx_r);
   __pyx_t_2 = NULL;
-  __pyx_t_6 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_21padding_utility_class_3lambda1, 0, __pyx_mstate_global->__pyx_n_u_padding_utility_class_locals_lam, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_21padding_utility_class_3lambda1, 0, __pyx_mstate_global->__pyx_n_u_padding_utility_class_locals_lam, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __pyx_t_4 = 1;
   {
     PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_2, __pyx_v_steps};
-    __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 117, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 122, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_key, __pyx_t_6, __pyx_t_7, __pyx_callargs+2, 0) < (0)) __PYX_ERR(0, 117, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_key, __pyx_t_6, __pyx_t_7, __pyx_callargs+2, 0) < (0)) __PYX_ERR(0, 122, __pyx_L1_error)
     __pyx_t_3 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_builtin_min, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_7);
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 117, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 122, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
   }
-  __pyx_t_7 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyLong_From_long, 0, 0, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_r = __pyx_t_7;
   __pyx_t_7 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":100
+  /* "simplestart/ss_core/component.py":105
  * 
  * 
  * def padding_utility_class(padding, css_class=""):             # <<<<<<<<<<<<<<
@@ -6713,7 +6718,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_12padding_utility_cl
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":126
+/* "simplestart/ss_core/component.py":131
  *     sys_bar = None
  * 
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -6760,32 +6765,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 126, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 131, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 126, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 131, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 126, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 131, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 126, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 131, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 126, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 131, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 126, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 131, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6815,55 +6820,67 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "simplestart/ss_core/component.py":127
+  /* "simplestart/ss_core/component.py":132
  * 
  *     def __init__(self):
  *         self.components = {}             # <<<<<<<<<<<<<<
  *         self.status_modified = set()
  *         self.container_stack = []
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 127, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 132, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components, __pyx_t_1) < (0)) __PYX_ERR(0, 127, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components, __pyx_t_1) < (0)) __PYX_ERR(0, 132, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":128
+  /* "simplestart/ss_core/component.py":133
  *     def __init__(self):
  *         self.components = {}
  *         self.status_modified = set()             # <<<<<<<<<<<<<<
  *         self.container_stack = []
  *         self.cleared_container_pids = set()
 */
-  __pyx_t_1 = PySet_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 128, __pyx_L1_error)
+  __pyx_t_1 = PySet_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 133, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_status_modified, __pyx_t_1) < (0)) __PYX_ERR(0, 128, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_status_modified, __pyx_t_1) < (0)) __PYX_ERR(0, 133, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":129
+  /* "simplestart/ss_core/component.py":134
  *         self.components = {}
  *         self.status_modified = set()
  *         self.container_stack = []             # <<<<<<<<<<<<<<
  *         self.cleared_container_pids = set()
- * 
+ *         # Issue 2  id
 */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 134, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_container_stack, __pyx_t_1) < (0)) __PYX_ERR(0, 129, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_container_stack, __pyx_t_1) < (0)) __PYX_ERR(0, 134, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":130
+  /* "simplestart/ss_core/component.py":135
  *         self.status_modified = set()
  *         self.container_stack = []
  *         self.cleared_container_pids = set()             # <<<<<<<<<<<<<<
+ *         # Issue 2  id
+ *         self.suppressed_containers = set()
+*/
+  __pyx_t_1 = PySet_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 135, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids, __pyx_t_1) < (0)) __PYX_ERR(0, 135, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "simplestart/ss_core/component.py":137
+ *         self.cleared_container_pids = set()
+ *         # Issue 2  id
+ *         self.suppressed_containers = set()             # <<<<<<<<<<<<<<
  * 
  *     # containerid
 */
-  __pyx_t_1 = PySet_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 130, __pyx_L1_error)
+  __pyx_t_1 = PySet_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 137, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids, __pyx_t_1) < (0)) __PYX_ERR(0, 130, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_suppressed_containers, __pyx_t_1) < (0)) __PYX_ERR(0, 137, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":126
+  /* "simplestart/ss_core/component.py":131
  *     sys_bar = None
  * 
  *     def __init__(self):             # <<<<<<<<<<<<<<
@@ -6884,7 +6901,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":133
+/* "simplestart/ss_core/component.py":140
  * 
  *     # containerid
  *     def get_active_container(self):             # <<<<<<<<<<<<<<
@@ -6932,32 +6949,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 133, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 140, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 133, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 140, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_active_container", 0) < (0)) __PYX_ERR(0, 133, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_active_container", 0) < (0)) __PYX_ERR(0, 140, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_active_container", 1, 1, 1, i); __PYX_ERR(0, 133, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_active_container", 1, 1, 1, i); __PYX_ERR(0, 140, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 133, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 140, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get_active_container", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 133, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get_active_container", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 140, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6990,21 +7007,21 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get_active_container", 0);
 
-  /* "simplestart/ss_core/component.py":140
+  /* "simplestart/ss_core/component.py":147
  *             IDNone
  *         """
  *         if len(self.container_stack) > 0:             # <<<<<<<<<<<<<<
  *             return self.container_stack[-1]
  *         else:
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_container_stack); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 140, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_container_stack); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 147, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 140, __pyx_L1_error)
+  __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 147, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_3 = (__pyx_t_2 > 0);
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_core/component.py":141
+    /* "simplestart/ss_core/component.py":148
  *         """
  *         if len(self.container_stack) > 0:
  *             return self.container_stack[-1]             # <<<<<<<<<<<<<<
@@ -7012,16 +7029,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
  *             return None
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_container_stack); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 141, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_container_stack); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 148, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_4 = __Pyx_GetItemInt(__pyx_t_1, -1L, long, 1, __Pyx_PyLong_From_long, 0, 1, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 141, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_GetItemInt(__pyx_t_1, -1L, long, 1, __Pyx_PyLong_From_long, 0, 1, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 148, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __pyx_r = __pyx_t_4;
     __pyx_t_4 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":140
+    /* "simplestart/ss_core/component.py":147
  *             IDNone
  *         """
  *         if len(self.container_stack) > 0:             # <<<<<<<<<<<<<<
@@ -7030,7 +7047,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
 */
   }
 
-  /* "simplestart/ss_core/component.py":143
+  /* "simplestart/ss_core/component.py":150
  *             return self.container_stack[-1]
  *         else:
  *             return None             # <<<<<<<<<<<<<<
@@ -7043,7 +7060,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
     goto __pyx_L0;
   }
 
-  /* "simplestart/ss_core/component.py":133
+  /* "simplestart/ss_core/component.py":140
  * 
  *     # containerid
  *     def get_active_container(self):             # <<<<<<<<<<<<<<
@@ -7063,7 +7080,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":145
+/* "simplestart/ss_core/component.py":152
  *             return None
  * 
  *     def add_component(self, type, content=None, handlers=None, conditioner=None):             # <<<<<<<<<<<<<<
@@ -7115,59 +7132,59 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_type,&__pyx_mstate_global->__pyx_n_u_content,&__pyx_mstate_global->__pyx_n_u_handlers,&__pyx_mstate_global->__pyx_n_u_conditioner,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 145, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 152, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  5:
         values[4] = __Pyx_ArgRef_FASTCALL(__pyx_args, 4);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add_component", 0) < (0)) __PYX_ERR(0, 145, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add_component", 0) < (0)) __PYX_ERR(0, 152, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[3]) values[3] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[4]) values[4] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add_component", 0, 2, 5, i); __PYX_ERR(0, 145, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add_component", 0, 2, 5, i); __PYX_ERR(0, 152, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  5:
         values[4] = __Pyx_ArgRef_FASTCALL(__pyx_args, 4);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[4])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 152, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 152, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 145, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 152, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -7183,7 +7200,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("add_component", 0, 2, 5, __pyx_nargs); __PYX_ERR(0, 145, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("add_component", 0, 2, 5, __pyx_nargs); __PYX_ERR(0, 152, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7230,7 +7247,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("add_component", 0);
 
-  /* "simplestart/ss_core/component.py":158
+  /* "simplestart/ss_core/component.py":165
  * 
  *         """
  *         from . import config             # <<<<<<<<<<<<<<
@@ -7239,14 +7256,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_config};
-    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u__3, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 158, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u__3, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 165, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_config};
     __pyx_t_3 = 0; {
-      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 158, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 165, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       switch (__pyx_t_3) {
         case 0:
@@ -7260,7 +7277,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":160
+  /* "simplestart/ss_core/component.py":167
  *         from . import config
  * 
  *         component_id = "u" + str(uuid.uuid4())  # html id             # <<<<<<<<<<<<<<
@@ -7268,9 +7285,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
  * 
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 160, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 160, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_t_7 = 1;
@@ -7290,19 +7307,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 160, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 167, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_6 = __Pyx_PyObject_Unicode(__pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 160, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_Unicode(__pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_n_u_u, __pyx_t_6); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 160, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_n_u_u, __pyx_t_6); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   __pyx_v_component_id = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":161
+  /* "simplestart/ss_core/component.py":168
  * 
  *         component_id = "u" + str(uuid.uuid4())  # html id
  *         container = self.get_active_container()             # <<<<<<<<<<<<<<
@@ -7316,13 +7333,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
     PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get_active_container, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 161, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 168, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_container = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":163
+  /* "simplestart/ss_core/component.py":170
  *         container = self.get_active_container()
  * 
  *         sec_id = None             # <<<<<<<<<<<<<<
@@ -7332,7 +7349,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   __Pyx_INCREF(Py_None);
   __pyx_v_sec_id = Py_None;
 
-  /* "simplestart/ss_core/component.py":165
+  /* "simplestart/ss_core/component.py":172
  *         sec_id = None
  * 
  *         if container is not None:             # <<<<<<<<<<<<<<
@@ -7342,7 +7359,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   __pyx_t_8 = (__pyx_v_container != Py_None);
   if (__pyx_t_8) {
 
-    /* "simplestart/ss_core/component.py":166
+    /* "simplestart/ss_core/component.py":173
  * 
  *         if container is not None:
  *             if isinstance(container, dict):  # special if it's a dict, used in ss.tabs, ss.columns, ss.anywheresection             # <<<<<<<<<<<<<<
@@ -7352,29 +7369,29 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
     __pyx_t_8 = PyDict_Check(__pyx_v_container); 
     if (__pyx_t_8) {
 
-      /* "simplestart/ss_core/component.py":167
+      /* "simplestart/ss_core/component.py":174
  *         if container is not None:
  *             if isinstance(container, dict):  # special if it's a dict, used in ss.tabs, ss.columns, ss.anywheresection
  *                 if "sec_id" in container:             # <<<<<<<<<<<<<<
  *                     sec_id = container["sec_id"]
  *                 container = container["id"]
 */
-      __pyx_t_8 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_sec_id, __pyx_v_container, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 167, __pyx_L1_error)
+      __pyx_t_8 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_sec_id, __pyx_v_container, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 174, __pyx_L1_error)
       if (__pyx_t_8) {
 
-        /* "simplestart/ss_core/component.py":168
+        /* "simplestart/ss_core/component.py":175
  *             if isinstance(container, dict):  # special if it's a dict, used in ss.tabs, ss.columns, ss.anywheresection
  *                 if "sec_id" in container:
  *                     sec_id = container["sec_id"]             # <<<<<<<<<<<<<<
  *                 container = container["id"]
  * 
 */
-        __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_v_container, __pyx_mstate_global->__pyx_n_u_sec_id); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 168, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_v_container, __pyx_mstate_global->__pyx_n_u_sec_id); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 175, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         __Pyx_DECREF_SET(__pyx_v_sec_id, __pyx_t_1);
         __pyx_t_1 = 0;
 
-        /* "simplestart/ss_core/component.py":167
+        /* "simplestart/ss_core/component.py":174
  *         if container is not None:
  *             if isinstance(container, dict):  # special if it's a dict, used in ss.tabs, ss.columns, ss.anywheresection
  *                 if "sec_id" in container:             # <<<<<<<<<<<<<<
@@ -7383,19 +7400,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
 */
       }
 
-      /* "simplestart/ss_core/component.py":169
+      /* "simplestart/ss_core/component.py":176
  *                 if "sec_id" in container:
  *                     sec_id = container["sec_id"]
  *                 container = container["id"]             # <<<<<<<<<<<<<<
  * 
- *         #
+ *         # Issue 2 shared sidebar  with
 */
-      __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_v_container, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 169, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_v_container, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 176, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF_SET(__pyx_v_container, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":166
+      /* "simplestart/ss_core/component.py":173
  * 
  *         if container is not None:
  *             if isinstance(container, dict):  # special if it's a dict, used in ss.tabs, ss.columns, ss.anywheresection             # <<<<<<<<<<<<<<
@@ -7404,7 +7421,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
 */
     }
 
-    /* "simplestart/ss_core/component.py":165
+    /* "simplestart/ss_core/component.py":172
  *         sec_id = None
  * 
  *         if container is not None:             # <<<<<<<<<<<<<<
@@ -7413,36 +7430,196 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
 */
   }
 
-  /* "simplestart/ss_core/component.py":172
+  /* "simplestart/ss_core/component.py":181
+ *         #
+ *         #  id panel
+ *         if container is not None and container in self.suppressed_containers:             # <<<<<<<<<<<<<<
+ *             self.suppressed_containers.add(component_id)
+ *             return {
+*/
+  __pyx_t_9 = (__pyx_v_container != Py_None);
+  if (__pyx_t_9) {
+  } else {
+    __pyx_t_8 = __pyx_t_9;
+    goto __pyx_L7_bool_binop_done;
+  }
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_suppressed_containers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 181, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_9 = (__Pyx_PySequence_ContainsTF(__pyx_v_container, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 181, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __pyx_t_8 = __pyx_t_9;
+  __pyx_L7_bool_binop_done:;
+  if (__pyx_t_8) {
+
+    /* "simplestart/ss_core/component.py":182
+ *         #  id panel
+ *         if container is not None and container in self.suppressed_containers:
+ *             self.suppressed_containers.add(component_id)             # <<<<<<<<<<<<<<
+ *             return {
+ *                 "id": component_id,
+*/
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_suppressed_containers); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 182, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_4);
+    __pyx_t_6 = __pyx_t_4;
+    __Pyx_INCREF(__pyx_t_6);
+    __pyx_t_7 = 0;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_v_component_id};
+      __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_add, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+      __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 182, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+    /* "simplestart/ss_core/component.py":183
+ *         if container is not None and container in self.suppressed_containers:
+ *             self.suppressed_containers.add(component_id)
+ *             return {             # <<<<<<<<<<<<<<
+ *                 "id": component_id,
+ *                 "type": type,
+*/
+    __Pyx_XDECREF(__pyx_r);
+
+    /* "simplestart/ss_core/component.py":184
+ *             self.suppressed_containers.add(component_id)
+ *             return {
+ *                 "id": component_id,             # <<<<<<<<<<<<<<
+ *                 "type": type,
+ *                 "content": content if content is not None else {},
+*/
+    __pyx_t_1 = __Pyx_PyDict_NewPresized(11); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 184, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_id, __pyx_v_component_id) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":185
+ *             return {
+ *                 "id": component_id,
+ *                 "type": type,             # <<<<<<<<<<<<<<
+ *                 "content": content if content is not None else {},
+ *                 "handlers": handlers,
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_type, __pyx_v_type) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":186
+ *                 "id": component_id,
+ *                 "type": type,
+ *                 "content": content if content is not None else {},             # <<<<<<<<<<<<<<
+ *                 "handlers": handlers,
+ *                 "page": "__suppressed__",
+*/
+    __pyx_t_8 = (__pyx_v_content != Py_None);
+    if (__pyx_t_8) {
+      __Pyx_INCREF(__pyx_v_content);
+      __pyx_t_4 = __pyx_v_content;
+    } else {
+      __pyx_t_6 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 186, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_6);
+      __pyx_t_4 = __pyx_t_6;
+      __pyx_t_6 = 0;
+    }
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content, __pyx_t_4) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+
+    /* "simplestart/ss_core/component.py":187
+ *                 "type": type,
+ *                 "content": content if content is not None else {},
+ *                 "handlers": handlers,             # <<<<<<<<<<<<<<
+ *                 "page": "__suppressed__",
+ *                 "container": None,
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_handlers, __pyx_v_handlers) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_page, __pyx_mstate_global->__pyx_n_u_suppressed) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":189
+ *                 "handlers": handlers,
+ *                 "page": "__suppressed__",
+ *                 "container": None,             # <<<<<<<<<<<<<<
+ *                 "sec_id": None,
+ *                 "conditioner": None,
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_container, Py_None) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":190
+ *                 "page": "__suppressed__",
+ *                 "container": None,
+ *                 "sec_id": None,             # <<<<<<<<<<<<<<
+ *                 "conditioner": None,
+ *                 "lm": "0",
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_sec_id, Py_None) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":191
+ *                 "container": None,
+ *                 "sec_id": None,
+ *                 "conditioner": None,             # <<<<<<<<<<<<<<
+ *                 "lm": "0",
+ *                 "sent": True,
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_conditioner, Py_None) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_lm, __pyx_mstate_global->__pyx_kp_u_0) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":193
+ *                 "conditioner": None,
+ *                 "lm": "0",
+ *                 "sent": True,             # <<<<<<<<<<<<<<
+ *                 "placeholder": True,
+ *             }
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_sent, Py_True) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+
+    /* "simplestart/ss_core/component.py":194
+ *                 "lm": "0",
+ *                 "sent": True,
+ *                 "placeholder": True,             # <<<<<<<<<<<<<<
+ *             }
+ * 
+*/
+    if (PyDict_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_placeholder, Py_True) < (0)) __PYX_ERR(0, 184, __pyx_L1_error)
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "simplestart/ss_core/component.py":181
+ *         #
+ *         #  id panel
+ *         if container is not None and container in self.suppressed_containers:             # <<<<<<<<<<<<<<
+ *             self.suppressed_containers.add(component_id)
+ *             return {
+*/
+  }
+
+  /* "simplestart/ss_core/component.py":198
  * 
  *         #
  *         is_shared = content.get("options", {}).get("shared", False) if content else False             # <<<<<<<<<<<<<<
  * 
  *         #  "shared"
 */
-  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_content); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 172, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_content); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 198, __pyx_L1_error)
   if (__pyx_t_8) {
-    __pyx_t_4 = __pyx_v_content;
-    __Pyx_INCREF(__pyx_t_4);
-    __pyx_t_5 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 172, __pyx_L1_error)
+    __pyx_t_6 = __pyx_v_content;
+    __Pyx_INCREF(__pyx_t_6);
+    __pyx_t_5 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 198, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_7 = 0;
     {
-      PyObject *__pyx_callargs[3] = {__pyx_t_4, __pyx_mstate_global->__pyx_n_u_options, __pyx_t_5};
-      __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-      __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
+      PyObject *__pyx_callargs[3] = {__pyx_t_6, __pyx_mstate_global->__pyx_n_u_options, __pyx_t_5};
+      __pyx_t_4 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 172, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_6);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 198, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
     }
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_get); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 172, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_get); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 198, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_mstate_global->__pyx_tuple[9], NULL); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 172, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_6);
+    __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+    __pyx_t_4 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_mstate_global->__pyx_tuple[9], NULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 198, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_1 = __pyx_t_6;
-    __pyx_t_6 = 0;
+    __pyx_t_1 = __pyx_t_4;
+    __pyx_t_4 = 0;
   } else {
     __Pyx_INCREF(Py_False);
     __pyx_t_1 = Py_False;
@@ -7450,43 +7627,43 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   __pyx_v_is_shared = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":175
+  /* "simplestart/ss_core/component.py":201
  * 
  *         #  "shared"
  *         if container and container in self.components:             # <<<<<<<<<<<<<<
  *             parent_comp = self.components[container]
  *             if parent_comp.get("page") == "shared":
 */
-  __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_v_container); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 175, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_v_container); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 201, __pyx_L1_error)
   if (__pyx_t_9) {
   } else {
     __pyx_t_8 = __pyx_t_9;
-    goto __pyx_L7_bool_binop_done;
+    goto __pyx_L10_bool_binop_done;
   }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 175, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 201, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_9 = (__Pyx_PySequence_ContainsTF(__pyx_v_container, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 175, __pyx_L1_error)
+  __pyx_t_9 = (__Pyx_PySequence_ContainsTF(__pyx_v_container, __pyx_t_1, Py_EQ)); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 201, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_8 = __pyx_t_9;
-  __pyx_L7_bool_binop_done:;
+  __pyx_L10_bool_binop_done:;
   if (__pyx_t_8) {
 
-    /* "simplestart/ss_core/component.py":176
+    /* "simplestart/ss_core/component.py":202
  *         #  "shared"
  *         if container and container in self.components:
  *             parent_comp = self.components[container]             # <<<<<<<<<<<<<<
  *             if parent_comp.get("page") == "shared":
  *                 comp_page = "shared"
 */
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 176, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 202, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_container); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 176, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_6);
+    __pyx_t_4 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_container); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 202, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_v_parent_comp = __pyx_t_6;
-    __pyx_t_6 = 0;
+    __pyx_v_parent_comp = __pyx_t_4;
+    __pyx_t_4 = 0;
 
-    /* "simplestart/ss_core/component.py":177
+    /* "simplestart/ss_core/component.py":203
  *         if container and container in self.components:
  *             parent_comp = self.components[container]
  *             if parent_comp.get("page") == "shared":             # <<<<<<<<<<<<<<
@@ -7498,16 +7675,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
     __pyx_t_7 = 0;
     {
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_mstate_global->__pyx_n_u_page};
-      __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __pyx_t_4 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 177, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_6);
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 203, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
     }
-    __pyx_t_8 = (__Pyx_PyUnicode_Equals(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_shared, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 177, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+    __pyx_t_8 = (__Pyx_PyUnicode_Equals(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_shared, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 203, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     if (__pyx_t_8) {
 
-      /* "simplestart/ss_core/component.py":178
+      /* "simplestart/ss_core/component.py":204
  *             parent_comp = self.components[container]
  *             if parent_comp.get("page") == "shared":
  *                 comp_page = "shared"             # <<<<<<<<<<<<<<
@@ -7517,17 +7694,17 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
       __Pyx_INCREF(__pyx_mstate_global->__pyx_n_u_shared);
       __pyx_v_comp_page = __pyx_mstate_global->__pyx_n_u_shared;
 
-      /* "simplestart/ss_core/component.py":177
+      /* "simplestart/ss_core/component.py":203
  *         if container and container in self.components:
  *             parent_comp = self.components[container]
  *             if parent_comp.get("page") == "shared":             # <<<<<<<<<<<<<<
  *                 comp_page = "shared"
  *             else:
 */
-      goto __pyx_L9;
+      goto __pyx_L12;
     }
 
-    /* "simplestart/ss_core/component.py":180
+    /* "simplestart/ss_core/component.py":206
  *                 comp_page = "shared"
  *             else:
  *                 comp_page = config.cp             # <<<<<<<<<<<<<<
@@ -7535,24 +7712,24 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
  *             comp_page = "shared" if is_shared else config.cp
 */
     /*else*/ {
-      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_config, __pyx_mstate_global->__pyx_n_u_cp); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 180, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_6);
-      __pyx_v_comp_page = __pyx_t_6;
-      __pyx_t_6 = 0;
+      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_config, __pyx_mstate_global->__pyx_n_u_cp); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 206, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_4);
+      __pyx_v_comp_page = __pyx_t_4;
+      __pyx_t_4 = 0;
     }
-    __pyx_L9:;
+    __pyx_L12:;
 
-    /* "simplestart/ss_core/component.py":175
+    /* "simplestart/ss_core/component.py":201
  * 
  *         #  "shared"
  *         if container and container in self.components:             # <<<<<<<<<<<<<<
  *             parent_comp = self.components[container]
  *             if parent_comp.get("page") == "shared":
 */
-    goto __pyx_L6;
+    goto __pyx_L9;
   }
 
-  /* "simplestart/ss_core/component.py":182
+  /* "simplestart/ss_core/component.py":208
  *                 comp_page = config.cp
  *         else:
  *             comp_page = "shared" if is_shared else config.cp             # <<<<<<<<<<<<<<
@@ -7560,96 +7737,96 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
  *         entry = {
 */
   /*else*/ {
-    __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_is_shared); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 182, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_v_is_shared); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 208, __pyx_L1_error)
     if (__pyx_t_8) {
       __Pyx_INCREF(__pyx_mstate_global->__pyx_n_u_shared);
-      __pyx_t_6 = __pyx_mstate_global->__pyx_n_u_shared;
+      __pyx_t_4 = __pyx_mstate_global->__pyx_n_u_shared;
     } else {
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_config, __pyx_mstate_global->__pyx_n_u_cp); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 182, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_config, __pyx_mstate_global->__pyx_n_u_cp); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 208, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_6 = __pyx_t_1;
+      __pyx_t_4 = __pyx_t_1;
       __pyx_t_1 = 0;
     }
-    __pyx_v_comp_page = __pyx_t_6;
-    __pyx_t_6 = 0;
+    __pyx_v_comp_page = __pyx_t_4;
+    __pyx_t_4 = 0;
   }
-  __pyx_L6:;
+  __pyx_L9:;
 
-  /* "simplestart/ss_core/component.py":185
+  /* "simplestart/ss_core/component.py":211
  * 
  *         entry = {
  *             "id": component_id,             # <<<<<<<<<<<<<<
  *             "type": type,
  *             "content": content,
 */
-  __pyx_t_6 = __Pyx_PyDict_NewPresized(10); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 185, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_6);
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_id, __pyx_v_component_id) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyDict_NewPresized(10); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 211, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_4);
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_id, __pyx_v_component_id) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":186
+  /* "simplestart/ss_core/component.py":212
  *         entry = {
  *             "id": component_id,
  *             "type": type,             # <<<<<<<<<<<<<<
  *             "content": content,
  *             "handlers": handlers,
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_type, __pyx_v_type) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_type, __pyx_v_type) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":187
+  /* "simplestart/ss_core/component.py":213
  *             "id": component_id,
  *             "type": type,
  *             "content": content,             # <<<<<<<<<<<<<<
  *             "handlers": handlers,
  *             "page": comp_page,  #
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_content, __pyx_v_content) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_content, __pyx_v_content) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":188
+  /* "simplestart/ss_core/component.py":214
  *             "type": type,
  *             "content": content,
  *             "handlers": handlers,             # <<<<<<<<<<<<<<
  *             "page": comp_page,  #
  *             "container": container,
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_handlers, __pyx_v_handlers) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_handlers, __pyx_v_handlers) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":189
+  /* "simplestart/ss_core/component.py":215
  *             "content": content,
  *             "handlers": handlers,
  *             "page": comp_page,  #             # <<<<<<<<<<<<<<
  *             "container": container,
  *             "sec_id": sec_id,
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_page, __pyx_v_comp_page) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_page, __pyx_v_comp_page) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":190
+  /* "simplestart/ss_core/component.py":216
  *             "handlers": handlers,
  *             "page": comp_page,  #
  *             "container": container,             # <<<<<<<<<<<<<<
  *             "sec_id": sec_id,
  *             "conditioner": conditioner,
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_container, __pyx_v_container) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_container, __pyx_v_container) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":191
+  /* "simplestart/ss_core/component.py":217
  *             "page": comp_page,  #
  *             "container": container,
  *             "sec_id": sec_id,             # <<<<<<<<<<<<<<
  *             "conditioner": conditioner,
  *             "lm": str(uuid.uuid4().time),  # lastmodified,
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_sec_id, __pyx_v_sec_id) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_sec_id, __pyx_v_sec_id) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":192
+  /* "simplestart/ss_core/component.py":218
  *             "container": container,
  *             "sec_id": sec_id,
  *             "conditioner": conditioner,             # <<<<<<<<<<<<<<
  *             "lm": str(uuid.uuid4().time),  # lastmodified,
  *             "sent": False  #
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_conditioner, __pyx_v_conditioner) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_conditioner, __pyx_v_conditioner) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":193
+  /* "simplestart/ss_core/component.py":219
  *             "sec_id": sec_id,
  *             "conditioner": conditioner,
  *             "lm": str(uuid.uuid4().time),  # lastmodified,             # <<<<<<<<<<<<<<
@@ -7657,11 +7834,11 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
  *         }
 */
   __pyx_t_5 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 193, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_4);
-  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 193, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 219, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_6);
+  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 219, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
-  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_10))) {
@@ -7679,42 +7856,42 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_10, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 193, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 219, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_time); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 193, __pyx_L1_error)
+  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_time); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 219, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Unicode(__pyx_t_10); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 193, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Unicode(__pyx_t_10); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 219, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_lm, __pyx_t_1) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_lm, __pyx_t_1) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":194
+  /* "simplestart/ss_core/component.py":220
  *             "conditioner": conditioner,
  *             "lm": str(uuid.uuid4().time),  # lastmodified,
  *             "sent": False  #             # <<<<<<<<<<<<<<
  *         }
  *         self.components[component_id] = entry
 */
-  if (PyDict_SetItem(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_sent, Py_False) < (0)) __PYX_ERR(0, 185, __pyx_L1_error)
-  __pyx_v_entry = ((PyObject*)__pyx_t_6);
-  __pyx_t_6 = 0;
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_sent, Py_False) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
+  __pyx_v_entry = ((PyObject*)__pyx_t_4);
+  __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":196
+  /* "simplestart/ss_core/component.py":222
  *             "sent": False  #
  *         }
  *         self.components[component_id] = entry             # <<<<<<<<<<<<<<
  *         return entry
  * 
 */
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 196, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_6);
-  if (unlikely((PyObject_SetItem(__pyx_t_6, __pyx_v_component_id, __pyx_v_entry) < 0))) __PYX_ERR(0, 196, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 222, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_4);
+  if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_v_component_id, __pyx_v_entry) < 0))) __PYX_ERR(0, 222, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":197
+  /* "simplestart/ss_core/component.py":223
  *         }
  *         self.components[component_id] = entry
  *         return entry             # <<<<<<<<<<<<<<
@@ -7726,7 +7903,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   __pyx_r = __pyx_v_entry;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":145
+  /* "simplestart/ss_core/component.py":152
  *             return None
  * 
  *     def add_component(self, type, content=None, handlers=None, conditioner=None):             # <<<<<<<<<<<<<<
@@ -7757,7 +7934,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_4
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":199
+/* "simplestart/ss_core/component.py":225
  *         return entry
  * 
  *     def remove_children_by_pid(self, pid):             # <<<<<<<<<<<<<<
@@ -7806,39 +7983,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_pid,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 199, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 225, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 199, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 225, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 199, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 225, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "remove_children_by_pid", 0) < (0)) __PYX_ERR(0, 199, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "remove_children_by_pid", 0) < (0)) __PYX_ERR(0, 225, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("remove_children_by_pid", 1, 2, 2, i); __PYX_ERR(0, 199, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("remove_children_by_pid", 1, 2, 2, i); __PYX_ERR(0, 225, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 199, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 225, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 199, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 225, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_pid = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("remove_children_by_pid", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 199, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("remove_children_by_pid", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 225, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7859,7 +8036,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":215
+/* "simplestart/ss_core/component.py":241
  *              id
  *         """
  *         def _collect_descendants(cid):             # <<<<<<<<<<<<<<
@@ -7906,32 +8083,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_cid,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 215, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 241, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 215, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 241, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_collect_descendants", 0) < (0)) __PYX_ERR(0, 215, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_collect_descendants", 0) < (0)) __PYX_ERR(0, 241, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_collect_descendants", 1, 1, 1, i); __PYX_ERR(0, 215, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_collect_descendants", 1, 1, 1, i); __PYX_ERR(0, 241, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 215, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 241, __pyx_L3_error)
     }
     __pyx_v_cid = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_collect_descendants", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 215, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_collect_descendants", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 241, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7977,19 +8154,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_core/component.py":216
+  /* "simplestart/ss_core/component.py":242
  *         """
  *         def _collect_descendants(cid):
  *             ids = []             # <<<<<<<<<<<<<<
  *             for xid, comp in self.components.items():
  *                 if comp.get("container") == cid:
 */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 216, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 242, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_ids = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":217
+  /* "simplestart/ss_core/component.py":243
  *         def _collect_descendants(cid):
  *             ids = []
  *             for xid, comp in self.components.items():             # <<<<<<<<<<<<<<
@@ -7997,14 +8174,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
  *                     ids.append(xid)
 */
   __pyx_t_2 = 0;
-  if (unlikely(!__pyx_cur_scope->__pyx_v_self)) { __Pyx_RaiseClosureNameError("self"); __PYX_ERR(0, 217, __pyx_L1_error) }
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 217, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_self)) { __Pyx_RaiseClosureNameError("self"); __PYX_ERR(0, 243, __pyx_L1_error) }
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 243, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   if (unlikely(__pyx_t_5 == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-    __PYX_ERR(0, 217, __pyx_L1_error)
+    __PYX_ERR(0, 243, __pyx_L1_error)
   }
-  __pyx_t_6 = __Pyx_dict_iterator(__pyx_t_5, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_3), (&__pyx_t_4)); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 217, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_dict_iterator(__pyx_t_5, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_3), (&__pyx_t_4)); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 243, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_XDECREF(__pyx_t_1);
@@ -8013,7 +8190,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   while (1) {
     __pyx_t_7 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_3, &__pyx_t_2, &__pyx_t_6, &__pyx_t_5, NULL, __pyx_t_4);
     if (unlikely(__pyx_t_7 == 0)) break;
-    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 217, __pyx_L1_error)
+    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 243, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_XDECREF_SET(__pyx_v_xid, __pyx_t_6);
@@ -8021,7 +8198,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
     __Pyx_XDECREF_SET(__pyx_v_comp, __pyx_t_5);
     __pyx_t_5 = 0;
 
-    /* "simplestart/ss_core/component.py":218
+    /* "simplestart/ss_core/component.py":244
  *             ids = []
  *             for xid, comp in self.components.items():
  *                 if comp.get("container") == cid:             # <<<<<<<<<<<<<<
@@ -8035,38 +8212,38 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
       PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_n_u_container};
       __pyx_t_5 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_8, (2-__pyx_t_8) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 218, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 244, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
-    __pyx_t_6 = PyObject_RichCompare(__pyx_t_5, __pyx_v_cid, Py_EQ); __Pyx_XGOTREF(__pyx_t_6); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 218, __pyx_L1_error)
+    __pyx_t_6 = PyObject_RichCompare(__pyx_t_5, __pyx_v_cid, Py_EQ); __Pyx_XGOTREF(__pyx_t_6); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 244, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_t_6); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 218, __pyx_L1_error)
+    __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_t_6); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 244, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     if (__pyx_t_9) {
 
-      /* "simplestart/ss_core/component.py":219
+      /* "simplestart/ss_core/component.py":245
  *             for xid, comp in self.components.items():
  *                 if comp.get("container") == cid:
  *                     ids.append(xid)             # <<<<<<<<<<<<<<
  *                     ids.extend(_collect_descendants(xid))
  *             return ids
 */
-      __pyx_t_10 = __Pyx_PyList_Append(__pyx_v_ids, __pyx_v_xid); if (unlikely(__pyx_t_10 == ((int)-1))) __PYX_ERR(0, 219, __pyx_L1_error)
+      __pyx_t_10 = __Pyx_PyList_Append(__pyx_v_ids, __pyx_v_xid); if (unlikely(__pyx_t_10 == ((int)-1))) __PYX_ERR(0, 245, __pyx_L1_error)
 
-      /* "simplestart/ss_core/component.py":220
+      /* "simplestart/ss_core/component.py":246
  *                 if comp.get("container") == cid:
  *                     ids.append(xid)
  *                     ids.extend(_collect_descendants(xid))             # <<<<<<<<<<<<<<
  *             return ids
  * 
 */
-      if (unlikely(!__pyx_cur_scope->__pyx_v__collect_descendants)) { __Pyx_RaiseClosureNameError("_collect_descendants"); __PYX_ERR(0, 220, __pyx_L1_error) }
-      __pyx_t_6 = __pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_22remove_children_by_pid__collect_descendants(__pyx_cur_scope->__pyx_v__collect_descendants, __pyx_v_xid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 220, __pyx_L1_error)
+      if (unlikely(!__pyx_cur_scope->__pyx_v__collect_descendants)) { __Pyx_RaiseClosureNameError("_collect_descendants"); __PYX_ERR(0, 246, __pyx_L1_error) }
+      __pyx_t_6 = __pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_22remove_children_by_pid__collect_descendants(__pyx_cur_scope->__pyx_v__collect_descendants, __pyx_v_xid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 246, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
-      __pyx_t_10 = __Pyx_PyList_Extend(__pyx_v_ids, __pyx_t_6); if (unlikely(__pyx_t_10 == ((int)-1))) __PYX_ERR(0, 220, __pyx_L1_error)
+      __pyx_t_10 = __Pyx_PyList_Extend(__pyx_v_ids, __pyx_t_6); if (unlikely(__pyx_t_10 == ((int)-1))) __PYX_ERR(0, 246, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":218
+      /* "simplestart/ss_core/component.py":244
  *             ids = []
  *             for xid, comp in self.components.items():
  *                 if comp.get("container") == cid:             # <<<<<<<<<<<<<<
@@ -8077,7 +8254,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":221
+  /* "simplestart/ss_core/component.py":247
  *                     ids.append(xid)
  *                     ids.extend(_collect_descendants(xid))
  *             return ids             # <<<<<<<<<<<<<<
@@ -8089,7 +8266,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   __pyx_r = __pyx_v_ids;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":215
+  /* "simplestart/ss_core/component.py":241
  *              id
  *         """
  *         def _collect_descendants(cid):             # <<<<<<<<<<<<<<
@@ -8113,7 +8290,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_2
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":199
+/* "simplestart/ss_core/component.py":225
  *         return entry
  * 
  *     def remove_children_by_pid(self, pid):             # <<<<<<<<<<<<<<
@@ -8160,7 +8337,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 199, __pyx_L1_error)
+    __PYX_ERR(0, 225, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -8168,32 +8345,32 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_self);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_self);
 
-  /* "simplestart/ss_core/component.py":215
+  /* "simplestart/ss_core/component.py":241
  *              id
  *         """
  *         def _collect_descendants(cid):             # <<<<<<<<<<<<<<
  *             ids = []
  *             for xid, comp in self.components.items():
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_22remove_children_by_pid_1_collect_descendants, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_remove_children, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 215, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_22remove_children_by_pid_1_collect_descendants, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_remove_children, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 241, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_GIVEREF(__pyx_t_1);
   __pyx_cur_scope->__pyx_v__collect_descendants = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":223
+  /* "simplestart/ss_core/component.py":249
  *             return ids
  * 
  *         to_delete = _collect_descendants(pid)             # <<<<<<<<<<<<<<
  *         for cid in to_delete:
  *             del self.components[cid]
 */
-  __pyx_t_1 = __pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_22remove_children_by_pid__collect_descendants(__pyx_cur_scope->__pyx_v__collect_descendants, __pyx_v_pid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 223, __pyx_L1_error)
+  __pyx_t_1 = __pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_22remove_children_by_pid__collect_descendants(__pyx_cur_scope->__pyx_v__collect_descendants, __pyx_v_pid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 249, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_to_delete = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":224
+  /* "simplestart/ss_core/component.py":250
  * 
  *         to_delete = _collect_descendants(pid)
  *         for cid in to_delete:             # <<<<<<<<<<<<<<
@@ -8205,9 +8382,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __pyx_t_2 = 0;
     __pyx_t_3 = NULL;
   } else {
-    __pyx_t_2 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_to_delete); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 224, __pyx_L1_error)
+    __pyx_t_2 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_to_delete); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 250, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_3 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 224, __pyx_L1_error)
+    __pyx_t_3 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 250, __pyx_L1_error)
   }
   for (;;) {
     if (likely(!__pyx_t_3)) {
@@ -8215,7 +8392,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 224, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 250, __pyx_L1_error)
           #endif
           if (__pyx_t_2 >= __pyx_temp) break;
         }
@@ -8225,7 +8402,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 224, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 250, __pyx_L1_error)
           #endif
           if (__pyx_t_2 >= __pyx_temp) break;
         }
@@ -8236,13 +8413,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
         #endif
         ++__pyx_t_2;
       }
-      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 224, __pyx_L1_error)
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 250, __pyx_L1_error)
     } else {
       __pyx_t_4 = __pyx_t_3(__pyx_t_1);
       if (unlikely(!__pyx_t_4)) {
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
-          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 224, __pyx_L1_error)
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 250, __pyx_L1_error)
           PyErr_Clear();
         }
         break;
@@ -8252,19 +8429,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __Pyx_XDECREF_SET(__pyx_v_cid, __pyx_t_4);
     __pyx_t_4 = 0;
 
-    /* "simplestart/ss_core/component.py":225
+    /* "simplestart/ss_core/component.py":251
  *         to_delete = _collect_descendants(pid)
  *         for cid in to_delete:
  *             del self.components[cid]             # <<<<<<<<<<<<<<
  * 
  *         # onPageEnter  server.py
 */
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 225, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 251, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    if (unlikely((PyObject_DelItem(__pyx_t_4, __pyx_v_cid) < 0))) __PYX_ERR(0, 225, __pyx_L1_error)
+    if (unlikely((PyObject_DelItem(__pyx_t_4, __pyx_v_cid) < 0))) __PYX_ERR(0, 251, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-    /* "simplestart/ss_core/component.py":224
+    /* "simplestart/ss_core/component.py":250
  * 
  *         to_delete = _collect_descendants(pid)
  *         for cid in to_delete:             # <<<<<<<<<<<<<<
@@ -8274,7 +8451,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":228
+  /* "simplestart/ss_core/component.py":254
  * 
  *         # onPageEnter  server.py
  *         if threading.current_thread() is threading.main_thread():             # <<<<<<<<<<<<<<
@@ -8282,9 +8459,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
  *             return to_delete
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_threading); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 228, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_threading); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 254, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_current_thread); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 228, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_current_thread); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 254, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_t_7 = 1;
@@ -8304,13 +8481,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_6, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 228, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 254, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_threading); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 228, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_threading); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 254, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_main_thread); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 228, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_main_thread); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 254, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_t_7 = 1;
@@ -8330,7 +8507,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __pyx_t_6 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 228, __pyx_L1_error)
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 254, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
   }
   __pyx_t_9 = (__pyx_t_1 == __pyx_t_6);
@@ -8338,14 +8515,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   if (__pyx_t_9) {
 
-    /* "simplestart/ss_core/component.py":229
+    /* "simplestart/ss_core/component.py":255
  *         # onPageEnter  server.py
  *         if threading.current_thread() is threading.main_thread():
  *             self.cleared_container_pids.add(pid)             # <<<<<<<<<<<<<<
  *             return to_delete
  * 
 */
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 229, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 255, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __pyx_t_1 = __pyx_t_8;
     __Pyx_INCREF(__pyx_t_1);
@@ -8355,12 +8532,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
       __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_add, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 229, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 255, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
     }
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-    /* "simplestart/ss_core/component.py":230
+    /* "simplestart/ss_core/component.py":256
  *         if threading.current_thread() is threading.main_thread():
  *             self.cleared_container_pids.add(pid)
  *             return to_delete             # <<<<<<<<<<<<<<
@@ -8372,7 +8549,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __pyx_r = __pyx_v_to_delete;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":228
+    /* "simplestart/ss_core/component.py":254
  * 
  *         # onPageEnter  server.py
  *         if threading.current_thread() is threading.main_thread():             # <<<<<<<<<<<<<<
@@ -8381,7 +8558,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
 */
   }
 
-  /* "simplestart/ss_core/component.py":238
+  /* "simplestart/ss_core/component.py":264
  *         #    1 testme1
  *         #    3
  *         try:             # <<<<<<<<<<<<<<
@@ -8397,7 +8574,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __Pyx_XGOTREF(__pyx_t_12);
     /*try:*/ {
 
-      /* "simplestart/ss_core/component.py":239
+      /* "simplestart/ss_core/component.py":265
  *         #    3
  *         try:
  *             from .utils import send_message             # <<<<<<<<<<<<<<
@@ -8406,14 +8583,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
 */
       {
         PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_send_message};
-        __pyx_t_13 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_utils, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_utils, 1); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 239, __pyx_L7_error)
+        __pyx_t_13 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_utils, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_utils, 1); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 265, __pyx_L7_error)
       }
       __pyx_t_6 = __pyx_t_13;
       __Pyx_GOTREF(__pyx_t_6);
       {
         PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_send_message};
         __pyx_t_2 = 0; {
-          __pyx_t_8 = __Pyx_ImportFrom(__pyx_t_6, __pyx_imported_names[__pyx_t_2]); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 239, __pyx_L7_error)
+          __pyx_t_8 = __Pyx_ImportFrom(__pyx_t_6, __pyx_imported_names[__pyx_t_2]); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 265, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_8);
           switch (__pyx_t_2) {
             case 0:
@@ -8427,7 +8604,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":240
+      /* "simplestart/ss_core/component.py":266
  *         try:
  *             from .utils import send_message
  *             send_message("remove_component_children", {"pid": pid})             # <<<<<<<<<<<<<<
@@ -8437,9 +8614,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
       __pyx_t_8 = NULL;
       __Pyx_INCREF(__pyx_v_send_message);
       __pyx_t_1 = __pyx_v_send_message; 
-      __pyx_t_4 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 240, __pyx_L7_error)
+      __pyx_t_4 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 266, __pyx_L7_error)
       __Pyx_GOTREF(__pyx_t_4);
-      if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_pid, __pyx_v_pid) < (0)) __PYX_ERR(0, 240, __pyx_L7_error)
+      if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_pid, __pyx_v_pid) < (0)) __PYX_ERR(0, 266, __pyx_L7_error)
       __pyx_t_7 = 1;
       #if CYTHON_UNPACK_METHODS
       if (unlikely(PyMethod_Check(__pyx_t_1))) {
@@ -8458,12 +8635,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
         __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 240, __pyx_L7_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 266, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":238
+      /* "simplestart/ss_core/component.py":264
  *         #    1 testme1
  *         #    3
  *         try:             # <<<<<<<<<<<<<<
@@ -8482,7 +8659,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-    /* "simplestart/ss_core/component.py":241
+    /* "simplestart/ss_core/component.py":267
  *             from .utils import send_message
  *             send_message("remove_component_children", {"pid": pid})
  *         except Exception as e:             # <<<<<<<<<<<<<<
@@ -8492,7 +8669,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __pyx_t_14 = __Pyx_PyErr_ExceptionMatches(((PyObject *)(((PyTypeObject*)PyExc_Exception))));
     if (__pyx_t_14) {
       __Pyx_AddTraceback("simplestart.ss_core.component.ComponentManager.remove_children_by_pid", __pyx_clineno, __pyx_lineno, __pyx_filename);
-      if (__Pyx_GetException(&__pyx_t_6, &__pyx_t_1, &__pyx_t_4) < 0) __PYX_ERR(0, 241, __pyx_L9_except_error)
+      if (__Pyx_GetException(&__pyx_t_6, &__pyx_t_1, &__pyx_t_4) < 0) __PYX_ERR(0, 267, __pyx_L9_except_error)
       __Pyx_XGOTREF(__pyx_t_6);
       __Pyx_XGOTREF(__pyx_t_1);
       __Pyx_XGOTREF(__pyx_t_4);
@@ -8500,7 +8677,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
       __pyx_v_e = __pyx_t_1;
       /*try:*/ {
 
-        /* "simplestart/ss_core/component.py":243
+        /* "simplestart/ss_core/component.py":269
  *         except Exception as e:
  *             #
  *             print(f"[remove_children_by_pid] : {e}")             # <<<<<<<<<<<<<<
@@ -8508,9 +8685,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
  * 
 */
         __pyx_t_5 = NULL;
-        __pyx_t_15 = __Pyx_PyObject_FormatSimple(__pyx_v_e, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 243, __pyx_L18_error)
+        __pyx_t_15 = __Pyx_PyObject_FormatSimple(__pyx_v_e, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 269, __pyx_L18_error)
         __Pyx_GOTREF(__pyx_t_15);
-        __pyx_t_16 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_remove_children_by_pid, __pyx_t_15); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 243, __pyx_L18_error)
+        __pyx_t_16 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_remove_children_by_pid, __pyx_t_15); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 269, __pyx_L18_error)
         __Pyx_GOTREF(__pyx_t_16);
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
         __pyx_t_7 = 1;
@@ -8519,19 +8696,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
           __pyx_t_8 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_print, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (__pyx_t_7*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 243, __pyx_L18_error)
+          if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 269, __pyx_L18_error)
           __Pyx_GOTREF(__pyx_t_8);
         }
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-        /* "simplestart/ss_core/component.py":244
+        /* "simplestart/ss_core/component.py":270
  *             #
  *             print(f"[remove_children_by_pid] : {e}")
  *             self.cleared_container_pids.add(pid)             # <<<<<<<<<<<<<<
  * 
  *         return to_delete
 */
-        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 244, __pyx_L18_error)
+        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 270, __pyx_L18_error)
         __Pyx_GOTREF(__pyx_t_5);
         __pyx_t_16 = __pyx_t_5;
         __Pyx_INCREF(__pyx_t_16);
@@ -8541,13 +8718,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
           __pyx_t_8 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_add, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_16); __pyx_t_16 = 0;
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 244, __pyx_L18_error)
+          if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 270, __pyx_L18_error)
           __Pyx_GOTREF(__pyx_t_8);
         }
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
       }
 
-      /* "simplestart/ss_core/component.py":241
+      /* "simplestart/ss_core/component.py":267
  *             from .utils import send_message
  *             send_message("remove_component_children", {"pid": pid})
  *         except Exception as e:             # <<<<<<<<<<<<<<
@@ -8601,7 +8778,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     }
     goto __pyx_L9_except_error;
 
-    /* "simplestart/ss_core/component.py":238
+    /* "simplestart/ss_core/component.py":264
  *         #    1 testme1
  *         #    3
  *         try:             # <<<<<<<<<<<<<<
@@ -8622,7 +8799,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
     __pyx_L12_try_end:;
   }
 
-  /* "simplestart/ss_core/component.py":246
+  /* "simplestart/ss_core/component.py":272
  *             self.cleared_container_pids.add(pid)
  * 
  *         return to_delete             # <<<<<<<<<<<<<<
@@ -8634,7 +8811,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
   __pyx_r = __pyx_v_to_delete;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":199
+  /* "simplestart/ss_core/component.py":225
  *         return entry
  * 
  *     def remove_children_by_pid(self, pid):             # <<<<<<<<<<<<<<
@@ -8664,7 +8841,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_6
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":248
+/* "simplestart/ss_core/component.py":274
  *         return to_delete
  * 
  *     def remove_children_by_pid_async(self, pid):             # <<<<<<<<<<<<<<
@@ -8712,39 +8889,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_pid,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 248, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 274, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 248, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 274, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 248, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 274, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "remove_children_by_pid_async", 0) < (0)) __PYX_ERR(0, 248, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "remove_children_by_pid_async", 0) < (0)) __PYX_ERR(0, 274, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("remove_children_by_pid_async", 1, 2, 2, i); __PYX_ERR(0, 248, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("remove_children_by_pid_async", 1, 2, 2, i); __PYX_ERR(0, 274, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 248, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 274, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 248, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 274, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_pid = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("remove_children_by_pid_async", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 248, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("remove_children_by_pid_async", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 274, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8797,7 +8974,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("remove_children_by_pid_async", 0);
 
-  /* "simplestart/ss_core/component.py":249
+  /* "simplestart/ss_core/component.py":275
  * 
  *     def remove_children_by_pid_async(self, pid):
  *         to_delete = self.remove_children_by_pid(pid)             # <<<<<<<<<<<<<<
@@ -8811,13 +8988,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_pid};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_remove_children_by_pid_2, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 249, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 275, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_v_to_delete = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":250
+  /* "simplestart/ss_core/component.py":276
  *     def remove_children_by_pid_async(self, pid):
  *         to_delete = self.remove_children_by_pid(pid)
  *         try:             # <<<<<<<<<<<<<<
@@ -8833,7 +9010,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
     __Pyx_XGOTREF(__pyx_t_6);
     /*try:*/ {
 
-      /* "simplestart/ss_core/component.py":251
+      /* "simplestart/ss_core/component.py":277
  *         to_delete = self.remove_children_by_pid(pid)
  *         try:
  *             from .utils import send_message             # <<<<<<<<<<<<<<
@@ -8842,14 +9019,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
 */
       {
         PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_send_message};
-        __pyx_t_7 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_utils, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_utils, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 251, __pyx_L3_error)
+        __pyx_t_7 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_utils, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_utils, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 277, __pyx_L3_error)
       }
       __pyx_t_1 = __pyx_t_7;
       __Pyx_GOTREF(__pyx_t_1);
       {
         PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_send_message};
         __pyx_t_8 = 0; {
-          __pyx_t_2 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_8]); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 251, __pyx_L3_error)
+          __pyx_t_2 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_8]); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 277, __pyx_L3_error)
           __Pyx_GOTREF(__pyx_t_2);
           switch (__pyx_t_8) {
             case 0:
@@ -8863,7 +9040,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
       }
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":252
+      /* "simplestart/ss_core/component.py":278
  *         try:
  *             from .utils import send_message
  *             send_message("remove_component_children", {"pid": pid})             # <<<<<<<<<<<<<<
@@ -8873,9 +9050,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
       __pyx_t_2 = NULL;
       __Pyx_INCREF(__pyx_v_send_message);
       __pyx_t_9 = __pyx_v_send_message; 
-      __pyx_t_10 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 252, __pyx_L3_error)
+      __pyx_t_10 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 278, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_10);
-      if (PyDict_SetItem(__pyx_t_10, __pyx_mstate_global->__pyx_n_u_pid, __pyx_v_pid) < (0)) __PYX_ERR(0, 252, __pyx_L3_error)
+      if (PyDict_SetItem(__pyx_t_10, __pyx_mstate_global->__pyx_n_u_pid, __pyx_v_pid) < (0)) __PYX_ERR(0, 278, __pyx_L3_error)
       __pyx_t_3 = 1;
       #if CYTHON_UNPACK_METHODS
       if (unlikely(PyMethod_Check(__pyx_t_9))) {
@@ -8894,12 +9071,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
         __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 252, __pyx_L3_error)
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 278, __pyx_L3_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "simplestart/ss_core/component.py":250
+      /* "simplestart/ss_core/component.py":276
  *     def remove_children_by_pid_async(self, pid):
  *         to_delete = self.remove_children_by_pid(pid)
  *         try:             # <<<<<<<<<<<<<<
@@ -8917,7 +9094,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-    /* "simplestart/ss_core/component.py":253
+    /* "simplestart/ss_core/component.py":279
  *             from .utils import send_message
  *             send_message("remove_component_children", {"pid": pid})
  *         except Exception as e:             # <<<<<<<<<<<<<<
@@ -8927,7 +9104,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
     __pyx_t_11 = __Pyx_PyErr_ExceptionMatches(((PyObject *)(((PyTypeObject*)PyExc_Exception))));
     if (__pyx_t_11) {
       __Pyx_AddTraceback("simplestart.ss_core.component.ComponentManager.remove_children_by_pid_async", __pyx_clineno, __pyx_lineno, __pyx_filename);
-      if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_9, &__pyx_t_10) < 0) __PYX_ERR(0, 253, __pyx_L5_except_error)
+      if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_9, &__pyx_t_10) < 0) __PYX_ERR(0, 279, __pyx_L5_except_error)
       __Pyx_XGOTREF(__pyx_t_1);
       __Pyx_XGOTREF(__pyx_t_9);
       __Pyx_XGOTREF(__pyx_t_10);
@@ -8935,7 +9112,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
       __pyx_v_e = __pyx_t_9;
       /*try:*/ {
 
-        /* "simplestart/ss_core/component.py":254
+        /* "simplestart/ss_core/component.py":280
  *             send_message("remove_component_children", {"pid": pid})
  *         except Exception as e:
  *             print(f"[remove_children_by_pid_async] : {e}")             # <<<<<<<<<<<<<<
@@ -8943,9 +9120,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
  * 
 */
         __pyx_t_12 = NULL;
-        __pyx_t_13 = __Pyx_PyObject_FormatSimple(__pyx_v_e, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 254, __pyx_L14_error)
+        __pyx_t_13 = __Pyx_PyObject_FormatSimple(__pyx_v_e, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 280, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_13);
-        __pyx_t_14 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_remove_children_by_pid_async, __pyx_t_13); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 254, __pyx_L14_error)
+        __pyx_t_14 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_kp_u_remove_children_by_pid_async, __pyx_t_13); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 280, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_14);
         __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
         __pyx_t_3 = 1;
@@ -8954,13 +9131,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
           __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_print, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 254, __pyx_L14_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 280, __pyx_L14_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
       }
 
-      /* "simplestart/ss_core/component.py":253
+      /* "simplestart/ss_core/component.py":279
  *             from .utils import send_message
  *             send_message("remove_component_children", {"pid": pid})
  *         except Exception as e:             # <<<<<<<<<<<<<<
@@ -9014,7 +9191,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
     }
     goto __pyx_L5_except_error;
 
-    /* "simplestart/ss_core/component.py":250
+    /* "simplestart/ss_core/component.py":276
  *     def remove_children_by_pid_async(self, pid):
  *         to_delete = self.remove_children_by_pid(pid)
  *         try:             # <<<<<<<<<<<<<<
@@ -9035,7 +9212,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
     __pyx_L8_try_end:;
   }
 
-  /* "simplestart/ss_core/component.py":255
+  /* "simplestart/ss_core/component.py":281
  *         except Exception as e:
  *             print(f"[remove_children_by_pid_async] : {e}")
  *         return to_delete             # <<<<<<<<<<<<<<
@@ -9047,7 +9224,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
   __pyx_r = __pyx_v_to_delete;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":248
+  /* "simplestart/ss_core/component.py":274
  *         return to_delete
  * 
  *     def remove_children_by_pid_async(self, pid):             # <<<<<<<<<<<<<<
@@ -9075,7 +9252,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_8
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":257
+/* "simplestart/ss_core/component.py":283
  *         return to_delete
  * 
  *     def get_cleared_pids(self):             # <<<<<<<<<<<<<<
@@ -9122,32 +9299,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 257, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 283, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 257, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 283, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_cleared_pids", 0) < (0)) __PYX_ERR(0, 257, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_cleared_pids", 0) < (0)) __PYX_ERR(0, 283, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_cleared_pids", 1, 1, 1, i); __PYX_ERR(0, 257, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_cleared_pids", 1, 1, 1, i); __PYX_ERR(0, 283, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 257, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 283, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get_cleared_pids", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 257, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get_cleared_pids", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 283, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9181,29 +9358,29 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get_cleared_pids", 0);
 
-  /* "simplestart/ss_core/component.py":258
+  /* "simplestart/ss_core/component.py":284
  * 
  *     def get_cleared_pids(self):
  *         pids = list(self.cleared_container_pids)             # <<<<<<<<<<<<<<
  *         self.cleared_container_pids.clear()
  *         return pids
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 258, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 284, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PySequence_ListKeepNew(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 258, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PySequence_ListKeepNew(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 284, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_pids = ((PyObject*)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":259
+  /* "simplestart/ss_core/component.py":285
  *     def get_cleared_pids(self):
  *         pids = list(self.cleared_container_pids)
  *         self.cleared_container_pids.clear()             # <<<<<<<<<<<<<<
  *         return pids
  * 
 */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 259, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_cleared_container_pids); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 285, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_t_1 = __pyx_t_3;
   __Pyx_INCREF(__pyx_t_1);
@@ -9213,12 +9390,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     __pyx_t_2 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_clear, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 259, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 285, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":260
+  /* "simplestart/ss_core/component.py":286
  *         pids = list(self.cleared_container_pids)
  *         self.cleared_container_pids.clear()
  *         return pids             # <<<<<<<<<<<<<<
@@ -9230,7 +9407,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   __pyx_r = __pyx_v_pids;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":257
+  /* "simplestart/ss_core/component.py":283
  *         return to_delete
  * 
  *     def get_cleared_pids(self):             # <<<<<<<<<<<<<<
@@ -9252,7 +9429,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":262
+/* "simplestart/ss_core/component.py":288
  *         return pids
  * 
  *     def is_component_active(self, id, state):             # <<<<<<<<<<<<<<
@@ -9302,38 +9479,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_id,&__pyx_mstate_global->__pyx_n_u_state,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 262, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 288, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 262, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 288, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 262, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 288, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 262, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 288, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "is_component_active", 0) < (0)) __PYX_ERR(0, 262, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "is_component_active", 0) < (0)) __PYX_ERR(0, 288, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("is_component_active", 1, 3, 3, i); __PYX_ERR(0, 262, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("is_component_active", 1, 3, 3, i); __PYX_ERR(0, 288, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 262, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 288, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 262, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 288, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 262, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 288, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_id = values[1];
@@ -9341,7 +9518,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("is_component_active", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 262, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("is_component_active", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 288, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9383,7 +9560,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   __Pyx_RefNannySetupContext("is_component_active", 0);
   __Pyx_INCREF(__pyx_v_id);
 
-  /* "simplestart/ss_core/component.py":273
+  /* "simplestart/ss_core/component.py":299
  * 
  *         """
  *         if isinstance(id, dict):             # <<<<<<<<<<<<<<
@@ -9393,7 +9570,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   __pyx_t_1 = PyDict_Check(__pyx_v_id); 
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":274
+    /* "simplestart/ss_core/component.py":300
  *         """
  *         if isinstance(id, dict):
  *             item = id             # <<<<<<<<<<<<<<
@@ -9403,19 +9580,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     __Pyx_INCREF(__pyx_v_id);
     __pyx_v_item = __pyx_v_id;
 
-    /* "simplestart/ss_core/component.py":275
+    /* "simplestart/ss_core/component.py":301
  *         if isinstance(id, dict):
  *             item = id
  *             id = item["id"]             # <<<<<<<<<<<<<<
  * 
  *         if id not in self.components:
 */
-    __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_item, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 275, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_item, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 301, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF_SET(__pyx_v_id, __pyx_t_2);
     __pyx_t_2 = 0;
 
-    /* "simplestart/ss_core/component.py":273
+    /* "simplestart/ss_core/component.py":299
  * 
  *         """
  *         if isinstance(id, dict):             # <<<<<<<<<<<<<<
@@ -9424,20 +9601,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
   }
 
-  /* "simplestart/ss_core/component.py":277
+  /* "simplestart/ss_core/component.py":303
  *             id = item["id"]
  * 
  *         if id not in self.components:             # <<<<<<<<<<<<<<
  *             return False
  * 
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 277, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 303, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_v_id, __pyx_t_2, Py_NE)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 277, __pyx_L1_error)
+  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_v_id, __pyx_t_2, Py_NE)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 303, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":278
+    /* "simplestart/ss_core/component.py":304
  * 
  *         if id not in self.components:
  *             return False             # <<<<<<<<<<<<<<
@@ -9449,7 +9626,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     __pyx_r = Py_False;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":277
+    /* "simplestart/ss_core/component.py":303
  *             id = item["id"]
  * 
  *         if id not in self.components:             # <<<<<<<<<<<<<<
@@ -9458,35 +9635,35 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
   }
 
-  /* "simplestart/ss_core/component.py":280
+  /* "simplestart/ss_core/component.py":306
  *             return False
  * 
  *         component = self.components[id]             # <<<<<<<<<<<<<<
  *         if component["container"]:  # If it's a child component, check that its parent is active
  *             if not self.is_component_active(component["container"], state):
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 280, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 306, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_id); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 280, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_id); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 306, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_v_component = __pyx_t_3;
   __pyx_t_3 = 0;
 
-  /* "simplestart/ss_core/component.py":281
+  /* "simplestart/ss_core/component.py":307
  * 
  *         component = self.components[id]
  *         if component["container"]:  # If it's a child component, check that its parent is active             # <<<<<<<<<<<<<<
  *             if not self.is_component_active(component["container"], state):
  *                 return False  # If not active, the child is also not active
 */
-  __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_container); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 281, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_container); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 307, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 281, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 307, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":282
+    /* "simplestart/ss_core/component.py":308
  *         component = self.components[id]
  *         if component["container"]:  # If it's a child component, check that its parent is active
  *             if not self.is_component_active(component["container"], state):             # <<<<<<<<<<<<<<
@@ -9495,7 +9672,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
     __pyx_t_2 = __pyx_v_self;
     __Pyx_INCREF(__pyx_t_2);
-    __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_container); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 282, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_container); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 308, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __pyx_t_5 = 0;
     {
@@ -9503,15 +9680,15 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_is_component_active, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 282, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 308, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
-    __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 282, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 308, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __pyx_t_6 = (!__pyx_t_1);
     if (__pyx_t_6) {
 
-      /* "simplestart/ss_core/component.py":283
+      /* "simplestart/ss_core/component.py":309
  *         if component["container"]:  # If it's a child component, check that its parent is active
  *             if not self.is_component_active(component["container"], state):
  *                 return False  # If not active, the child is also not active             # <<<<<<<<<<<<<<
@@ -9523,7 +9700,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
       __pyx_r = Py_False;
       goto __pyx_L0;
 
-      /* "simplestart/ss_core/component.py":282
+      /* "simplestart/ss_core/component.py":308
  *         component = self.components[id]
  *         if component["container"]:  # If it's a child component, check that its parent is active
  *             if not self.is_component_active(component["container"], state):             # <<<<<<<<<<<<<<
@@ -9532,7 +9709,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
     }
 
-    /* "simplestart/ss_core/component.py":281
+    /* "simplestart/ss_core/component.py":307
  * 
  *         component = self.components[id]
  *         if component["container"]:  # If it's a child component, check that its parent is active             # <<<<<<<<<<<<<<
@@ -9541,63 +9718,63 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
   }
 
-  /* "simplestart/ss_core/component.py":290
+  /* "simplestart/ss_core/component.py":316
  *         #  CoreVuetify.vue  v-show="visible"
  * 
  *         if component["conditioner"]:             # <<<<<<<<<<<<<<
  *             event = component["content"]["options"]  #
  * 
 */
-  __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 290, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 316, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 290, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 316, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   if (__pyx_t_6) {
 
-    /* "simplestart/ss_core/component.py":291
+    /* "simplestart/ss_core/component.py":317
  * 
  *         if component["conditioner"]:
  *             event = component["content"]["options"]  #             # <<<<<<<<<<<<<<
  * 
  *             argcount = component["conditioner"].__code__.co_argcount
 */
-    __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 291, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 317, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 291, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 317, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __pyx_v_event = __pyx_t_4;
     __pyx_t_4 = 0;
 
-    /* "simplestart/ss_core/component.py":293
+    /* "simplestart/ss_core/component.py":319
  *             event = component["content"]["options"]  #
  * 
  *             argcount = component["conditioner"].__code__.co_argcount             # <<<<<<<<<<<<<<
  * 
  *             if argcount == 0:  #  def conditioner()  event
 */
-    __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 319, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_code); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_code); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 319, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_co_argcount); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_co_argcount); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 319, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __pyx_v_argcount = __pyx_t_4;
     __pyx_t_4 = 0;
 
-    /* "simplestart/ss_core/component.py":295
+    /* "simplestart/ss_core/component.py":321
  *             argcount = component["conditioner"].__code__.co_argcount
  * 
  *             if argcount == 0:  #  def conditioner()  event             # <<<<<<<<<<<<<<
  *                 func_res = component["conditioner"]()
  *             else:
 */
-    __pyx_t_6 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_argcount, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 295, __pyx_L1_error)
+    __pyx_t_6 = (__Pyx_PyLong_BoolEqObjC(__pyx_v_argcount, __pyx_mstate_global->__pyx_int_0, 0, 0)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 321, __pyx_L1_error)
     if (__pyx_t_6) {
 
-      /* "simplestart/ss_core/component.py":296
+      /* "simplestart/ss_core/component.py":322
  * 
  *             if argcount == 0:  #  def conditioner()  event
  *                 func_res = component["conditioner"]()             # <<<<<<<<<<<<<<
@@ -9605,7 +9782,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
  *                 func_res = component["conditioner"](event)
 */
       __pyx_t_3 = NULL;
-      __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 296, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 322, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __pyx_t_5 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -9624,13 +9801,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
         __pyx_t_4 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 296, __pyx_L1_error)
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 322, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
       }
       __pyx_v_func_res = __pyx_t_4;
       __pyx_t_4 = 0;
 
-      /* "simplestart/ss_core/component.py":295
+      /* "simplestart/ss_core/component.py":321
  *             argcount = component["conditioner"].__code__.co_argcount
  * 
  *             if argcount == 0:  #  def conditioner()  event             # <<<<<<<<<<<<<<
@@ -9640,7 +9817,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
       goto __pyx_L8;
     }
 
-    /* "simplestart/ss_core/component.py":298
+    /* "simplestart/ss_core/component.py":324
  *                 func_res = component["conditioner"]()
  *             else:
  *                 func_res = component["conditioner"](event)             # <<<<<<<<<<<<<<
@@ -9649,7 +9826,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
     /*else*/ {
       __pyx_t_2 = NULL;
-      __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 298, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_conditioner); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 324, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __pyx_t_5 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -9668,7 +9845,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
         __pyx_t_4 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 298, __pyx_L1_error)
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 324, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
       }
       __pyx_v_func_res = __pyx_t_4;
@@ -9676,24 +9853,24 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     }
     __pyx_L8:;
 
-    /* "simplestart/ss_core/component.py":300
+    /* "simplestart/ss_core/component.py":326
  *                 func_res = component["conditioner"](event)
  * 
  *             if func_res:  #             # <<<<<<<<<<<<<<
  *                 if component["content"].get("when_condition") == False:
  *                     component["content"]["when_condition"] = True
 */
-    __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_v_func_res); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 300, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_v_func_res); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 326, __pyx_L1_error)
     if (__pyx_t_6) {
 
-      /* "simplestart/ss_core/component.py":301
+      /* "simplestart/ss_core/component.py":327
  * 
  *             if func_res:  #
  *                 if component["content"].get("when_condition") == False:             # <<<<<<<<<<<<<<
  *                     component["content"]["when_condition"] = True
  *                     component["sent"] = False  # update
 */
-      __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 301, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 327, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __pyx_t_3 = __pyx_t_2;
       __Pyx_INCREF(__pyx_t_3);
@@ -9703,37 +9880,37 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
         __pyx_t_4 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 301, __pyx_L1_error)
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 327, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
       }
-      __pyx_t_2 = PyObject_RichCompare(__pyx_t_4, Py_False, Py_EQ); __Pyx_XGOTREF(__pyx_t_2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 301, __pyx_L1_error)
+      __pyx_t_2 = PyObject_RichCompare(__pyx_t_4, Py_False, Py_EQ); __Pyx_XGOTREF(__pyx_t_2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 327, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-      __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 301, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 327, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
       if (__pyx_t_6) {
 
-        /* "simplestart/ss_core/component.py":302
+        /* "simplestart/ss_core/component.py":328
  *             if func_res:  #
  *                 if component["content"].get("when_condition") == False:
  *                     component["content"]["when_condition"] = True             # <<<<<<<<<<<<<<
  *                     component["sent"] = False  # update
  *                     component["lm"] = str(uuid.uuid4().time)  # update
 */
-        __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 302, __pyx_L1_error)
+        __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 328, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_2);
-        if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_when_condition, Py_True) < 0))) __PYX_ERR(0, 302, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_when_condition, Py_True) < 0))) __PYX_ERR(0, 328, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-        /* "simplestart/ss_core/component.py":303
+        /* "simplestart/ss_core/component.py":329
  *                 if component["content"].get("when_condition") == False:
  *                     component["content"]["when_condition"] = True
  *                     component["sent"] = False  # update             # <<<<<<<<<<<<<<
  *                     component["lm"] = str(uuid.uuid4().time)  # update
  *             else:  #
 */
-        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_sent, Py_False) < 0))) __PYX_ERR(0, 303, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_sent, Py_False) < 0))) __PYX_ERR(0, 329, __pyx_L1_error)
 
-        /* "simplestart/ss_core/component.py":304
+        /* "simplestart/ss_core/component.py":330
  *                     component["content"]["when_condition"] = True
  *                     component["sent"] = False  # update
  *                     component["lm"] = str(uuid.uuid4().time)  # update             # <<<<<<<<<<<<<<
@@ -9741,9 +9918,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
  *                 if component["content"].get("when_condition") == True:
 */
         __pyx_t_4 = NULL;
-        __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 304, __pyx_L1_error)
+        __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 330, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 304, __pyx_L1_error)
+        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 330, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_7);
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         __pyx_t_5 = 1;
@@ -9763,19 +9940,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
           __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_7, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 304, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 330, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
-        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_time); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 304, __pyx_L1_error)
+        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_time); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 330, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_7);
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-        __pyx_t_2 = __Pyx_PyObject_Unicode(__pyx_t_7); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 304, __pyx_L1_error)
+        __pyx_t_2 = __Pyx_PyObject_Unicode(__pyx_t_7); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 330, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_2);
         __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_lm, __pyx_t_2) < 0))) __PYX_ERR(0, 304, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_lm, __pyx_t_2) < 0))) __PYX_ERR(0, 330, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-        /* "simplestart/ss_core/component.py":301
+        /* "simplestart/ss_core/component.py":327
  * 
  *             if func_res:  #
  *                 if component["content"].get("when_condition") == False:             # <<<<<<<<<<<<<<
@@ -9784,7 +9961,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
       }
 
-      /* "simplestart/ss_core/component.py":300
+      /* "simplestart/ss_core/component.py":326
  *                 func_res = component["conditioner"](event)
  * 
  *             if func_res:  #             # <<<<<<<<<<<<<<
@@ -9794,7 +9971,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
       goto __pyx_L9;
     }
 
-    /* "simplestart/ss_core/component.py":306
+    /* "simplestart/ss_core/component.py":332
  *                     component["lm"] = str(uuid.uuid4().time)  # update
  *             else:  #
  *                 if component["content"].get("when_condition") == True:             # <<<<<<<<<<<<<<
@@ -9802,7 +9979,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
  *                     component["sent"] = False  # update
 */
     /*else*/ {
-      __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 306, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 332, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       __pyx_t_7 = __pyx_t_4;
       __Pyx_INCREF(__pyx_t_7);
@@ -9812,37 +9989,37 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
         __pyx_t_2 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 306, __pyx_L1_error)
+        if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 332, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_2);
       }
-      __pyx_t_4 = PyObject_RichCompare(__pyx_t_2, Py_True, Py_EQ); __Pyx_XGOTREF(__pyx_t_4); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 306, __pyx_L1_error)
+      __pyx_t_4 = PyObject_RichCompare(__pyx_t_2, Py_True, Py_EQ); __Pyx_XGOTREF(__pyx_t_4); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 332, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-      __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_4); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 306, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_4); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 332, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
       if (__pyx_t_6) {
 
-        /* "simplestart/ss_core/component.py":307
+        /* "simplestart/ss_core/component.py":333
  *             else:  #
  *                 if component["content"].get("when_condition") == True:
  *                     component["content"]["when_condition"] = False             # <<<<<<<<<<<<<<
  *                     component["sent"] = False  # update
  *                     component["lm"] = str(uuid.uuid4().time)  # update
 */
-        __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 307, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 333, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
-        if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_when_condition, Py_False) < 0))) __PYX_ERR(0, 307, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_when_condition, Py_False) < 0))) __PYX_ERR(0, 333, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "simplestart/ss_core/component.py":308
+        /* "simplestart/ss_core/component.py":334
  *                 if component["content"].get("when_condition") == True:
  *                     component["content"]["when_condition"] = False
  *                     component["sent"] = False  # update             # <<<<<<<<<<<<<<
  *                     component["lm"] = str(uuid.uuid4().time)  # update
  * 
 */
-        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_sent, Py_False) < 0))) __PYX_ERR(0, 308, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_sent, Py_False) < 0))) __PYX_ERR(0, 334, __pyx_L1_error)
 
-        /* "simplestart/ss_core/component.py":309
+        /* "simplestart/ss_core/component.py":335
  *                     component["content"]["when_condition"] = False
  *                     component["sent"] = False  # update
  *                     component["lm"] = str(uuid.uuid4().time)  # update             # <<<<<<<<<<<<<<
@@ -9850,9 +10027,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
  *         return True
 */
         __pyx_t_2 = NULL;
-        __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 335, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_7);
-        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 335, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
         __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         __pyx_t_5 = 1;
@@ -9872,19 +10049,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
           __pyx_t_4 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 309, __pyx_L1_error)
+          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 335, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
         }
-        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_time); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_time); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 335, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-        __pyx_t_4 = __Pyx_PyObject_Unicode(__pyx_t_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 309, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_Unicode(__pyx_t_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 335, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_lm, __pyx_t_4) < 0))) __PYX_ERR(0, 309, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_lm, __pyx_t_4) < 0))) __PYX_ERR(0, 335, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "simplestart/ss_core/component.py":306
+        /* "simplestart/ss_core/component.py":332
  *                     component["lm"] = str(uuid.uuid4().time)  # update
  *             else:  #
  *                 if component["content"].get("when_condition") == True:             # <<<<<<<<<<<<<<
@@ -9895,7 +10072,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     }
     __pyx_L9:;
 
-    /* "simplestart/ss_core/component.py":290
+    /* "simplestart/ss_core/component.py":316
  *         #  CoreVuetify.vue  v-show="visible"
  * 
  *         if component["conditioner"]:             # <<<<<<<<<<<<<<
@@ -9904,7 +10081,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
   }
 
-  /* "simplestart/ss_core/component.py":311
+  /* "simplestart/ss_core/component.py":337
  *                     component["lm"] = str(uuid.uuid4().time)  # update
  * 
  *         return True             # <<<<<<<<<<<<<<
@@ -9916,7 +10093,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   __pyx_r = Py_True;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":262
+  /* "simplestart/ss_core/component.py":288
  *         return pids
  * 
  *     def is_component_active(self, id, state):             # <<<<<<<<<<<<<<
@@ -9944,7 +10121,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":314
+/* "simplestart/ss_core/component.py":340
  * 
  *     #
  *     def get_active(self, state, current_page=None):             # <<<<<<<<<<<<<<
@@ -9994,41 +10171,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_state,&__pyx_mstate_global->__pyx_n_u_current_page,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 314, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 340, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 314, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 340, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 314, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 340, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 314, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 340, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_active", 0) < (0)) __PYX_ERR(0, 314, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_active", 0) < (0)) __PYX_ERR(0, 340, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_active", 0, 2, 3, i); __PYX_ERR(0, 314, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_active", 0, 2, 3, i); __PYX_ERR(0, 340, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 314, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 340, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 314, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 340, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 314, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 340, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -10040,7 +10217,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get_active", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 314, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get_active", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 340, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10085,19 +10262,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get_active", 0);
 
-  /* "simplestart/ss_core/component.py":325
+  /* "simplestart/ss_core/component.py":351
  * 
  *         """
  *         active_components = {}             # <<<<<<<<<<<<<<
  *         for id, component in self.components.items():
  *             #
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 325, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 351, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_active_components = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":326
+  /* "simplestart/ss_core/component.py":352
  *         """
  *         active_components = {}
  *         for id, component in self.components.items():             # <<<<<<<<<<<<<<
@@ -10105,13 +10282,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
  *             # page="shared"
 */
   __pyx_t_2 = 0;
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 326, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_components); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 352, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   if (unlikely(__pyx_t_5 == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-    __PYX_ERR(0, 326, __pyx_L1_error)
+    __PYX_ERR(0, 352, __pyx_L1_error)
   }
-  __pyx_t_6 = __Pyx_dict_iterator(__pyx_t_5, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_3), (&__pyx_t_4)); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 326, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_dict_iterator(__pyx_t_5, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_3), (&__pyx_t_4)); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 352, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_XDECREF(__pyx_t_1);
@@ -10120,7 +10297,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   while (1) {
     __pyx_t_7 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_3, &__pyx_t_2, &__pyx_t_6, &__pyx_t_5, NULL, __pyx_t_4);
     if (unlikely(__pyx_t_7 == 0)) break;
-    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 326, __pyx_L1_error)
+    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 352, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_XDECREF_SET(__pyx_v_id, __pyx_t_6);
@@ -10128,7 +10305,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     __Pyx_XDECREF_SET(__pyx_v_component, __pyx_t_5);
     __pyx_t_5 = 0;
 
-    /* "simplestart/ss_core/component.py":329
+    /* "simplestart/ss_core/component.py":355
  *             #
  *             # page="shared"
  *             if current_page is not None:             # <<<<<<<<<<<<<<
@@ -10138,7 +10315,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
     __pyx_t_8 = (__pyx_v_current_page != Py_None);
     if (__pyx_t_8) {
 
-      /* "simplestart/ss_core/component.py":330
+      /* "simplestart/ss_core/component.py":356
  *             # page="shared"
  *             if current_page is not None:
  *                 comp_page = component.get("page")             # <<<<<<<<<<<<<<
@@ -10152,33 +10329,33 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
         PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_mstate_global->__pyx_n_u_page};
         __pyx_t_5 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_9, (2-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 330, __pyx_L1_error)
+        if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 356, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
       }
       __Pyx_XDECREF_SET(__pyx_v_comp_page, __pyx_t_5);
       __pyx_t_5 = 0;
 
-      /* "simplestart/ss_core/component.py":332
+      /* "simplestart/ss_core/component.py":358
  *                 comp_page = component.get("page")
  *                 # page="shared"
  *                 if comp_page != "shared" and comp_page != current_page:             # <<<<<<<<<<<<<<
  *                     continue
  * 
 */
-      __pyx_t_10 = (__Pyx_PyUnicode_Equals(__pyx_v_comp_page, __pyx_mstate_global->__pyx_n_u_shared, Py_NE)); if (unlikely((__pyx_t_10 < 0))) __PYX_ERR(0, 332, __pyx_L1_error)
+      __pyx_t_10 = (__Pyx_PyUnicode_Equals(__pyx_v_comp_page, __pyx_mstate_global->__pyx_n_u_shared, Py_NE)); if (unlikely((__pyx_t_10 < 0))) __PYX_ERR(0, 358, __pyx_L1_error)
       if (__pyx_t_10) {
       } else {
         __pyx_t_8 = __pyx_t_10;
         goto __pyx_L7_bool_binop_done;
       }
-      __pyx_t_5 = PyObject_RichCompare(__pyx_v_comp_page, __pyx_v_current_page, Py_NE); __Pyx_XGOTREF(__pyx_t_5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 332, __pyx_L1_error)
-      __pyx_t_10 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_10 < 0))) __PYX_ERR(0, 332, __pyx_L1_error)
+      __pyx_t_5 = PyObject_RichCompare(__pyx_v_comp_page, __pyx_v_current_page, Py_NE); __Pyx_XGOTREF(__pyx_t_5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 358, __pyx_L1_error)
+      __pyx_t_10 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_10 < 0))) __PYX_ERR(0, 358, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __pyx_t_8 = __pyx_t_10;
       __pyx_L7_bool_binop_done:;
       if (__pyx_t_8) {
 
-        /* "simplestart/ss_core/component.py":333
+        /* "simplestart/ss_core/component.py":359
  *                 # page="shared"
  *                 if comp_page != "shared" and comp_page != current_page:
  *                     continue             # <<<<<<<<<<<<<<
@@ -10187,7 +10364,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
         goto __pyx_L3_continue;
 
-        /* "simplestart/ss_core/component.py":332
+        /* "simplestart/ss_core/component.py":358
  *                 comp_page = component.get("page")
  *                 # page="shared"
  *                 if comp_page != "shared" and comp_page != current_page:             # <<<<<<<<<<<<<<
@@ -10196,7 +10373,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
       }
 
-      /* "simplestart/ss_core/component.py":329
+      /* "simplestart/ss_core/component.py":355
  *             #
  *             # page="shared"
  *             if current_page is not None:             # <<<<<<<<<<<<<<
@@ -10205,7 +10382,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
     }
 
-    /* "simplestart/ss_core/component.py":335
+    /* "simplestart/ss_core/component.py":361
  *                     continue
  * 
  *             if self.is_component_active(id, state):             # <<<<<<<<<<<<<<
@@ -10219,23 +10396,23 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
       PyObject *__pyx_callargs[3] = {__pyx_t_6, __pyx_v_id, __pyx_v_state};
       __pyx_t_5 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_is_component_active, __pyx_callargs+__pyx_t_9, (3-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 335, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 361, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
-    __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 335, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 361, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     if (__pyx_t_8) {
 
-      /* "simplestart/ss_core/component.py":336
+      /* "simplestart/ss_core/component.py":362
  * 
  *             if self.is_component_active(id, state):
  *                 active_components[id] = component             # <<<<<<<<<<<<<<
  *             else:
  *                 placeholder = {
 */
-      if (unlikely((PyDict_SetItem(__pyx_v_active_components, __pyx_v_id, __pyx_v_component) < 0))) __PYX_ERR(0, 336, __pyx_L1_error)
+      if (unlikely((PyDict_SetItem(__pyx_v_active_components, __pyx_v_id, __pyx_v_component) < 0))) __PYX_ERR(0, 362, __pyx_L1_error)
 
-      /* "simplestart/ss_core/component.py":335
+      /* "simplestart/ss_core/component.py":361
  *                     continue
  * 
  *             if self.is_component_active(id, state):             # <<<<<<<<<<<<<<
@@ -10245,7 +10422,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
       goto __pyx_L9;
     }
 
-    /* "simplestart/ss_core/component.py":338
+    /* "simplestart/ss_core/component.py":364
  *                 active_components[id] = component
  *             else:
  *                 placeholder = {             # <<<<<<<<<<<<<<
@@ -10254,63 +10431,63 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
 */
     /*else*/ {
 
-      /* "simplestart/ss_core/component.py":339
+      /* "simplestart/ss_core/component.py":365
  *             else:
  *                 placeholder = {
  *                     "id": component["id"],             # <<<<<<<<<<<<<<
  *                     "type": component["type"],
  *                     "placeholder": True,
 */
-      __pyx_t_5 = __Pyx_PyDict_NewPresized(5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 339, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_PyDict_NewPresized(5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 365, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_6 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 339, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 365, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
-      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_id, __pyx_t_6) < (0)) __PYX_ERR(0, 339, __pyx_L1_error)
+      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_id, __pyx_t_6) < (0)) __PYX_ERR(0, 365, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":340
+      /* "simplestart/ss_core/component.py":366
  *                 placeholder = {
  *                     "id": component["id"],
  *                     "type": component["type"],             # <<<<<<<<<<<<<<
  *                     "placeholder": True,
  *                     "page": component["page"],
 */
-      __pyx_t_6 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_type); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 340, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_type); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 366, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
-      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_type, __pyx_t_6) < (0)) __PYX_ERR(0, 339, __pyx_L1_error)
+      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_type, __pyx_t_6) < (0)) __PYX_ERR(0, 365, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":341
+      /* "simplestart/ss_core/component.py":367
  *                     "id": component["id"],
  *                     "type": component["type"],
  *                     "placeholder": True,             # <<<<<<<<<<<<<<
  *                     "page": component["page"],
  *                     "container": component["container"] if "container" in component else None
 */
-      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_placeholder, Py_True) < (0)) __PYX_ERR(0, 339, __pyx_L1_error)
+      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_placeholder, Py_True) < (0)) __PYX_ERR(0, 365, __pyx_L1_error)
 
-      /* "simplestart/ss_core/component.py":342
+      /* "simplestart/ss_core/component.py":368
  *                     "type": component["type"],
  *                     "placeholder": True,
  *                     "page": component["page"],             # <<<<<<<<<<<<<<
  *                     "container": component["container"] if "container" in component else None
  *                 }
 */
-      __pyx_t_6 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_page); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 342, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_page); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 368, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
-      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_page, __pyx_t_6) < (0)) __PYX_ERR(0, 339, __pyx_L1_error)
+      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_page, __pyx_t_6) < (0)) __PYX_ERR(0, 365, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-      /* "simplestart/ss_core/component.py":343
+      /* "simplestart/ss_core/component.py":369
  *                     "placeholder": True,
  *                     "page": component["page"],
  *                     "container": component["container"] if "container" in component else None             # <<<<<<<<<<<<<<
  *                 }
  *                 active_components[id] = placeholder
 */
-      __pyx_t_8 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_container, __pyx_v_component, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 343, __pyx_L1_error)
+      __pyx_t_8 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_container, __pyx_v_component, Py_EQ)); if (unlikely((__pyx_t_8 < 0))) __PYX_ERR(0, 369, __pyx_L1_error)
       if (__pyx_t_8) {
-        __pyx_t_11 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_container); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 343, __pyx_L1_error)
+        __pyx_t_11 = __Pyx_PyObject_Dict_GetItem(__pyx_v_component, __pyx_mstate_global->__pyx_n_u_container); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 369, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
         __pyx_t_6 = __pyx_t_11;
         __pyx_t_11 = 0;
@@ -10318,26 +10495,26 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
         __Pyx_INCREF(Py_None);
         __pyx_t_6 = Py_None;
       }
-      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_container, __pyx_t_6) < (0)) __PYX_ERR(0, 339, __pyx_L1_error)
+      if (PyDict_SetItem(__pyx_t_5, __pyx_mstate_global->__pyx_n_u_container, __pyx_t_6) < (0)) __PYX_ERR(0, 365, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_XDECREF_SET(__pyx_v_placeholder, ((PyObject*)__pyx_t_5));
       __pyx_t_5 = 0;
 
-      /* "simplestart/ss_core/component.py":345
+      /* "simplestart/ss_core/component.py":371
  *                     "container": component["container"] if "container" in component else None
  *                 }
  *                 active_components[id] = placeholder             # <<<<<<<<<<<<<<
  *         return active_components
  * 
 */
-      if (unlikely((PyDict_SetItem(__pyx_v_active_components, __pyx_v_id, __pyx_v_placeholder) < 0))) __PYX_ERR(0, 345, __pyx_L1_error)
+      if (unlikely((PyDict_SetItem(__pyx_v_active_components, __pyx_v_id, __pyx_v_placeholder) < 0))) __PYX_ERR(0, 371, __pyx_L1_error)
     }
     __pyx_L9:;
     __pyx_L3_continue:;
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":346
+  /* "simplestart/ss_core/component.py":372
  *                 }
  *                 active_components[id] = placeholder
  *         return active_components             # <<<<<<<<<<<<<<
@@ -10349,7 +10526,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   __pyx_r = __pyx_v_active_components;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":314
+  /* "simplestart/ss_core/component.py":340
  * 
  *     #
  *     def get_active(self, state, current_page=None):             # <<<<<<<<<<<<<<
@@ -10376,7 +10553,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_16ComponentManager_1
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":370
+/* "simplestart/ss_core/component.py":396
  *         -  props
  *     """
  *     def __init__(self, res, state_bindings=None):             # <<<<<<<<<<<<<<
@@ -10425,41 +10602,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_res,&__pyx_mstate_global->__pyx_n_u_state_bindings,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 370, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 396, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 370, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 396, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 370, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 396, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 370, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 396, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 370, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < (0)) __PYX_ERR(0, 396, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, i); __PYX_ERR(0, 370, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, i); __PYX_ERR(0, 396, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 370, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 396, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 370, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 396, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 370, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 396, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -10471,7 +10648,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 370, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 396, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10492,7 +10669,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":391
+/* "simplestart/ss_core/component.py":417
  *                     if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                         #
  *                         callback = lambda v, attr=attr_name: self._on_state_changed(attr, v)             # <<<<<<<<<<<<<<
@@ -10510,18 +10687,18 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_14__defaults__(CYTHO
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__defaults__", 0);
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 391, __pyx_L1_error)
+  __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 417, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__Pyx_CyFunction_Defaults(struct __pyx_defaults, __pyx_self)->arg0);
   __Pyx_GIVEREF(__Pyx_CyFunction_Defaults(struct __pyx_defaults, __pyx_self)->arg0);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __Pyx_CyFunction_Defaults(struct __pyx_defaults, __pyx_self)->arg0) != (0)) __PYX_ERR(0, 391, __pyx_L1_error);
-  __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 391, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __Pyx_CyFunction_Defaults(struct __pyx_defaults, __pyx_self)->arg0) != (0)) __PYX_ERR(0, 417, __pyx_L1_error);
+  __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 417, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_1) != (0)) __PYX_ERR(0, 391, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_1) != (0)) __PYX_ERR(0, 417, __pyx_L1_error);
   __Pyx_INCREF(Py_None);
   __Pyx_GIVEREF(Py_None);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, Py_None) != (0)) __PYX_ERR(0, 391, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, Py_None) != (0)) __PYX_ERR(0, 417, __pyx_L1_error);
   __pyx_t_1 = 0;
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
@@ -10580,35 +10757,35 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_v,&__pyx_mstate_global->__pyx_n_u_attr,0};
     struct __pyx_defaults *__pyx_dynamic_args = __Pyx_CyFunction_Defaults(struct __pyx_defaults, __pyx_self);
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 391, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 417, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 391, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 417, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 391, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 417, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "lambda2", 0) < (0)) __PYX_ERR(0, 391, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "lambda2", 0) < (0)) __PYX_ERR(0, 417, __pyx_L3_error)
       if (!values[1]) values[1] = __Pyx_NewRef(__pyx_dynamic_args->arg0);
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("lambda2", 0, 1, 2, i); __PYX_ERR(0, 391, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("lambda2", 0, 1, 2, i); __PYX_ERR(0, 417, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 391, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 417, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 391, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 417, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -10619,7 +10796,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("lambda2", 0, 1, 2, __pyx_nargs); __PYX_ERR(0, 391, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("lambda2", 0, 1, 2, __pyx_nargs); __PYX_ERR(0, 417, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10655,7 +10832,7 @@ static PyObject *__pyx_lambda_funcdef_lambda2(PyObject *__pyx_self, PyObject *__
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__ *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
   __Pyx_XDECREF(__pyx_r);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_self)) { __Pyx_RaiseClosureNameError("self"); __PYX_ERR(0, 391, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_self)) { __Pyx_RaiseClosureNameError("self"); __PYX_ERR(0, 417, __pyx_L1_error) }
   __pyx_t_2 = __pyx_cur_scope->__pyx_v_self;
   __Pyx_INCREF(__pyx_t_2);
   __pyx_t_3 = 0;
@@ -10663,7 +10840,7 @@ static PyObject *__pyx_lambda_funcdef_lambda2(PyObject *__pyx_self, PyObject *__
     PyObject *__pyx_callargs[3] = {__pyx_t_2, __pyx_v_attr, __pyx_v_v};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_on_state_changed, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 391, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 417, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
@@ -10682,7 +10859,7 @@ static PyObject *__pyx_lambda_funcdef_lambda2(PyObject *__pyx_self, PyObject *__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":370
+/* "simplestart/ss_core/component.py":396
  *         -  props
  *     """
  *     def __init__(self, res, state_bindings=None):             # <<<<<<<<<<<<<<
@@ -10718,7 +10895,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__ *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 370, __pyx_L1_error)
+    __PYX_ERR(0, 396, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -10726,60 +10903,60 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_self);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_self);
 
-  /* "simplestart/ss_core/component.py":371
+  /* "simplestart/ss_core/component.py":397
  *     """
  *     def __init__(self, res, state_bindings=None):
  *         self.__name = "" #__             # <<<<<<<<<<<<<<
  *         self.res = res
  *         self._state_bindings = state_bindings or {}  #  StatePropBinding
 */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_props__name, __pyx_mstate_global->__pyx_kp_u__3) < (0)) __PYX_ERR(0, 371, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_props__name, __pyx_mstate_global->__pyx_kp_u__3) < (0)) __PYX_ERR(0, 397, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":372
+  /* "simplestart/ss_core/component.py":398
  *     def __init__(self, res, state_bindings=None):
  *         self.__name = "" #__
  *         self.res = res             # <<<<<<<<<<<<<<
  *         self._state_bindings = state_bindings or {}  #  StatePropBinding
  *         self._reactive_callbacks = {}  #
 */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res, __pyx_v_res) < (0)) __PYX_ERR(0, 372, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res, __pyx_v_res) < (0)) __PYX_ERR(0, 398, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":373
+  /* "simplestart/ss_core/component.py":399
  *         self.__name = "" #__
  *         self.res = res
  *         self._state_bindings = state_bindings or {}  #  StatePropBinding             # <<<<<<<<<<<<<<
  *         self._reactive_callbacks = {}  #
  * 
 */
-  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_state_bindings); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 373, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_state_bindings); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 399, __pyx_L1_error)
   if (!__pyx_t_2) {
   } else {
     __Pyx_INCREF(__pyx_v_state_bindings);
     __pyx_t_1 = __pyx_v_state_bindings;
     goto __pyx_L3_bool_binop_done;
   }
-  __pyx_t_3 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 373, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 399, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_INCREF(__pyx_t_3);
   __pyx_t_1 = __pyx_t_3;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_L3_bool_binop_done:;
-  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2, __pyx_t_1) < (0)) __PYX_ERR(0, 373, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2, __pyx_t_1) < (0)) __PYX_ERR(0, 399, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":374
+  /* "simplestart/ss_core/component.py":400
  *         self.res = res
  *         self._state_bindings = state_bindings or {}  #  StatePropBinding
  *         self._reactive_callbacks = {}  #             # <<<<<<<<<<<<<<
  * 
  *         #
 */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 374, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 400, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks, __pyx_t_1) < (0)) __PYX_ERR(0, 374, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks, __pyx_t_1) < (0)) __PYX_ERR(0, 400, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":378
+  /* "simplestart/ss_core/component.py":404
  *         #
  *         # print(f"[DEBUG props.__init__] state_bindings: {state_bindings}")
  *         for attr_name, binding in self._state_bindings.items():             # <<<<<<<<<<<<<<
@@ -10787,13 +10964,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
  *             # __bool__  StatePropBinding
 */
   __pyx_t_4 = 0;
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 378, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 404, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   if (unlikely(__pyx_t_3 == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "items");
-    __PYX_ERR(0, 378, __pyx_L1_error)
+    __PYX_ERR(0, 404, __pyx_L1_error)
   }
-  __pyx_t_7 = __Pyx_dict_iterator(__pyx_t_3, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 378, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_dict_iterator(__pyx_t_3, 0, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 404, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __Pyx_XDECREF(__pyx_t_1);
@@ -10802,7 +10979,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
   while (1) {
     __pyx_t_8 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_5, &__pyx_t_4, &__pyx_t_7, &__pyx_t_3, NULL, __pyx_t_6);
     if (unlikely(__pyx_t_8 == 0)) break;
-    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 378, __pyx_L1_error)
+    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 404, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XDECREF_SET(__pyx_v_attr_name, __pyx_t_7);
@@ -10810,7 +10987,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
     __Pyx_XDECREF_SET(__pyx_v_binding, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "simplestart/ss_core/component.py":383
+    /* "simplestart/ss_core/component.py":409
  *             # /0/False
  *             # listening_card  audio =0
  *             if binding is not None:             # <<<<<<<<<<<<<<
@@ -10820,39 +10997,39 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
     __pyx_t_2 = (__pyx_v_binding != Py_None);
     if (__pyx_t_2) {
 
-      /* "simplestart/ss_core/component.py":386
+      /* "simplestart/ss_core/component.py":412
  *                 # print(f"[DEBUG props.__init__] attr_name: {attr_name}, binding: {binding}")
  *                 #  ReactiveValue StatePropBinding  add_callbackReactiveValue
  *                 if hasattr(binding, '_state') and hasattr(binding._state, 'get_reactive'):             # <<<<<<<<<<<<<<
  *                     reactive_obj = binding._state.get_reactive(binding._attr_name)
  *                     # print(f"[DEBUG props.__init__] reactive_obj: {reactive_obj}")
 */
-      __pyx_t_9 = __Pyx_HasAttr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 386, __pyx_L1_error)
+      __pyx_t_9 = __Pyx_HasAttr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 412, __pyx_L1_error)
       if (__pyx_t_9) {
       } else {
         __pyx_t_2 = __pyx_t_9;
         goto __pyx_L9_bool_binop_done;
       }
-      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 386, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 412, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_9 = __Pyx_HasAttr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_reactive); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 386, __pyx_L1_error)
+      __pyx_t_9 = __Pyx_HasAttr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_reactive); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 412, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       __pyx_t_2 = __pyx_t_9;
       __pyx_L9_bool_binop_done:;
       if (__pyx_t_2) {
 
-        /* "simplestart/ss_core/component.py":387
+        /* "simplestart/ss_core/component.py":413
  *                 #  ReactiveValue StatePropBinding  add_callbackReactiveValue
  *                 if hasattr(binding, '_state') and hasattr(binding._state, 'get_reactive'):
  *                     reactive_obj = binding._state.get_reactive(binding._attr_name)             # <<<<<<<<<<<<<<
  *                     # print(f"[DEBUG props.__init__] reactive_obj: {reactive_obj}")
  *                     if reactive_obj and hasattr(reactive_obj, 'add_callback'):
 */
-        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 387, __pyx_L1_error)
+        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 413, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_10);
         __pyx_t_7 = __pyx_t_10;
         __Pyx_INCREF(__pyx_t_7);
-        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_attr_name); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 387, __pyx_L1_error)
+        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_binding, __pyx_mstate_global->__pyx_n_u_attr_name); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 413, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
         __pyx_t_12 = 0;
         {
@@ -10861,40 +11038,40 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
           __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
           __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 387, __pyx_L1_error)
+          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 413, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
         }
         __Pyx_XDECREF_SET(__pyx_v_reactive_obj, __pyx_t_3);
         __pyx_t_3 = 0;
 
-        /* "simplestart/ss_core/component.py":389
+        /* "simplestart/ss_core/component.py":415
  *                     reactive_obj = binding._state.get_reactive(binding._attr_name)
  *                     # print(f"[DEBUG props.__init__] reactive_obj: {reactive_obj}")
  *                     if reactive_obj and hasattr(reactive_obj, 'add_callback'):             # <<<<<<<<<<<<<<
  *                         #
  *                         callback = lambda v, attr=attr_name: self._on_state_changed(attr, v)
 */
-        __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_v_reactive_obj); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 389, __pyx_L1_error)
+        __pyx_t_9 = __Pyx_PyObject_IsTrue(__pyx_v_reactive_obj); if (unlikely((__pyx_t_9 < 0))) __PYX_ERR(0, 415, __pyx_L1_error)
         if (__pyx_t_9) {
         } else {
           __pyx_t_2 = __pyx_t_9;
           goto __pyx_L12_bool_binop_done;
         }
-        __pyx_t_9 = __Pyx_HasAttr(__pyx_v_reactive_obj, __pyx_mstate_global->__pyx_n_u_add_callback); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 389, __pyx_L1_error)
+        __pyx_t_9 = __Pyx_HasAttr(__pyx_v_reactive_obj, __pyx_mstate_global->__pyx_n_u_add_callback); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 415, __pyx_L1_error)
         __pyx_t_2 = __pyx_t_9;
         __pyx_L12_bool_binop_done:;
         if (__pyx_t_2) {
 
-          /* "simplestart/ss_core/component.py":391
+          /* "simplestart/ss_core/component.py":417
  *                     if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                         #
  *                         callback = lambda v, attr=attr_name: self._on_state_changed(attr, v)             # <<<<<<<<<<<<<<
  *                         self._reactive_callbacks[attr_name] = callback
  *                         reactive_obj.add_callback(callback)
 */
-          __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_8__init___lambda2, 0, __pyx_mstate_global->__pyx_n_u_props___init___locals_lambda, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 391, __pyx_L1_error)
+          __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_8__init___lambda2, 0, __pyx_mstate_global->__pyx_n_u_props___init___locals_lambda, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 417, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
-          if (!__Pyx_CyFunction_InitDefaults(__pyx_t_3, __pyx_mstate_global->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults)) __PYX_ERR(0, 391, __pyx_L1_error)
+          if (!__Pyx_CyFunction_InitDefaults(__pyx_t_3, __pyx_mstate_global->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults)) __PYX_ERR(0, 417, __pyx_L1_error)
           __Pyx_INCREF(__pyx_v_attr_name);
           __Pyx_CyFunction_Defaults(struct __pyx_defaults, __pyx_t_3)->arg0 = __pyx_v_attr_name;
           __Pyx_GIVEREF(__pyx_v_attr_name);
@@ -10902,19 +11079,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
           __Pyx_XDECREF_SET(__pyx_v_callback, __pyx_t_3);
           __pyx_t_3 = 0;
 
-          /* "simplestart/ss_core/component.py":392
+          /* "simplestart/ss_core/component.py":418
  *                         #
  *                         callback = lambda v, attr=attr_name: self._on_state_changed(attr, v)
  *                         self._reactive_callbacks[attr_name] = callback             # <<<<<<<<<<<<<<
  *                         reactive_obj.add_callback(callback)
  *                         # print(f"[DEBUG props.__init__] : {attr_name}")
 */
-          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 392, __pyx_L1_error)
+          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 418, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
-          if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_v_attr_name, __pyx_v_callback) < 0))) __PYX_ERR(0, 392, __pyx_L1_error)
+          if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_v_attr_name, __pyx_v_callback) < 0))) __PYX_ERR(0, 418, __pyx_L1_error)
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "simplestart/ss_core/component.py":393
+          /* "simplestart/ss_core/component.py":419
  *                         callback = lambda v, attr=attr_name: self._on_state_changed(attr, v)
  *                         self._reactive_callbacks[attr_name] = callback
  *                         reactive_obj.add_callback(callback)             # <<<<<<<<<<<<<<
@@ -10928,12 +11105,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
             PyObject *__pyx_callargs[2] = {__pyx_t_10, __pyx_v_callback};
             __pyx_t_3 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_add_callback, __pyx_callargs+__pyx_t_12, (2-__pyx_t_12) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 393, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 419, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "simplestart/ss_core/component.py":389
+          /* "simplestart/ss_core/component.py":415
  *                     reactive_obj = binding._state.get_reactive(binding._attr_name)
  *                     # print(f"[DEBUG props.__init__] reactive_obj: {reactive_obj}")
  *                     if reactive_obj and hasattr(reactive_obj, 'add_callback'):             # <<<<<<<<<<<<<<
@@ -10942,7 +11119,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
 */
         }
 
-        /* "simplestart/ss_core/component.py":386
+        /* "simplestart/ss_core/component.py":412
  *                 # print(f"[DEBUG props.__init__] attr_name: {attr_name}, binding: {binding}")
  *                 #  ReactiveValue StatePropBinding  add_callbackReactiveValue
  *                 if hasattr(binding, '_state') and hasattr(binding._state, 'get_reactive'):             # <<<<<<<<<<<<<<
@@ -10951,7 +11128,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
 */
       }
 
-      /* "simplestart/ss_core/component.py":383
+      /* "simplestart/ss_core/component.py":409
  *             # /0/False
  *             # listening_card  audio =0
  *             if binding is not None:             # <<<<<<<<<<<<<<
@@ -10962,7 +11139,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":370
+  /* "simplestart/ss_core/component.py":396
  *         -  props
  *     """
  *     def __init__(self, res, state_bindings=None):             # <<<<<<<<<<<<<<
@@ -10992,7 +11169,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props___init__(CYTH
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":396
+/* "simplestart/ss_core/component.py":422
  *                         # print(f"[DEBUG props.__init__] : {attr_name}")
  * 
  *     def _on_state_changed(self, attr_name, new_value):             # <<<<<<<<<<<<<<
@@ -11042,38 +11219,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_attr_name_2,&__pyx_mstate_global->__pyx_n_u_new_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 396, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 422, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 396, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 422, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 396, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 422, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 396, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 422, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_on_state_changed", 0) < (0)) __PYX_ERR(0, 396, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_on_state_changed", 0) < (0)) __PYX_ERR(0, 422, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_on_state_changed", 1, 3, 3, i); __PYX_ERR(0, 396, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_on_state_changed", 1, 3, 3, i); __PYX_ERR(0, 422, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 396, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 422, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 396, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 422, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 396, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 422, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_attr_name = values[1];
@@ -11081,7 +11258,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_on_state_changed", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 396, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_on_state_changed", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 422, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11121,37 +11298,37 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
   __Pyx_RefNannySetupContext("_on_state_changed", 0);
   __Pyx_INCREF(__pyx_v_new_value);
 
-  /* "simplestart/ss_core/component.py":402
+  /* "simplestart/ss_core/component.py":428
  *         #  src setter
  *         #  setter
  *         if hasattr(self, attr_name) and isinstance(getattr(type(self), attr_name, None), property):             # <<<<<<<<<<<<<<
  *             #  property setter
  *             setattr(self, attr_name, new_value)
 */
-  __pyx_t_2 = __Pyx_HasAttr(__pyx_v_self, __pyx_v_attr_name); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 402, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_HasAttr(__pyx_v_self, __pyx_v_attr_name); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 428, __pyx_L1_error)
   if (__pyx_t_2) {
   } else {
     __pyx_t_1 = __pyx_t_2;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_3 = __Pyx_GetAttr3(((PyObject *)Py_TYPE(__pyx_v_self)), __pyx_v_attr_name, Py_None); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 402, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_GetAttr3(((PyObject *)Py_TYPE(__pyx_v_self)), __pyx_v_attr_name, Py_None); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 428, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_2 = PyObject_IsInstance(__pyx_t_3, __pyx_builtin_property); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 402, __pyx_L1_error)
+  __pyx_t_2 = PyObject_IsInstance(__pyx_t_3, __pyx_builtin_property); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 428, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_t_1 = __pyx_t_2;
   __pyx_L4_bool_binop_done:;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":404
+    /* "simplestart/ss_core/component.py":430
  *         if hasattr(self, attr_name) and isinstance(getattr(type(self), attr_name, None), property):
  *             #  property setter
  *             setattr(self, attr_name, new_value)             # <<<<<<<<<<<<<<
  *         else:
  *             #  set
 */
-    __pyx_t_4 = PyObject_SetAttr(__pyx_v_self, __pyx_v_attr_name, __pyx_v_new_value); if (unlikely(__pyx_t_4 == ((int)-1))) __PYX_ERR(0, 404, __pyx_L1_error)
+    __pyx_t_4 = PyObject_SetAttr(__pyx_v_self, __pyx_v_attr_name, __pyx_v_new_value); if (unlikely(__pyx_t_4 == ((int)-1))) __PYX_ERR(0, 430, __pyx_L1_error)
 
-    /* "simplestart/ss_core/component.py":402
+    /* "simplestart/ss_core/component.py":428
  *         #  src setter
  *         #  setter
  *         if hasattr(self, attr_name) and isinstance(getattr(type(self), attr_name, None), property):             # <<<<<<<<<<<<<<
@@ -11161,7 +11338,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
     goto __pyx_L3;
   }
 
-  /* "simplestart/ss_core/component.py":407
+  /* "simplestart/ss_core/component.py":433
  *         else:
  *             #  set
  *             if attr_name == "src":             # <<<<<<<<<<<<<<
@@ -11169,10 +11346,10 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
  *                 new_value = convertPath2Url(new_value)
 */
   /*else*/ {
-    __pyx_t_1 = (__Pyx_PyUnicode_Equals(__pyx_v_attr_name, __pyx_mstate_global->__pyx_n_u_src, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 407, __pyx_L1_error)
+    __pyx_t_1 = (__Pyx_PyUnicode_Equals(__pyx_v_attr_name, __pyx_mstate_global->__pyx_n_u_src, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 433, __pyx_L1_error)
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/component.py":408
+      /* "simplestart/ss_core/component.py":434
  *             #  set
  *             if attr_name == "src":
  *                 from .utils import convertPath2Url             # <<<<<<<<<<<<<<
@@ -11181,14 +11358,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
 */
       {
         PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_convertPath2Url};
-        __pyx_t_5 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_utils, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_utils, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 408, __pyx_L1_error)
+        __pyx_t_5 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_utils, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_utils, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 434, __pyx_L1_error)
       }
       __pyx_t_3 = __pyx_t_5;
       __Pyx_GOTREF(__pyx_t_3);
       {
         PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_convertPath2Url};
         __pyx_t_6 = 0; {
-          __pyx_t_7 = __Pyx_ImportFrom(__pyx_t_3, __pyx_imported_names[__pyx_t_6]); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 408, __pyx_L1_error)
+          __pyx_t_7 = __Pyx_ImportFrom(__pyx_t_3, __pyx_imported_names[__pyx_t_6]); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 434, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           switch (__pyx_t_6) {
             case 0:
@@ -11202,7 +11379,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
       }
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "simplestart/ss_core/component.py":409
+      /* "simplestart/ss_core/component.py":435
  *             if attr_name == "src":
  *                 from .utils import convertPath2Url
  *                 new_value = convertPath2Url(new_value)             # <<<<<<<<<<<<<<
@@ -11229,13 +11406,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
         __pyx_t_3 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_8, __pyx_callargs+__pyx_t_9, (2-__pyx_t_9) | (__pyx_t_9*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-        if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 409, __pyx_L1_error)
+        if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 435, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
       }
       __Pyx_DECREF_SET(__pyx_v_new_value, __pyx_t_3);
       __pyx_t_3 = 0;
 
-      /* "simplestart/ss_core/component.py":407
+      /* "simplestart/ss_core/component.py":433
  *         else:
  *             #  set
  *             if attr_name == "src":             # <<<<<<<<<<<<<<
@@ -11244,7 +11421,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
 */
     }
 
-    /* "simplestart/ss_core/component.py":410
+    /* "simplestart/ss_core/component.py":436
  *                 from .utils import convertPath2Url
  *                 new_value = convertPath2Url(new_value)
  *             self.set(attr_name, new_value)             # <<<<<<<<<<<<<<
@@ -11258,14 +11435,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
       PyObject *__pyx_callargs[3] = {__pyx_t_8, __pyx_v_attr_name, __pyx_v_new_value};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_set, __pyx_callargs+__pyx_t_9, (3-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 410, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 436, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   }
   __pyx_L3:;
 
-  /* "simplestart/ss_core/component.py":396
+  /* "simplestart/ss_core/component.py":422
  *                         # print(f"[DEBUG props.__init__] : {attr_name}")
  * 
  *     def _on_state_changed(self, attr_name, new_value):             # <<<<<<<<<<<<<<
@@ -11290,7 +11467,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_2_on_state_ch
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":412
+/* "simplestart/ss_core/component.py":438
  *             self.set(attr_name, new_value)
  * 
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -11338,39 +11515,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_name,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 412, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 438, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 412, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 438, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 412, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 438, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 412, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__getattr__", 0) < (0)) __PYX_ERR(0, 438, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 412, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, i); __PYX_ERR(0, 438, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 412, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 438, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 412, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 438, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_name = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 412, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__getattr__", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 438, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11406,7 +11583,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__getattr__", 0);
 
-  /* "simplestart/ss_core/component.py":414
+  /* "simplestart/ss_core/component.py":440
  *     def __getattr__(self, name):
  *         #  prop.size
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -11420,14 +11597,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u__2};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_startswith, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 414, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 440, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 414, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 440, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_4) {
 
-    /* "simplestart/ss_core/component.py":415
+    /* "simplestart/ss_core/component.py":441
  *         #  prop.size
  *         if name.startswith('_'):
  *             return super().__getattr__(name)             # <<<<<<<<<<<<<<
@@ -11437,7 +11614,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
     __Pyx_XDECREF(__pyx_r);
     __pyx_t_6 = NULL;
     __pyx_t_7 = __Pyx_CyFunction_GetClassObj(__pyx_self);
-    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 415, __pyx_L1_error) }
+    if (!__pyx_t_7) { PyErr_SetString(PyExc_RuntimeError, "super(): empty __class__ cell"); __PYX_ERR(0, 441, __pyx_L1_error) }
     __Pyx_INCREF(__pyx_t_7);
     __pyx_t_3 = 1;
     {
@@ -11445,7 +11622,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
       __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_super, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (__pyx_t_3*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 415, __pyx_L1_error)
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 441, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
     }
     __pyx_t_2 = __pyx_t_5;
@@ -11456,14 +11633,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getattr, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 415, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 441, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":414
+    /* "simplestart/ss_core/component.py":440
  *     def __getattr__(self, name):
  *         #  prop.size
  *         if name.startswith('_'):             # <<<<<<<<<<<<<<
@@ -11472,7 +11649,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
 */
   }
 
-  /* "simplestart/ss_core/component.py":417
+  /* "simplestart/ss_core/component.py":443
  *             return super().__getattr__(name)
  *         # content.options
  *         return self.get(name)             # <<<<<<<<<<<<<<
@@ -11487,14 +11664,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
     PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_v_name};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 417, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 443, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":412
+  /* "simplestart/ss_core/component.py":438
  *             self.set(attr_name, new_value)
  * 
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
@@ -11517,7 +11694,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_4__getattr__(
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":421
+/* "simplestart/ss_core/component.py":447
  *         return self.get(name)
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -11564,32 +11741,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 421, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 447, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 421, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 447, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "id", 0) < (0)) __PYX_ERR(0, 421, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "id", 0) < (0)) __PYX_ERR(0, 447, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("id", 1, 1, 1, i); __PYX_ERR(0, 421, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("id", 1, 1, 1, i); __PYX_ERR(0, 447, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 421, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 447, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("id", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 421, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("id", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 447, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11620,7 +11797,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_6id(CYTHON_UN
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("id", 0);
 
-  /* "simplestart/ss_core/component.py":423
+  /* "simplestart/ss_core/component.py":449
  *     @property
  *     def id(self):
  *         return self.res["id"]             # <<<<<<<<<<<<<<
@@ -11628,16 +11805,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_6id(CYTHON_UN
  *     @property
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 423, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 449, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 423, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 449, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":421
+  /* "simplestart/ss_core/component.py":447
  *         return self.get(name)
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -11657,7 +11834,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_6id(CYTHON_UN
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":425
+/* "simplestart/ss_core/component.py":451
  *         return self.res["id"]
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -11704,32 +11881,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 425, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 451, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 425, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 451, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "tag", 0) < (0)) __PYX_ERR(0, 425, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "tag", 0) < (0)) __PYX_ERR(0, 451, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("tag", 1, 1, 1, i); __PYX_ERR(0, 425, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("tag", 1, 1, 1, i); __PYX_ERR(0, 451, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 425, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 451, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("tag", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 425, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("tag", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 451, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11760,7 +11937,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_8tag(CYTHON_U
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("tag", 0);
 
-  /* "simplestart/ss_core/component.py":427
+  /* "simplestart/ss_core/component.py":453
  *     @property
  *     def tag(self):
  *         return self.res["type"]             # <<<<<<<<<<<<<<
@@ -11768,16 +11945,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_8tag(CYTHON_U
  * 
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 427, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 453, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_type); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 427, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_type); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 453, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":425
+  /* "simplestart/ss_core/component.py":451
  *         return self.res["id"]
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -11797,7 +11974,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_8tag(CYTHON_U
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":432
+/* "simplestart/ss_core/component.py":458
  *     #button
  *     #
  *     def update_cm(self):             # <<<<<<<<<<<<<<
@@ -11844,32 +12021,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 432, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 458, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 432, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 458, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "update_cm", 0) < (0)) __PYX_ERR(0, 432, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "update_cm", 0) < (0)) __PYX_ERR(0, 458, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("update_cm", 1, 1, 1, i); __PYX_ERR(0, 432, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("update_cm", 1, 1, 1, i); __PYX_ERR(0, 458, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 432, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 458, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("update_cm", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 432, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("update_cm", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 458, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11906,7 +12083,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_10update_cm(C
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("update_cm", 0);
 
-  /* "simplestart/ss_core/component.py":433
+  /* "simplestart/ss_core/component.py":459
  *     #
  *     def update_cm(self):
  *         from .main import update_cm             # <<<<<<<<<<<<<<
@@ -11915,14 +12092,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_10update_cm(C
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
-    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 433, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 459, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
     __pyx_t_3 = 0; {
-      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 433, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 459, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       switch (__pyx_t_3) {
         case 0:
@@ -11936,7 +12113,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_10update_cm(C
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":434
+  /* "simplestart/ss_core/component.py":460
  *     def update_cm(self):
  *         from .main import update_cm
  *         update_cm(self.id)             # <<<<<<<<<<<<<<
@@ -11946,7 +12123,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_10update_cm(C
   __pyx_t_4 = NULL;
   __Pyx_INCREF(__pyx_v_update_cm);
   __pyx_t_5 = __pyx_v_update_cm; 
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 434, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 460, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -11966,12 +12143,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_10update_cm(C
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 434, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 460, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":432
+  /* "simplestart/ss_core/component.py":458
  *     #button
  *     #
  *     def update_cm(self):             # <<<<<<<<<<<<<<
@@ -11996,7 +12173,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_10update_cm(C
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":436
+/* "simplestart/ss_core/component.py":462
  *         update_cm(self.id)
  * 
  *     def update(self, **kwargs):             # <<<<<<<<<<<<<<
@@ -12046,32 +12223,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 436, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 462, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 436, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 462, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_kwargs, values, kwd_pos_args, __pyx_kwds_len, "update", 1) < (0)) __PYX_ERR(0, 436, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_kwargs, values, kwd_pos_args, __pyx_kwds_len, "update", 1) < (0)) __PYX_ERR(0, 462, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, i); __PYX_ERR(0, 436, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, i); __PYX_ERR(0, 462, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 436, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 462, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 436, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("update", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 462, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12114,7 +12291,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("update", 0);
 
-  /* "simplestart/ss_core/component.py":437
+  /* "simplestart/ss_core/component.py":463
  * 
  *     def update(self, **kwargs):
  *         from .main import update_cm             # <<<<<<<<<<<<<<
@@ -12123,14 +12300,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
-    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 437, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 463, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
     __pyx_t_3 = 0; {
-      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 437, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 463, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       switch (__pyx_t_3) {
         case 0:
@@ -12144,7 +12321,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":438
+  /* "simplestart/ss_core/component.py":464
  *     def update(self, **kwargs):
  *         from .main import update_cm
  *         for x in kwargs:             # <<<<<<<<<<<<<<
@@ -12152,7 +12329,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
  *         update_cm(self.id)
 */
   __pyx_t_3 = 0;
-  __pyx_t_4 = __Pyx_dict_iterator(__pyx_v_kwargs, 1, ((PyObject *)NULL), (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 438, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_dict_iterator(__pyx_v_kwargs, 1, ((PyObject *)NULL), (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 464, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_XDECREF(__pyx_t_1);
   __pyx_t_1 = __pyx_t_4;
@@ -12160,35 +12337,35 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
   while (1) {
     __pyx_t_7 = __Pyx_dict_iter_next(__pyx_t_1, __pyx_t_5, &__pyx_t_3, &__pyx_t_4, NULL, NULL, __pyx_t_6);
     if (unlikely(__pyx_t_7 == 0)) break;
-    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 438, __pyx_L1_error)
+    if (unlikely(__pyx_t_7 == -1)) __PYX_ERR(0, 464, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_XDECREF_SET(__pyx_v_x, __pyx_t_4);
     __pyx_t_4 = 0;
 
-    /* "simplestart/ss_core/component.py":439
+    /* "simplestart/ss_core/component.py":465
  *         from .main import update_cm
  *         for x in kwargs:
  *             self.res["content"]["options"][x] = kwargs[x]             # <<<<<<<<<<<<<<
  *         update_cm(self.id)
  * 
 */
-    __pyx_t_4 = __Pyx_PyDict_GetItem(__pyx_v_kwargs, __pyx_v_x); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 439, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyDict_GetItem(__pyx_v_kwargs, __pyx_v_x); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 465, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 439, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 465, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
-    __pyx_t_9 = __Pyx_PyObject_Dict_GetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 439, __pyx_L1_error)
+    __pyx_t_9 = __Pyx_PyObject_Dict_GetItem(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 465, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_9);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_8 = __Pyx_PyObject_Dict_GetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 439, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_Dict_GetItem(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 465, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-    if (unlikely((PyObject_SetItem(__pyx_t_8, __pyx_v_x, __pyx_t_4) < 0))) __PYX_ERR(0, 439, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_8, __pyx_v_x, __pyx_t_4) < 0))) __PYX_ERR(0, 465, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":440
+  /* "simplestart/ss_core/component.py":466
  *         for x in kwargs:
  *             self.res["content"]["options"][x] = kwargs[x]
  *         update_cm(self.id)             # <<<<<<<<<<<<<<
@@ -12198,7 +12375,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
   __pyx_t_4 = NULL;
   __Pyx_INCREF(__pyx_v_update_cm);
   __pyx_t_8 = __pyx_v_update_cm; 
-  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 440, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 466, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __pyx_t_10 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -12218,12 +12395,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 440, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 466, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":436
+  /* "simplestart/ss_core/component.py":462
  *         update_cm(self.id)
  * 
  *     def update(self, **kwargs):             # <<<<<<<<<<<<<<
@@ -12249,7 +12426,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_12update(CYTH
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":442
+/* "simplestart/ss_core/component.py":468
  *         update_cm(self.id)
  * 
  *     def get(self, prop_name, default=""):             # <<<<<<<<<<<<<<
@@ -12298,41 +12475,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_prop_name,&__pyx_mstate_global->__pyx_n_u_default,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 442, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 468, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 442, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 468, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 442, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 468, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 442, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 468, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 442, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get", 0) < (0)) __PYX_ERR(0, 468, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)((PyObject*)__pyx_mstate_global->__pyx_kp_u__3)));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 442, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, i); __PYX_ERR(0, 468, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 442, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 468, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 442, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 468, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 442, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 468, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -12344,7 +12521,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 442, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 468, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12378,32 +12555,32 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get", 0);
 
-  /* "simplestart/ss_core/component.py":443
+  /* "simplestart/ss_core/component.py":469
  * 
  *     def get(self, prop_name, default=""):
  *         c = self.res["content"]             # <<<<<<<<<<<<<<
  *         if prop_name in c:
  *             return c[prop_name]
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 443, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 469, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 443, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 469, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_c = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":444
+  /* "simplestart/ss_core/component.py":470
  *     def get(self, prop_name, default=""):
  *         c = self.res["content"]
  *         if prop_name in c:             # <<<<<<<<<<<<<<
  *             return c[prop_name]
  *         if "options" in c and prop_name in c["options"]:
 */
-  __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_prop_name, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 444, __pyx_L1_error)
+  __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_v_prop_name, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 470, __pyx_L1_error)
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_core/component.py":445
+    /* "simplestart/ss_core/component.py":471
  *         c = self.res["content"]
  *         if prop_name in c:
  *             return c[prop_name]             # <<<<<<<<<<<<<<
@@ -12411,13 +12588,13 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
  *             return c["options"][prop_name]
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_c, __pyx_v_prop_name); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 445, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_c, __pyx_v_prop_name); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 471, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_r = __pyx_t_2;
     __pyx_t_2 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":444
+    /* "simplestart/ss_core/component.py":470
  *     def get(self, prop_name, default=""):
  *         c = self.res["content"]
  *         if prop_name in c:             # <<<<<<<<<<<<<<
@@ -12426,28 +12603,28 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
 */
   }
 
-  /* "simplestart/ss_core/component.py":446
+  /* "simplestart/ss_core/component.py":472
  *         if prop_name in c:
  *             return c[prop_name]
  *         if "options" in c and prop_name in c["options"]:             # <<<<<<<<<<<<<<
  *             return c["options"][prop_name]
  *         return default
 */
-  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_options, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 446, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_options, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 472, __pyx_L1_error)
   if (__pyx_t_4) {
   } else {
     __pyx_t_3 = __pyx_t_4;
     goto __pyx_L5_bool_binop_done;
   }
-  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_c, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 446, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_c, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 472, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_prop_name, __pyx_t_2, Py_EQ)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 446, __pyx_L1_error)
+  __pyx_t_4 = (__Pyx_PySequence_ContainsTF(__pyx_v_prop_name, __pyx_t_2, Py_EQ)); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 472, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_t_3 = __pyx_t_4;
   __pyx_L5_bool_binop_done:;
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_core/component.py":447
+    /* "simplestart/ss_core/component.py":473
  *             return c[prop_name]
  *         if "options" in c and prop_name in c["options"]:
  *             return c["options"][prop_name]             # <<<<<<<<<<<<<<
@@ -12455,16 +12632,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
  * 
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_c, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 447, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_v_c, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 473, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_prop_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 447, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_prop_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 473, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "simplestart/ss_core/component.py":446
+    /* "simplestart/ss_core/component.py":472
  *         if prop_name in c:
  *             return c[prop_name]
  *         if "options" in c and prop_name in c["options"]:             # <<<<<<<<<<<<<<
@@ -12473,7 +12650,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
 */
   }
 
-  /* "simplestart/ss_core/component.py":448
+  /* "simplestart/ss_core/component.py":474
  *         if "options" in c and prop_name in c["options"]:
  *             return c["options"][prop_name]
  *         return default             # <<<<<<<<<<<<<<
@@ -12485,7 +12662,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
   __pyx_r = __pyx_v_default;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":442
+  /* "simplestart/ss_core/component.py":468
  *         update_cm(self.id)
  * 
  *     def get(self, prop_name, default=""):             # <<<<<<<<<<<<<<
@@ -12506,7 +12683,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_14get(CYTHON_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":451
+/* "simplestart/ss_core/component.py":477
  * 
  *     # -
  *     def set(self, prop_name, value):             # <<<<<<<<<<<<<<
@@ -12555,38 +12732,38 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_prop_name,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 451, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 477, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 451, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 477, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 451, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 477, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 451, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 477, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "set", 0) < (0)) __PYX_ERR(0, 451, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "set", 0) < (0)) __PYX_ERR(0, 477, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("set", 1, 3, 3, i); __PYX_ERR(0, 451, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("set", 1, 3, 3, i); __PYX_ERR(0, 477, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 451, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 477, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 451, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 477, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 451, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 477, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_prop_name = values[1];
@@ -12594,7 +12771,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("set", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 451, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("set", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 477, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12615,7 +12792,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":468
+/* "simplestart/ss_core/component.py":494
  *                 reactive_obj = value._state.get_reactive(value._attr_name)
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                     callback = lambda v: self._on_state_changed(prop_name, v)             # <<<<<<<<<<<<<<
@@ -12662,32 +12839,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_v,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 468, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 494, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 468, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 494, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "lambda3", 0) < (0)) __PYX_ERR(0, 468, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "lambda3", 0) < (0)) __PYX_ERR(0, 494, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("lambda3", 1, 1, 1, i); __PYX_ERR(0, 468, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("lambda3", 1, 1, 1, i); __PYX_ERR(0, 494, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 468, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 494, __pyx_L3_error)
     }
     __pyx_v_v = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("lambda3", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 468, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("lambda3", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 494, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12723,16 +12900,16 @@ static PyObject *__pyx_lambda_funcdef_lambda3(PyObject *__pyx_self, PyObject *__
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_4_set *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
   __Pyx_XDECREF(__pyx_r);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_self)) { __Pyx_RaiseClosureNameError("self"); __PYX_ERR(0, 468, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_self)) { __Pyx_RaiseClosureNameError("self"); __PYX_ERR(0, 494, __pyx_L1_error) }
   __pyx_t_2 = __pyx_cur_scope->__pyx_v_self;
   __Pyx_INCREF(__pyx_t_2);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_prop_name)) { __Pyx_RaiseClosureNameError("prop_name"); __PYX_ERR(0, 468, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_prop_name)) { __Pyx_RaiseClosureNameError("prop_name"); __PYX_ERR(0, 494, __pyx_L1_error) }
   __pyx_t_3 = 0;
   {
     PyObject *__pyx_callargs[3] = {__pyx_t_2, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_v};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_on_state_changed, __pyx_callargs+__pyx_t_3, (3-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 468, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 494, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
@@ -12751,7 +12928,7 @@ static PyObject *__pyx_lambda_funcdef_lambda3(PyObject *__pyx_self, PyObject *__
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":451
+/* "simplestart/ss_core/component.py":477
  * 
  *     # -
  *     def set(self, prop_name, value):             # <<<<<<<<<<<<<<
@@ -12786,7 +12963,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_11simplestart_7ss_core_9component___pyx_scope_struct_4_set *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 451, __pyx_L1_error)
+    __PYX_ERR(0, 477, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -12798,102 +12975,102 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_prop_name);
   __Pyx_INCREF(__pyx_v_value);
 
-  /* "simplestart/ss_core/component.py":453
+  /* "simplestart/ss_core/component.py":479
  *     def set(self, prop_name, value):
  *         #  StatePropBinding
  *         if hasattr(value, '__class__') and "StatePropBinding" in str(type(value)):             # <<<<<<<<<<<<<<
  *             #
  *             if prop_name in self._state_bindings and self._state_bindings[prop_name]:
 */
-  __pyx_t_2 = __Pyx_HasAttr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_class); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 453, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_HasAttr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_class); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 479, __pyx_L1_error)
   if (__pyx_t_2) {
   } else {
     __pyx_t_1 = __pyx_t_2;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_3 = __Pyx_PyObject_Unicode(((PyObject *)Py_TYPE(__pyx_v_value))); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 453, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_Unicode(((PyObject *)Py_TYPE(__pyx_v_value))); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 479, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_2 = (__Pyx_PyUnicode_ContainsTF(__pyx_mstate_global->__pyx_n_u_StatePropBinding, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 453, __pyx_L1_error)
+  __pyx_t_2 = (__Pyx_PyUnicode_ContainsTF(__pyx_mstate_global->__pyx_n_u_StatePropBinding, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 479, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_t_1 = __pyx_t_2;
   __pyx_L4_bool_binop_done:;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":455
+    /* "simplestart/ss_core/component.py":481
  *         if hasattr(value, '__class__') and "StatePropBinding" in str(type(value)):
  *             #
  *             if prop_name in self._state_bindings and self._state_bindings[prop_name]:             # <<<<<<<<<<<<<<
  *                 old_binding = self._state_bindings[prop_name]
  *                 #  ReactiveValue
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 455, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 481, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_2 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_prop_name, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 455, __pyx_L1_error)
+    __pyx_t_2 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_prop_name, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 481, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     if (__pyx_t_2) {
     } else {
       __pyx_t_1 = __pyx_t_2;
       goto __pyx_L7_bool_binop_done;
     }
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 455, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 481, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_4 = __Pyx_PyObject_GetItem(__pyx_t_3, __pyx_cur_scope->__pyx_v_prop_name); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 455, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetItem(__pyx_t_3, __pyx_cur_scope->__pyx_v_prop_name); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 481, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_4); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 455, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_4); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 481, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __pyx_t_1 = __pyx_t_2;
     __pyx_L7_bool_binop_done:;
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/component.py":456
+      /* "simplestart/ss_core/component.py":482
  *             #
  *             if prop_name in self._state_bindings and self._state_bindings[prop_name]:
  *                 old_binding = self._state_bindings[prop_name]             # <<<<<<<<<<<<<<
  *                 #  ReactiveValue
  *                 if hasattr(old_binding, '_state') and hasattr(old_binding._state, 'get_reactive'):
 */
-      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 456, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 482, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_t_4, __pyx_cur_scope->__pyx_v_prop_name); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 456, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_t_4, __pyx_cur_scope->__pyx_v_prop_name); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 482, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
       __pyx_v_old_binding = __pyx_t_3;
       __pyx_t_3 = 0;
 
-      /* "simplestart/ss_core/component.py":458
+      /* "simplestart/ss_core/component.py":484
  *                 old_binding = self._state_bindings[prop_name]
  *                 #  ReactiveValue
  *                 if hasattr(old_binding, '_state') and hasattr(old_binding._state, 'get_reactive'):             # <<<<<<<<<<<<<<
  *                     old_reactive = old_binding._state.get_reactive(old_binding._attr_name)
  *                     if old_reactive and prop_name in self._reactive_callbacks:
 */
-      __pyx_t_2 = __Pyx_HasAttr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 458, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_HasAttr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 484, __pyx_L1_error)
       if (__pyx_t_2) {
       } else {
         __pyx_t_1 = __pyx_t_2;
         goto __pyx_L10_bool_binop_done;
       }
-      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 458, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 484, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_2 = __Pyx_HasAttr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_reactive); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 458, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_HasAttr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_reactive); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 484, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       __pyx_t_1 = __pyx_t_2;
       __pyx_L10_bool_binop_done:;
       if (__pyx_t_1) {
 
-        /* "simplestart/ss_core/component.py":459
+        /* "simplestart/ss_core/component.py":485
  *                 #  ReactiveValue
  *                 if hasattr(old_binding, '_state') and hasattr(old_binding._state, 'get_reactive'):
  *                     old_reactive = old_binding._state.get_reactive(old_binding._attr_name)             # <<<<<<<<<<<<<<
  *                     if old_reactive and prop_name in self._reactive_callbacks:
  *                         old_reactive.remove_callback(self._reactive_callbacks[prop_name])
 */
-        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 459, __pyx_L1_error)
+        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 485, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
         __pyx_t_4 = __pyx_t_5;
         __Pyx_INCREF(__pyx_t_4);
-        __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_attr_name); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 459, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_old_binding, __pyx_mstate_global->__pyx_n_u_attr_name); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 485, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
         __pyx_t_7 = 0;
         {
@@ -12902,34 +13079,34 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
           __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 459, __pyx_L1_error)
+          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 485, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
         }
         __pyx_v_old_reactive = __pyx_t_3;
         __pyx_t_3 = 0;
 
-        /* "simplestart/ss_core/component.py":460
+        /* "simplestart/ss_core/component.py":486
  *                 if hasattr(old_binding, '_state') and hasattr(old_binding._state, 'get_reactive'):
  *                     old_reactive = old_binding._state.get_reactive(old_binding._attr_name)
  *                     if old_reactive and prop_name in self._reactive_callbacks:             # <<<<<<<<<<<<<<
  *                         old_reactive.remove_callback(self._reactive_callbacks[prop_name])
  *             #
 */
-        __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_old_reactive); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 460, __pyx_L1_error)
+        __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_old_reactive); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 486, __pyx_L1_error)
         if (__pyx_t_2) {
         } else {
           __pyx_t_1 = __pyx_t_2;
           goto __pyx_L13_bool_binop_done;
         }
-        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 460, __pyx_L1_error)
+        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 486, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        __pyx_t_2 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_prop_name, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 460, __pyx_L1_error)
+        __pyx_t_2 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_prop_name, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 486, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         __pyx_t_1 = __pyx_t_2;
         __pyx_L13_bool_binop_done:;
         if (__pyx_t_1) {
 
-          /* "simplestart/ss_core/component.py":461
+          /* "simplestart/ss_core/component.py":487
  *                     old_reactive = old_binding._state.get_reactive(old_binding._attr_name)
  *                     if old_reactive and prop_name in self._reactive_callbacks:
  *                         old_reactive.remove_callback(self._reactive_callbacks[prop_name])             # <<<<<<<<<<<<<<
@@ -12938,9 +13115,9 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
           __pyx_t_5 = __pyx_v_old_reactive;
           __Pyx_INCREF(__pyx_t_5);
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 461, __pyx_L1_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 487, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_6);
-          __pyx_t_4 = __Pyx_PyObject_GetItem(__pyx_t_6, __pyx_cur_scope->__pyx_v_prop_name); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 461, __pyx_L1_error)
+          __pyx_t_4 = __Pyx_PyObject_GetItem(__pyx_t_6, __pyx_cur_scope->__pyx_v_prop_name); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 487, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           __pyx_t_7 = 0;
@@ -12949,12 +13126,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
             __pyx_t_3 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_remove_callback, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
             __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 461, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 487, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "simplestart/ss_core/component.py":460
+          /* "simplestart/ss_core/component.py":486
  *                 if hasattr(old_binding, '_state') and hasattr(old_binding._state, 'get_reactive'):
  *                     old_reactive = old_binding._state.get_reactive(old_binding._attr_name)
  *                     if old_reactive and prop_name in self._reactive_callbacks:             # <<<<<<<<<<<<<<
@@ -12963,7 +13140,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
         }
 
-        /* "simplestart/ss_core/component.py":458
+        /* "simplestart/ss_core/component.py":484
  *                 old_binding = self._state_bindings[prop_name]
  *                 #  ReactiveValue
  *                 if hasattr(old_binding, '_state') and hasattr(old_binding._state, 'get_reactive'):             # <<<<<<<<<<<<<<
@@ -12972,7 +13149,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
       }
 
-      /* "simplestart/ss_core/component.py":455
+      /* "simplestart/ss_core/component.py":481
  *         if hasattr(value, '__class__') and "StatePropBinding" in str(type(value)):
  *             #
  *             if prop_name in self._state_bindings and self._state_bindings[prop_name]:             # <<<<<<<<<<<<<<
@@ -12981,51 +13158,51 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
     }
 
-    /* "simplestart/ss_core/component.py":463
+    /* "simplestart/ss_core/component.py":489
  *                         old_reactive.remove_callback(self._reactive_callbacks[prop_name])
  *             #
  *             self._state_bindings[prop_name] = value             # <<<<<<<<<<<<<<
  *             #  ReactiveValue
  *             if hasattr(value, '_state') and hasattr(value._state, 'get_reactive'):
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 463, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_state_bindings_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 489, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_value) < 0))) __PYX_ERR(0, 463, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_value) < 0))) __PYX_ERR(0, 489, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "simplestart/ss_core/component.py":465
+    /* "simplestart/ss_core/component.py":491
  *             self._state_bindings[prop_name] = value
  *             #  ReactiveValue
  *             if hasattr(value, '_state') and hasattr(value._state, 'get_reactive'):             # <<<<<<<<<<<<<<
  *                 reactive_obj = value._state.get_reactive(value._attr_name)
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):
 */
-    __pyx_t_2 = __Pyx_HasAttr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 465, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_HasAttr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 491, __pyx_L1_error)
     if (__pyx_t_2) {
     } else {
       __pyx_t_1 = __pyx_t_2;
       goto __pyx_L16_bool_binop_done;
     }
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 465, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 491, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_2 = __Pyx_HasAttr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_reactive); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 465, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_HasAttr(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_get_reactive); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 491, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __pyx_t_1 = __pyx_t_2;
     __pyx_L16_bool_binop_done:;
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/component.py":466
+      /* "simplestart/ss_core/component.py":492
  *             #  ReactiveValue
  *             if hasattr(value, '_state') and hasattr(value._state, 'get_reactive'):
  *                 reactive_obj = value._state.get_reactive(value._attr_name)             # <<<<<<<<<<<<<<
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                     callback = lambda v: self._on_state_changed(prop_name, v)
 */
-      __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 466, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_state_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 492, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __pyx_t_4 = __pyx_t_5;
       __Pyx_INCREF(__pyx_t_4);
-      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_attr_name); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 466, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_attr_name); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 492, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __pyx_t_7 = 0;
       {
@@ -13034,55 +13211,55 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
         __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 466, __pyx_L1_error)
+        if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 492, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
       }
       __pyx_v_reactive_obj = __pyx_t_3;
       __pyx_t_3 = 0;
 
-      /* "simplestart/ss_core/component.py":467
+      /* "simplestart/ss_core/component.py":493
  *             if hasattr(value, '_state') and hasattr(value._state, 'get_reactive'):
  *                 reactive_obj = value._state.get_reactive(value._attr_name)
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):             # <<<<<<<<<<<<<<
  *                     callback = lambda v: self._on_state_changed(prop_name, v)
  *                     self._reactive_callbacks[prop_name] = callback
 */
-      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_reactive_obj); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 467, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_reactive_obj); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 493, __pyx_L1_error)
       if (__pyx_t_2) {
       } else {
         __pyx_t_1 = __pyx_t_2;
         goto __pyx_L19_bool_binop_done;
       }
-      __pyx_t_2 = __Pyx_HasAttr(__pyx_v_reactive_obj, __pyx_mstate_global->__pyx_n_u_add_callback); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 467, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_HasAttr(__pyx_v_reactive_obj, __pyx_mstate_global->__pyx_n_u_add_callback); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 493, __pyx_L1_error)
       __pyx_t_1 = __pyx_t_2;
       __pyx_L19_bool_binop_done:;
       if (__pyx_t_1) {
 
-        /* "simplestart/ss_core/component.py":468
+        /* "simplestart/ss_core/component.py":494
  *                 reactive_obj = value._state.get_reactive(value._attr_name)
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                     callback = lambda v: self._on_state_changed(prop_name, v)             # <<<<<<<<<<<<<<
  *                     self._reactive_callbacks[prop_name] = callback
  *                     reactive_obj.add_callback(callback)
 */
-        __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_3set_lambda3, 0, __pyx_mstate_global->__pyx_n_u_props_set_locals_lambda, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 468, __pyx_L1_error)
+        __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_3set_lambda3, 0, __pyx_mstate_global->__pyx_n_u_props_set_locals_lambda, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 494, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
         __pyx_v_callback = __pyx_t_3;
         __pyx_t_3 = 0;
 
-        /* "simplestart/ss_core/component.py":469
+        /* "simplestart/ss_core/component.py":495
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):
  *                     callback = lambda v: self._on_state_changed(prop_name, v)
  *                     self._reactive_callbacks[prop_name] = callback             # <<<<<<<<<<<<<<
  *                     reactive_obj.add_callback(callback)
  *             value = value.value
 */
-        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 469, __pyx_L1_error)
+        __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_reactive_callbacks); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 495, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_3);
-        if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_callback) < 0))) __PYX_ERR(0, 469, __pyx_L1_error)
+        if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_callback) < 0))) __PYX_ERR(0, 495, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-        /* "simplestart/ss_core/component.py":470
+        /* "simplestart/ss_core/component.py":496
  *                     callback = lambda v: self._on_state_changed(prop_name, v)
  *                     self._reactive_callbacks[prop_name] = callback
  *                     reactive_obj.add_callback(callback)             # <<<<<<<<<<<<<<
@@ -13096,12 +13273,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
           PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_v_callback};
           __pyx_t_3 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_add_callback, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 470, __pyx_L1_error)
+          if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 496, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
         }
         __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-        /* "simplestart/ss_core/component.py":467
+        /* "simplestart/ss_core/component.py":493
  *             if hasattr(value, '_state') and hasattr(value._state, 'get_reactive'):
  *                 reactive_obj = value._state.get_reactive(value._attr_name)
  *                 if reactive_obj and hasattr(reactive_obj, 'add_callback'):             # <<<<<<<<<<<<<<
@@ -13110,7 +13287,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
       }
 
-      /* "simplestart/ss_core/component.py":465
+      /* "simplestart/ss_core/component.py":491
  *             self._state_bindings[prop_name] = value
  *             #  ReactiveValue
  *             if hasattr(value, '_state') and hasattr(value._state, 'get_reactive'):             # <<<<<<<<<<<<<<
@@ -13119,19 +13296,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
     }
 
-    /* "simplestart/ss_core/component.py":471
+    /* "simplestart/ss_core/component.py":497
  *                     self._reactive_callbacks[prop_name] = callback
  *                     reactive_obj.add_callback(callback)
  *             value = value.value             # <<<<<<<<<<<<<<
  * 
  *         from .main import update_cm
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 471, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_value, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 497, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF_SET(__pyx_v_value, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "simplestart/ss_core/component.py":453
+    /* "simplestart/ss_core/component.py":479
  *     def set(self, prop_name, value):
  *         #  StatePropBinding
  *         if hasattr(value, '__class__') and "StatePropBinding" in str(type(value)):             # <<<<<<<<<<<<<<
@@ -13140,7 +13317,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
   }
 
-  /* "simplestart/ss_core/component.py":473
+  /* "simplestart/ss_core/component.py":499
  *             value = value.value
  * 
  *         from .main import update_cm             # <<<<<<<<<<<<<<
@@ -13149,14 +13326,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
-    __pyx_t_8 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 473, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 499, __pyx_L1_error)
   }
   __pyx_t_3 = __pyx_t_8;
   __Pyx_GOTREF(__pyx_t_3);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
     __pyx_t_9 = 0; {
-      __pyx_t_5 = __Pyx_ImportFrom(__pyx_t_3, __pyx_imported_names[__pyx_t_9]); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 473, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_ImportFrom(__pyx_t_3, __pyx_imported_names[__pyx_t_9]); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 499, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       switch (__pyx_t_9) {
         case 0:
@@ -13170,41 +13347,41 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   }
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "simplestart/ss_core/component.py":474
+  /* "simplestart/ss_core/component.py":500
  * 
  *         from .main import update_cm
  *         c = self.res["content"]             # <<<<<<<<<<<<<<
  *         if prop_name in c:
  *             c[prop_name] = value
 */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 474, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 500, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_5 = __Pyx_PyObject_Dict_GetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 474, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_Dict_GetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 500, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_v_c = __pyx_t_5;
   __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":475
+  /* "simplestart/ss_core/component.py":501
  *         from .main import update_cm
  *         c = self.res["content"]
  *         if prop_name in c:             # <<<<<<<<<<<<<<
  *             c[prop_name] = value
  *         elif "options" in c:
 */
-  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_prop_name, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 475, __pyx_L1_error)
+  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_cur_scope->__pyx_v_prop_name, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 501, __pyx_L1_error)
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":476
+    /* "simplestart/ss_core/component.py":502
  *         c = self.res["content"]
  *         if prop_name in c:
  *             c[prop_name] = value             # <<<<<<<<<<<<<<
  *         elif "options" in c:
  *             c["options"][prop_name] = value
 */
-    if (unlikely((PyObject_SetItem(__pyx_v_c, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_value) < 0))) __PYX_ERR(0, 476, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_v_c, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_value) < 0))) __PYX_ERR(0, 502, __pyx_L1_error)
 
-    /* "simplestart/ss_core/component.py":475
+    /* "simplestart/ss_core/component.py":501
  *         from .main import update_cm
  *         c = self.res["content"]
  *         if prop_name in c:             # <<<<<<<<<<<<<<
@@ -13214,29 +13391,29 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
     goto __pyx_L21;
   }
 
-  /* "simplestart/ss_core/component.py":477
+  /* "simplestart/ss_core/component.py":503
  *         if prop_name in c:
  *             c[prop_name] = value
  *         elif "options" in c:             # <<<<<<<<<<<<<<
  *             c["options"][prop_name] = value
  *         update_cm(self.id)
 */
-  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_options, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 477, __pyx_L1_error)
+  __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_options, __pyx_v_c, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 503, __pyx_L1_error)
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/component.py":478
+    /* "simplestart/ss_core/component.py":504
  *             c[prop_name] = value
  *         elif "options" in c:
  *             c["options"][prop_name] = value             # <<<<<<<<<<<<<<
  *         update_cm(self.id)
  *         return self
 */
-    __pyx_t_5 = __Pyx_PyObject_Dict_GetItem(__pyx_v_c, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 478, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_Dict_GetItem(__pyx_v_c, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 504, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    if (unlikely((PyObject_SetItem(__pyx_t_5, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_value) < 0))) __PYX_ERR(0, 478, __pyx_L1_error)
+    if (unlikely((PyObject_SetItem(__pyx_t_5, __pyx_cur_scope->__pyx_v_prop_name, __pyx_v_value) < 0))) __PYX_ERR(0, 504, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-    /* "simplestart/ss_core/component.py":477
+    /* "simplestart/ss_core/component.py":503
  *         if prop_name in c:
  *             c[prop_name] = value
  *         elif "options" in c:             # <<<<<<<<<<<<<<
@@ -13246,7 +13423,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   }
   __pyx_L21:;
 
-  /* "simplestart/ss_core/component.py":479
+  /* "simplestart/ss_core/component.py":505
  *         elif "options" in c:
  *             c["options"][prop_name] = value
  *         update_cm(self.id)             # <<<<<<<<<<<<<<
@@ -13256,7 +13433,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   __pyx_t_3 = NULL;
   __Pyx_INCREF(__pyx_v_update_cm);
   __pyx_t_6 = __pyx_v_update_cm; 
-  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 479, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 505, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -13276,12 +13453,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 479, __pyx_L1_error)
+    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 505, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
   }
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":480
+  /* "simplestart/ss_core/component.py":506
  *             c["options"][prop_name] = value
  *         update_cm(self.id)
  *         return self             # <<<<<<<<<<<<<<
@@ -13293,7 +13470,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   __pyx_r = __pyx_cur_scope->__pyx_v_self;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":451
+  /* "simplestart/ss_core/component.py":477
  * 
  *     # -
  *     def set(self, prop_name, value):             # <<<<<<<<<<<<<<
@@ -13323,7 +13500,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_16set(CYTHON_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":482
+/* "simplestart/ss_core/component.py":508
  *         return self
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -13370,32 +13547,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 482, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 508, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 482, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 508, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "visible", 0) < (0)) __PYX_ERR(0, 482, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "visible", 0) < (0)) __PYX_ERR(0, 508, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("visible", 1, 1, 1, i); __PYX_ERR(0, 482, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("visible", 1, 1, 1, i); __PYX_ERR(0, 508, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 482, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 508, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("visible", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 482, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("visible", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 508, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -13426,7 +13603,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_18visible(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("visible", 0);
 
-  /* "simplestart/ss_core/component.py":484
+  /* "simplestart/ss_core/component.py":510
  *     @property
  *     def visible(self):
  *         return self.res["content"]["options"]["visible"]             # <<<<<<<<<<<<<<
@@ -13434,22 +13611,22 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_18visible(CYT
  *     @visible.setter
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 484, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 510, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 484, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 510, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 484, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 510, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_visible); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 484, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_visible); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 510, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/component.py":482
+  /* "simplestart/ss_core/component.py":508
  *         return self
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -13469,7 +13646,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_18visible(CYT
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/component.py":486
+/* "simplestart/ss_core/component.py":512
  *         return self.res["content"]["options"]["visible"]
  * 
  *     @visible.setter             # <<<<<<<<<<<<<<
@@ -13517,39 +13694,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 486, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 512, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 486, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 512, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 486, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 512, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "visible", 0) < (0)) __PYX_ERR(0, 486, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "visible", 0) < (0)) __PYX_ERR(0, 512, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("visible", 1, 2, 2, i); __PYX_ERR(0, 486, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("visible", 1, 2, 2, i); __PYX_ERR(0, 512, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 486, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 512, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 486, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 512, __pyx_L3_error)
     }
     __pyx_v_self = values[0];
     __pyx_v_value = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("visible", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 486, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("visible", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 512, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -13586,7 +13763,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_20visible(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("visible", 0);
 
-  /* "simplestart/ss_core/component.py":488
+  /* "simplestart/ss_core/component.py":514
  *     @visible.setter
  *     def visible(self, value):
  *         from .main import update_cm             # <<<<<<<<<<<<<<
@@ -13595,14 +13772,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_20visible(CYT
 */
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
-    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 488, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_main, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_main, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 514, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_t_2;
   __Pyx_GOTREF(__pyx_t_1);
   {
     PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_update_cm};
     __pyx_t_3 = 0; {
-      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 488, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_ImportFrom(__pyx_t_1, __pyx_imported_names[__pyx_t_3]); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 514, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       switch (__pyx_t_3) {
         case 0:
@@ -13616,24 +13793,24 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_20visible(CYT
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":489
+  /* "simplestart/ss_core/component.py":515
  *     def visible(self, value):
  *         from .main import update_cm
  *         self.res["content"]["options"]["visible"] = value             # <<<<<<<<<<<<<<
  *         update_cm(self.id)
 */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 489, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_res); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 515, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 489, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_content); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 515, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 489, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Dict_GetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_options); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 515, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_visible, __pyx_v_value) < 0))) __PYX_ERR(0, 489, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_visible, __pyx_v_value) < 0))) __PYX_ERR(0, 515, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":490
+  /* "simplestart/ss_core/component.py":516
  *         from .main import update_cm
  *         self.res["content"]["options"]["visible"] = value
  *         update_cm(self.id)             # <<<<<<<<<<<<<<
@@ -13641,7 +13818,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_20visible(CYT
   __pyx_t_4 = NULL;
   __Pyx_INCREF(__pyx_v_update_cm);
   __pyx_t_5 = __pyx_v_update_cm; 
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 490, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_id); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 516, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __pyx_t_7 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -13661,12 +13838,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_9component_5props_20visible(CYT
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 490, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 516, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_core/component.py":486
+  /* "simplestart/ss_core/component.py":512
  *         return self.res["content"]["options"]["visible"]
  * 
  *     @visible.setter             # <<<<<<<<<<<<<<
@@ -14750,15 +14927,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_RefNannySetupContext("__Pyx_modinit_type_init_code", 0);
   /*--- Type init code ---*/
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_defaults_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults)) __PYX_ERR(0, 391, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_defaults_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults) < (0)) __PYX_ERR(0, 391, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_defaults_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults)) __PYX_ERR(0, 417, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_defaults_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults) < (0)) __PYX_ERR(0, 417, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults = &__pyx_type_11simplestart_7ss_core_9component___pyx_defaults;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults) < (0)) __PYX_ERR(0, 391, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults) < (0)) __PYX_ERR(0, 417, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_defaults);
@@ -14769,15 +14946,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class)) __PYX_ERR(0, 100, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class) < (0)) __PYX_ERR(0, 100, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class)) __PYX_ERR(0, 105, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class) < (0)) __PYX_ERR(0, 105, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class = &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class) < (0)) __PYX_ERR(0, 100, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class) < (0)) __PYX_ERR(0, 105, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct__padding_utility_class);
@@ -14788,15 +14965,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr)) __PYX_ERR(0, 114, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr) < (0)) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr)) __PYX_ERR(0, 119, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr) < (0)) __PYX_ERR(0, 119, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr = &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr) < (0)) __PYX_ERR(0, 114, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr) < (0)) __PYX_ERR(0, 119, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_1_genexpr);
@@ -14807,15 +14984,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid)) __PYX_ERR(0, 199, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid) < (0)) __PYX_ERR(0, 199, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid)) __PYX_ERR(0, 225, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid) < (0)) __PYX_ERR(0, 225, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid = &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid) < (0)) __PYX_ERR(0, 199, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid) < (0)) __PYX_ERR(0, 225, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_2_remove_children_by_pid);
@@ -14826,15 +15003,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__ = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_3___init___spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__)) __PYX_ERR(0, 370, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_3___init___spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__) < (0)) __PYX_ERR(0, 370, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__ = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_3___init___spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__)) __PYX_ERR(0, 396, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_3___init___spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__) < (0)) __PYX_ERR(0, 396, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__ = &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__) < (0)) __PYX_ERR(0, 370, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__) < (0)) __PYX_ERR(0, 396, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_3___init__);
@@ -14845,15 +15022,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_4_set_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set)) __PYX_ERR(0, 451, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_4_set_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set) < (0)) __PYX_ERR(0, 451, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_4_set_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set)) __PYX_ERR(0, 477, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_4_set_spec, __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set) < (0)) __PYX_ERR(0, 477, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set = &__pyx_type_11simplestart_7ss_core_9component___pyx_scope_struct_4_set;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set) < (0)) __PYX_ERR(0, 451, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set) < (0)) __PYX_ERR(0, 477, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_11simplestart_7ss_core_9component___pyx_scope_struct_4_set);
@@ -15267,372 +15444,381 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
  * 
  * UNKNOWN_KWARGS_WARN = True             # <<<<<<<<<<<<<<
  * 
- * _COMMON_KNOWN_KWARGS = {
+ * # Issue 2 shared sidebar  with  id
 */
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_UNKNOWN_KWARGS_WARN, Py_True) < (0)) __PYX_ERR(0, 8, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":11
+  /* "simplestart/ss_core/component.py":13
+ * #  add_component
+ * #
+ * SUPPRESSED_CONTAINER_ID = "__ss_suppressed_container__"             # <<<<<<<<<<<<<<
+ * 
+ * _COMMON_KNOWN_KWARGS = {
+*/
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_SUPPRESSED_CONTAINER_ID, __pyx_mstate_global->__pyx_n_u_ss_suppressed_container) < (0)) __PYX_ERR(0, 13, __pyx_L1_error)
+
+  /* "simplestart/ss_core/component.py":16
  * 
  * _COMMON_KNOWN_KWARGS = {
  *     "visible", "shared", "style", "class_", "css_class", "css_name",             # <<<<<<<<<<<<<<
  *     "className", "data", "handlers", "with_context", "bind"
  * }
 */
-  __pyx_t_2 = PySet_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 11, __pyx_L1_error)
+  __pyx_t_2 = PySet_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 16, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_shared) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_style) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_class_2) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_css_class) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_css_name) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_className) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_data) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_handlers) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_with_context) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_bind) < (0)) __PYX_ERR(0, 11, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS, __pyx_t_2) < (0)) __PYX_ERR(0, 10, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_shared) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_style) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_class_2) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_css_class) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_css_name) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_className) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_data) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_handlers) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_with_context) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PySet_Add(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_bind) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_COMMON_KNOWN_KWARGS, __pyx_t_2) < (0)) __PYX_ERR(0, 15, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":16
+  /* "simplestart/ss_core/component.py":21
  * 
  * _HALLUCINATED_KWARGS = {
  *     "model": "Streamlit state-binding style; use value= for the initial value and onchange= to write back",             # <<<<<<<<<<<<<<
  *     "key": "Streamlit component identity parameter; not supported in SimpleStart",
  *     "on_change": "Streamlit callback name; SimpleStart uses onchange",
 */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 16, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 21, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_model, __pyx_mstate_global->__pyx_kp_u_Streamlit_state_binding_style_us) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_key, __pyx_mstate_global->__pyx_kp_u_Streamlit_component_identity_par) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_on_change, __pyx_mstate_global->__pyx_kp_u_Streamlit_callback_name_SimpleSt) < (0)) __PYX_ERR(0, 16, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS, __pyx_t_2) < (0)) __PYX_ERR(0, 15, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_model, __pyx_mstate_global->__pyx_kp_u_Streamlit_state_binding_style_us) < (0)) __PYX_ERR(0, 21, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_key, __pyx_mstate_global->__pyx_kp_u_Streamlit_component_identity_par) < (0)) __PYX_ERR(0, 21, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_on_change, __pyx_mstate_global->__pyx_kp_u_Streamlit_callback_name_SimpleSt) < (0)) __PYX_ERR(0, 21, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_HALLUCINATED_KWARGS, __pyx_t_2) < (0)) __PYX_ERR(0, 20, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":22
+  /* "simplestart/ss_core/component.py":27
  * 
  * 
  * def _warn_unknown_kw(component, k):             # <<<<<<<<<<<<<<
  *     from ss_modules.errors import warn
  *     hint = _HALLUCINATED_KWARGS.get(k)
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_1_warn_unknown_kw, 0, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 22, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_1_warn_unknown_kw, 0, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 27, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw, __pyx_t_2) < (0)) __PYX_ERR(0, 22, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_warn_unknown_kw, __pyx_t_2) < (0)) __PYX_ERR(0, 27, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":31
+  /* "simplestart/ss_core/component.py":36
  * 
  * 
  * def warn_hallucinated_kwargs(component, kwargs):             # <<<<<<<<<<<<<<
  *     """ API model/key/on_change vuetify() """
  *     if not UNKNOWN_KWARGS_WARN:
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_3warn_hallucinated_kwargs, 0, __pyx_mstate_global->__pyx_n_u_warn_hallucinated_kwargs, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 31, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_3warn_hallucinated_kwargs, 0, __pyx_mstate_global->__pyx_n_u_warn_hallucinated_kwargs, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 36, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_warn_hallucinated_kwargs, __pyx_t_2) < (0)) __PYX_ERR(0, 31, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_warn_hallucinated_kwargs, __pyx_t_2) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":40
+  /* "simplestart/ss_core/component.py":45
  * 
  * 
  * def warn_unknown_kwargs(component, kwargs, known=None):             # <<<<<<<<<<<<<<
  *     """ kwargs API known """
  *     if not UNKNOWN_KWARGS_WARN:
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5warn_unknown_kwargs, 0, __pyx_mstate_global->__pyx_n_u_warn_unknown_kwargs, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 40, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5warn_unknown_kwargs, 0, __pyx_mstate_global->__pyx_n_u_warn_unknown_kwargs, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 45, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[10]);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_warn_unknown_kwargs, __pyx_t_2) < (0)) __PYX_ERR(0, 40, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_warn_unknown_kwargs, __pyx_t_2) < (0)) __PYX_ERR(0, 45, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":50
+  /* "simplestart/ss_core/component.py":55
  * 
  * 
  * def _norm_kw(s):             # <<<<<<<<<<<<<<
  *     return s.lower().replace("_", "").replace("-", "")
  * 
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_7_norm_kw, 0, __pyx_mstate_global->__pyx_n_u_norm_kw, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 50, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_7_norm_kw, 0, __pyx_mstate_global->__pyx_n_u_norm_kw, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 55, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_norm_kw, __pyx_t_2) < (0)) __PYX_ERR(0, 50, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_norm_kw, __pyx_t_2) < (0)) __PYX_ERR(0, 55, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":54
+  /* "simplestart/ss_core/component.py":59
  * 
  * 
  * def _check_param_value(component, k, v, options, difflib):             # <<<<<<<<<<<<<<
  *     """ options """
  *     from ss_modules.errors import warn
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_9_check_param_value, 0, __pyx_mstate_global->__pyx_n_u_check_param_value, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 54, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_9_check_param_value, 0, __pyx_mstate_global->__pyx_n_u_check_param_value, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 59, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_check_param_value, __pyx_t_2) < (0)) __PYX_ERR(0, 54, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_check_param_value, __pyx_t_2) < (0)) __PYX_ERR(0, 59, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":64
+  /* "simplestart/ss_core/component.py":69
  * 
  * 
  * def check_schema_kwargs(component, kwargs, schema):             # <<<<<<<<<<<<<<
  *     """ Schema  kwargs//
  *      API
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_11check_schema_kwargs, 0, __pyx_mstate_global->__pyx_n_u_check_schema_kwargs, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_11check_schema_kwargs, 0, __pyx_mstate_global->__pyx_n_u_check_schema_kwargs, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_check_schema_kwargs, __pyx_t_2) < (0)) __PYX_ERR(0, 64, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_check_schema_kwargs, __pyx_t_2) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":100
+  /* "simplestart/ss_core/component.py":105
  * 
  * 
  * def padding_utility_class(padding, css_class=""):             # <<<<<<<<<<<<<<
  *     """ padding  Vuetify ss.panel/sheet/dialog
  * 
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_13padding_utility_class, 0, __pyx_mstate_global->__pyx_n_u_padding_utility_class, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 100, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_13padding_utility_class, 0, __pyx_mstate_global->__pyx_n_u_padding_utility_class, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 105, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[11]);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_padding_utility_class, __pyx_t_2) < (0)) __PYX_ERR(0, 100, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_padding_utility_class, __pyx_t_2) < (0)) __PYX_ERR(0, 105, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":120
+  /* "simplestart/ss_core/component.py":125
  * 
  * 
  * class ComponentManager:             # <<<<<<<<<<<<<<
  *     """
  *     UI
 */
-  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_ComponentManager, __pyx_mstate_global->__pyx_n_u_ComponentManager, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_kp_u_UI); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 120, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_ComponentManager, __pyx_mstate_global->__pyx_n_u_ComponentManager, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_kp_u_UI); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 125, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
 
-  /* "simplestart/ss_core/component.py":124
+  /* "simplestart/ss_core/component.py":129
  *     UI
  *     """
  *     sys_bar = None             # <<<<<<<<<<<<<<
  * 
  *     def __init__(self):
 */
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_sys_bar, Py_None) < (0)) __PYX_ERR(0, 124, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_sys_bar, Py_None) < (0)) __PYX_ERR(0, 129, __pyx_L1_error)
 
-  /* "simplestart/ss_core/component.py":126
+  /* "simplestart/ss_core/component.py":131
  *     sys_bar = None
  * 
  *     def __init__(self):             # <<<<<<<<<<<<<<
  *         self.components = {}
  *         self.status_modified = set()
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_1__init__, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 126, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_1__init__, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 131, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_5) < (0)) __PYX_ERR(0, 126, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_5) < (0)) __PYX_ERR(0, 131, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":133
+  /* "simplestart/ss_core/component.py":140
  * 
  *     # containerid
  *     def get_active_container(self):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_3get_active_container, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_get_active_cont, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 133, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_3get_active_container, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_get_active_cont, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 140, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_active_container, __pyx_t_5) < (0)) __PYX_ERR(0, 133, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_active_container, __pyx_t_5) < (0)) __PYX_ERR(0, 140, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":145
+  /* "simplestart/ss_core/component.py":152
  *             return None
  * 
  *     def add_component(self, type, content=None, handlers=None, conditioner=None):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_5add_component, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_add_component, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 145, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_5add_component, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_add_component, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_5, __pyx_mstate_global->__pyx_tuple[12]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_add_component, __pyx_t_5) < (0)) __PYX_ERR(0, 145, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_add_component, __pyx_t_5) < (0)) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":199
+  /* "simplestart/ss_core/component.py":225
  *         return entry
  * 
  *     def remove_children_by_pid(self, pid):             # <<<<<<<<<<<<<<
  *         """
  *         pid
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_7remove_children_by_pid, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_remove_children_2, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 199, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_7remove_children_by_pid, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_remove_children_2, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 225, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_remove_children_by_pid_2, __pyx_t_5) < (0)) __PYX_ERR(0, 199, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_remove_children_by_pid_2, __pyx_t_5) < (0)) __PYX_ERR(0, 225, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":248
+  /* "simplestart/ss_core/component.py":274
  *         return to_delete
  * 
  *     def remove_children_by_pid_async(self, pid):             # <<<<<<<<<<<<<<
  *         to_delete = self.remove_children_by_pid(pid)
  *         try:
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_9remove_children_by_pid_async, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_remove_children_3, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 248, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_9remove_children_by_pid_async, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_remove_children_3, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 274, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_remove_children_by_pid_async_2, __pyx_t_5) < (0)) __PYX_ERR(0, 248, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_remove_children_by_pid_async_2, __pyx_t_5) < (0)) __PYX_ERR(0, 274, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":257
+  /* "simplestart/ss_core/component.py":283
  *         return to_delete
  * 
  *     def get_cleared_pids(self):             # <<<<<<<<<<<<<<
  *         pids = list(self.cleared_container_pids)
  *         self.cleared_container_pids.clear()
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_11get_cleared_pids, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_get_cleared_pid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[17])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 257, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_11get_cleared_pids, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_get_cleared_pid, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[17])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 283, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_cleared_pids, __pyx_t_5) < (0)) __PYX_ERR(0, 257, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_cleared_pids, __pyx_t_5) < (0)) __PYX_ERR(0, 283, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":262
+  /* "simplestart/ss_core/component.py":288
  *         return pids
  * 
  *     def is_component_active(self, id, state):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_13is_component_active, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_is_component_ac, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[18])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 262, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_13is_component_active, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_is_component_ac, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[18])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 288, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_is_component_active, __pyx_t_5) < (0)) __PYX_ERR(0, 262, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_is_component_active, __pyx_t_5) < (0)) __PYX_ERR(0, 288, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":314
+  /* "simplestart/ss_core/component.py":340
  * 
  *     #
  *     def get_active(self, state, current_page=None):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_15get_active, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_get_active, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 314, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_16ComponentManager_15get_active, 0, __pyx_mstate_global->__pyx_n_u_ComponentManager_get_active, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 340, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_5, __pyx_mstate_global->__pyx_tuple[10]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_active, __pyx_t_5) < (0)) __PYX_ERR(0, 314, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get_active, __pyx_t_5) < (0)) __PYX_ERR(0, 340, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_core/component.py":120
+  /* "simplestart/ss_core/component.py":125
  * 
  * 
  * class ComponentManager:             # <<<<<<<<<<<<<<
  *     """
  *     UI
 */
-  __pyx_t_5 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_ComponentManager, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 120, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_ComponentManager, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 125, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_ComponentManager, __pyx_t_5) < (0)) __PYX_ERR(0, 120, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_ComponentManager, __pyx_t_5) < (0)) __PYX_ERR(0, 125, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/component.py":349
+  /* "simplestart/ss_core/component.py":375
  * 
  * #vuetifypropprops
  * class props:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_props, __pyx_mstate_global->__pyx_n_u_props, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_kp_u_vuetify_vuetify_prop_1_vuetify); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 349, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_props, __pyx_mstate_global->__pyx_n_u_props, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_kp_u_vuetify_vuetify_prop_1_vuetify); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 375, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = PyList_New(0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 349, __pyx_L1_error)
+  __pyx_t_5 = PyList_New(0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 375, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
 
-  /* "simplestart/ss_core/component.py":370
+  /* "simplestart/ss_core/component.py":396
  *         -  props
  *     """
  *     def __init__(self, res, state_bindings=None):             # <<<<<<<<<<<<<<
  *         self.__name = "" #__
  *         self.res = res
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_1__init__, 0, __pyx_mstate_global->__pyx_n_u_props___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 370, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_1__init__, 0, __pyx_mstate_global->__pyx_n_u_props___init, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 396, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[10]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_4) < (0)) __PYX_ERR(0, 370, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_init, __pyx_t_4) < (0)) __PYX_ERR(0, 396, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":396
+  /* "simplestart/ss_core/component.py":422
  *                         # print(f"[DEBUG props.__init__] : {attr_name}")
  * 
  *     def _on_state_changed(self, attr_name, new_value):             # <<<<<<<<<<<<<<
  *         """ state """
  *         # print(f"[DEBUG _on_state_changed] attr_name: {attr_name}, new_value: {new_value}")
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_3_on_state_changed, 0, __pyx_mstate_global->__pyx_n_u_props__on_state_changed, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 396, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_3_on_state_changed, 0, __pyx_mstate_global->__pyx_n_u_props__on_state_changed, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 422, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_on_state_changed, __pyx_t_4) < (0)) __PYX_ERR(0, 396, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_on_state_changed, __pyx_t_4) < (0)) __PYX_ERR(0, 422, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":412
+  /* "simplestart/ss_core/component.py":438
  *             self.set(attr_name, new_value)
  * 
  *     def __getattr__(self, name):             # <<<<<<<<<<<<<<
  *         #  prop.size
  *         if name.startswith('_'):
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_5__getattr__, 0, __pyx_mstate_global->__pyx_n_u_props___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[22])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 412, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_5__getattr__, 0, __pyx_mstate_global->__pyx_n_u_props___getattr, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[22])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 438, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
   PyList_Append(__pyx_t_5, __pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_4) < (0)) __PYX_ERR(0, 412, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_getattr, __pyx_t_4) < (0)) __PYX_ERR(0, 438, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":421
+  /* "simplestart/ss_core/component.py":447
  *         return self.get(name)
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -15640,7 +15826,7 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
  *         return self.res["id"]
 */
   __pyx_t_7 = NULL;
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_7id, 0, __pyx_mstate_global->__pyx_n_u_props_id, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[23])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 421, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_7id, 0, __pyx_mstate_global->__pyx_n_u_props_id, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[23])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 447, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
@@ -15651,13 +15837,13 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
     __pyx_t_4 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_property, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 421, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 447, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
   }
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_id, __pyx_t_4) < (0)) __PYX_ERR(0, 421, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_id, __pyx_t_4) < (0)) __PYX_ERR(0, 447, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":425
+  /* "simplestart/ss_core/component.py":451
  *         return self.res["id"]
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -15665,7 +15851,7 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
  *         return self.res["type"]
 */
   __pyx_t_8 = NULL;
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_9tag, 0, __pyx_mstate_global->__pyx_n_u_props_tag, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 425, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_9tag, 0, __pyx_mstate_global->__pyx_n_u_props_tag, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 451, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
@@ -15676,74 +15862,74 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
     __pyx_t_4 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_property, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 425, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 451, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
   }
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_tag, __pyx_t_4) < (0)) __PYX_ERR(0, 425, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_tag, __pyx_t_4) < (0)) __PYX_ERR(0, 451, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":432
+  /* "simplestart/ss_core/component.py":458
  *     #button
  *     #
  *     def update_cm(self):             # <<<<<<<<<<<<<<
  *         from .main import update_cm
  *         update_cm(self.id)
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_11update_cm, 0, __pyx_mstate_global->__pyx_n_u_props_update_cm, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[25])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 432, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_11update_cm, 0, __pyx_mstate_global->__pyx_n_u_props_update_cm, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[25])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 458, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_update_cm, __pyx_t_4) < (0)) __PYX_ERR(0, 432, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_update_cm, __pyx_t_4) < (0)) __PYX_ERR(0, 458, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":436
+  /* "simplestart/ss_core/component.py":462
  *         update_cm(self.id)
  * 
  *     def update(self, **kwargs):             # <<<<<<<<<<<<<<
  *         from .main import update_cm
  *         for x in kwargs:
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_13update, 0, __pyx_mstate_global->__pyx_n_u_props_update, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[26])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 436, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_13update, 0, __pyx_mstate_global->__pyx_n_u_props_update, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[26])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 462, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_update, __pyx_t_4) < (0)) __PYX_ERR(0, 436, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_update, __pyx_t_4) < (0)) __PYX_ERR(0, 462, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":442
+  /* "simplestart/ss_core/component.py":468
  *         update_cm(self.id)
  * 
  *     def get(self, prop_name, default=""):             # <<<<<<<<<<<<<<
  *         c = self.res["content"]
  *         if prop_name in c:
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_15get, 0, __pyx_mstate_global->__pyx_n_u_props_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[27])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 442, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_15get, 0, __pyx_mstate_global->__pyx_n_u_props_get, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[27])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 468, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[11]);
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_4) < (0)) __PYX_ERR(0, 442, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_get, __pyx_t_4) < (0)) __PYX_ERR(0, 468, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":451
+  /* "simplestart/ss_core/component.py":477
  * 
  *     # -
  *     def set(self, prop_name, value):             # <<<<<<<<<<<<<<
  *         #  StatePropBinding
  *         if hasattr(value, '__class__') and "StatePropBinding" in str(type(value)):
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_17set, 0, __pyx_mstate_global->__pyx_n_u_props_set, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[28])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 451, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_17set, 0, __pyx_mstate_global->__pyx_n_u_props_set, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[28])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 477, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_set, __pyx_t_4) < (0)) __PYX_ERR(0, 451, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_set, __pyx_t_4) < (0)) __PYX_ERR(0, 477, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":482
+  /* "simplestart/ss_core/component.py":508
  *         return self
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -15751,7 +15937,7 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
  *         return self.res["content"]["options"]["visible"]
 */
   __pyx_t_7 = NULL;
-  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_19visible, 0, __pyx_mstate_global->__pyx_n_u_props_visible, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[29])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 482, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_19visible, 0, __pyx_mstate_global->__pyx_n_u_props_visible, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[29])); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 508, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_8);
@@ -15762,13 +15948,13 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
     __pyx_t_4 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_property, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 482, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 508, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
   }
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, __pyx_t_4) < (0)) __PYX_ERR(0, 482, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, __pyx_t_4) < (0)) __PYX_ERR(0, 508, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":486
+  /* "simplestart/ss_core/component.py":512
  *         return self.res["content"]["options"]["visible"]
  * 
  *     @visible.setter             # <<<<<<<<<<<<<<
@@ -15781,12 +15967,12 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
     PyErr_Clear();
     __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_visible);
   }
-  if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 486, __pyx_L1_error)
+  if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 512, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_setter); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 486, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_setter); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 512, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_21visible, 0, __pyx_mstate_global->__pyx_n_u_props_visible, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[30])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 486, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_9component_5props_21visible, 0, __pyx_mstate_global->__pyx_n_u_props_visible, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_component, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[30])); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 512, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_7);
@@ -15798,27 +15984,27 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
     __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
-    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 486, __pyx_L1_error)
+    if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 512, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
   }
-  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, __pyx_t_4) < (0)) __PYX_ERR(0, 486, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_visible, __pyx_t_4) < (0)) __PYX_ERR(0, 512, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "simplestart/ss_core/component.py":349
+  /* "simplestart/ss_core/component.py":375
  * 
  * #vuetifypropprops
  * class props:             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_props, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 349, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_props, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 375, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
   #endif
-  if (__Pyx_CyFunction_InitClassCell(__pyx_t_5, __pyx_t_4) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
+  if (__Pyx_CyFunction_InitClassCell(__pyx_t_5, __pyx_t_4) < (0)) __PYX_ERR(0, 375, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_props, __pyx_t_4) < (0)) __PYX_ERR(0, 349, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_props, __pyx_t_4) < (0)) __PYX_ERR(0, 375, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
@@ -15873,11 +16059,11 @@ __Pyx_RefNannySetupContext("PyInit_component", 0);
 
 static int __Pyx_InitCachedBuiltins(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
-  __pyx_builtin_property = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_property); if (!__pyx_builtin_property) __PYX_ERR(0, 421, __pyx_L1_error)
-  __pyx_builtin_map = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_map); if (!__pyx_builtin_map) __PYX_ERR(0, 61, __pyx_L1_error)
-  __pyx_builtin_min = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_min); if (!__pyx_builtin_min) __PYX_ERR(0, 117, __pyx_L1_error)
-  __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_print); if (!__pyx_builtin_print) __PYX_ERR(0, 243, __pyx_L1_error)
-  __pyx_builtin_super = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_super); if (!__pyx_builtin_super) __PYX_ERR(0, 415, __pyx_L1_error)
+  __pyx_builtin_property = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_property); if (!__pyx_builtin_property) __PYX_ERR(0, 447, __pyx_L1_error)
+  __pyx_builtin_map = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_map); if (!__pyx_builtin_map) __PYX_ERR(0, 66, __pyx_L1_error)
+  __pyx_builtin_min = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_min); if (!__pyx_builtin_min) __PYX_ERR(0, 122, __pyx_L1_error)
+  __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_print); if (!__pyx_builtin_print) __PYX_ERR(0, 269, __pyx_L1_error)
+  __pyx_builtin_super = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_super); if (!__pyx_builtin_super) __PYX_ERR(0, 441, __pyx_L1_error)
 
   /* Cached unbound methods */
   __pyx_mstate->__pyx_umethod_PyDict_Type_get.type = (PyObject*)&PyDict_Type;
@@ -15903,109 +16089,109 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "simplestart/ss_core/component.py":51
+  /* "simplestart/ss_core/component.py":56
  * 
  * def _norm_kw(s):
  *     return s.lower().replace("_", "").replace("-", "")             # <<<<<<<<<<<<<<
  * 
  * 
 */
-  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_n_u__2, __pyx_mstate_global->__pyx_kp_u__3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_n_u__2, __pyx_mstate_global->__pyx_kp_u__3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[0]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[0]);
-  __pyx_mstate_global->__pyx_tuple[1] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__4, __pyx_mstate_global->__pyx_kp_u__3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[1])) __PYX_ERR(0, 51, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[1] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_kp_u__4, __pyx_mstate_global->__pyx_kp_u__3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[1])) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[1]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[1]);
 
-  /* "simplestart/ss_core/component.py":112
+  /* "simplestart/ss_core/component.py":117
  *     if isinstance(padding, str):
  *         token = padding.strip()
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""             # <<<<<<<<<<<<<<
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):
 */
-  __pyx_mstate_global->__pyx_slice[0] = PySlice_New(Py_None, __pyx_mstate_global->__pyx_int_3, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_slice[0])) __PYX_ERR(0, 112, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_slice[0] = PySlice_New(Py_None, __pyx_mstate_global->__pyx_int_3, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_slice[0])) __PYX_ERR(0, 117, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_slice[0]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_slice[0]);
 
-  /* "simplestart/ss_core/component.py":114
+  /* "simplestart/ss_core/component.py":119
  *         return token if token[:3] in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-") else ""
  *     css_class = css_class or ""
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):             # <<<<<<<<<<<<<<
  *         return ""
  *     steps = [(4, "pa-1"), (8, "pa-2"), (12, "pa-3"), (16, "pa-4"), (24, "pa-5"), (48, "pa-6")]
 */
-  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(7, __pyx_mstate_global->__pyx_kp_u_pa, __pyx_mstate_global->__pyx_kp_u_px, __pyx_mstate_global->__pyx_kp_u_py, __pyx_mstate_global->__pyx_kp_u_pt, __pyx_mstate_global->__pyx_kp_u_pb, __pyx_mstate_global->__pyx_kp_u_pl, __pyx_mstate_global->__pyx_kp_u_pr); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(7, __pyx_mstate_global->__pyx_kp_u_pa, __pyx_mstate_global->__pyx_kp_u_px, __pyx_mstate_global->__pyx_kp_u_py, __pyx_mstate_global->__pyx_kp_u_pt, __pyx_mstate_global->__pyx_kp_u_pb, __pyx_mstate_global->__pyx_kp_u_pl, __pyx_mstate_global->__pyx_kp_u_pr); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[2]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[2]);
 
-  /* "simplestart/ss_core/component.py":116
+  /* "simplestart/ss_core/component.py":121
  *     if any(p in css_class for p in ("pa-", "px-", "py-", "pt-", "pb-", "pl-", "pr-")):
  *         return ""
  *     steps = [(4, "pa-1"), (8, "pa-2"), (12, "pa-3"), (16, "pa-4"), (24, "pa-5"), (48, "pa-6")]             # <<<<<<<<<<<<<<
  *     return min(steps, key=lambda s: abs(s[0] - padding))[1]
  * 
 */
-  __pyx_mstate_global->__pyx_tuple[3] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_4, __pyx_mstate_global->__pyx_kp_u_pa_1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[3])) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[3] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_4, __pyx_mstate_global->__pyx_kp_u_pa_1); if (unlikely(!__pyx_mstate_global->__pyx_tuple[3])) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[3]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[3]);
-  __pyx_mstate_global->__pyx_tuple[4] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_8, __pyx_mstate_global->__pyx_kp_u_pa_2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[4])) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[4] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_8, __pyx_mstate_global->__pyx_kp_u_pa_2); if (unlikely(!__pyx_mstate_global->__pyx_tuple[4])) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[4]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[4]);
-  __pyx_mstate_global->__pyx_tuple[5] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_12, __pyx_mstate_global->__pyx_kp_u_pa_3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[5])) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[5] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_12, __pyx_mstate_global->__pyx_kp_u_pa_3); if (unlikely(!__pyx_mstate_global->__pyx_tuple[5])) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[5]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[5]);
-  __pyx_mstate_global->__pyx_tuple[6] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_16, __pyx_mstate_global->__pyx_kp_u_pa_4); if (unlikely(!__pyx_mstate_global->__pyx_tuple[6])) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[6] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_16, __pyx_mstate_global->__pyx_kp_u_pa_4); if (unlikely(!__pyx_mstate_global->__pyx_tuple[6])) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[6]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[6]);
-  __pyx_mstate_global->__pyx_tuple[7] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_24, __pyx_mstate_global->__pyx_kp_u_pa_5); if (unlikely(!__pyx_mstate_global->__pyx_tuple[7])) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[7] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_24, __pyx_mstate_global->__pyx_kp_u_pa_5); if (unlikely(!__pyx_mstate_global->__pyx_tuple[7])) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[7]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[7]);
-  __pyx_mstate_global->__pyx_tuple[8] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_48, __pyx_mstate_global->__pyx_kp_u_pa_6); if (unlikely(!__pyx_mstate_global->__pyx_tuple[8])) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[8] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_int_48, __pyx_mstate_global->__pyx_kp_u_pa_6); if (unlikely(!__pyx_mstate_global->__pyx_tuple[8])) __PYX_ERR(0, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[8]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[8]);
 
-  /* "simplestart/ss_core/component.py":172
+  /* "simplestart/ss_core/component.py":198
  * 
  *         #
  *         is_shared = content.get("options", {}).get("shared", False) if content else False             # <<<<<<<<<<<<<<
  * 
  *         #  "shared"
 */
-  __pyx_mstate_global->__pyx_tuple[9] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_n_u_shared, Py_False); if (unlikely(!__pyx_mstate_global->__pyx_tuple[9])) __PYX_ERR(0, 172, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[9] = PyTuple_Pack(2, __pyx_mstate_global->__pyx_n_u_shared, Py_False); if (unlikely(!__pyx_mstate_global->__pyx_tuple[9])) __PYX_ERR(0, 198, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[9]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[9]);
 
-  /* "simplestart/ss_core/component.py":40
+  /* "simplestart/ss_core/component.py":45
  * 
  * 
  * def warn_unknown_kwargs(component, kwargs, known=None):             # <<<<<<<<<<<<<<
  *     """ kwargs API known """
  *     if not UNKNOWN_KWARGS_WARN:
 */
-  __pyx_mstate_global->__pyx_tuple[10] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[10])) __PYX_ERR(0, 40, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[10] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[10])) __PYX_ERR(0, 45, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[10]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[10]);
 
-  /* "simplestart/ss_core/component.py":100
+  /* "simplestart/ss_core/component.py":105
  * 
  * 
  * def padding_utility_class(padding, css_class=""):             # <<<<<<<<<<<<<<
  *     """ padding  Vuetify ss.panel/sheet/dialog
  * 
 */
-  __pyx_mstate_global->__pyx_tuple[11] = PyTuple_Pack(1, ((PyObject*)__pyx_mstate_global->__pyx_kp_u__3)); if (unlikely(!__pyx_mstate_global->__pyx_tuple[11])) __PYX_ERR(0, 100, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[11] = PyTuple_Pack(1, ((PyObject*)__pyx_mstate_global->__pyx_kp_u__3)); if (unlikely(!__pyx_mstate_global->__pyx_tuple[11])) __PYX_ERR(0, 105, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[11]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[11]);
 
-  /* "simplestart/ss_core/component.py":145
+  /* "simplestart/ss_core/component.py":152
  *             return None
  * 
  *     def add_component(self, type, content=None, handlers=None, conditioner=None):             # <<<<<<<<<<<<<<
  *         """
  * 
 */
-  __pyx_mstate_global->__pyx_tuple[12] = PyTuple_Pack(3, Py_None, Py_None, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[12])) __PYX_ERR(0, 145, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[12] = PyTuple_Pack(3, Py_None, Py_None, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[12])) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[12]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[12]);
   #if CYTHON_IMMORTAL_CONSTANTS
@@ -16057,34 +16243,34 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 10; } index[] = {{1},{13},{10},{50},{68},{91},{72},{23},{15},{6},{0},{1},{1},{2},{7},{15},{6},{15},{2},{11},{33},{9},{3},{4},{4},{4},{4},{4},{4},{3},{3},{3},{3},{3},{3},{69},{51},{20},{24},{32},{24},{25},{27},{941},{38},{20},{16},{25},{30},{27},{37},{33},{36},{69},{39},{45},{20},{20},{16},{19},{1},{0},{17},{3},{12},{13},{8},{18},{4},{10},{9},{4},{4},{7},{1},{8},{18},{19},{3},{9},{9},{6},{17},{5},{22},{18},{5},{11},{8},{20},{4},{9},{9},{12},{10},{11},{6},{9},{15},{7},{15},{2},{9},{8},{12},{12},{14},{6},{4},{7},{7},{7},{1},{5},{5},{8},{8},{7},{3},{10},{20},{16},{17},{15},{12},{11},{17},{8},{4},{3},{2},{3},{8},{19},{13},{9},{4},{5},{1},{3},{4},{5},{9},{6},{8},{2},{5},{4},{8},{11},{3},{13},{3},{5},{10},{7},{1},{4},{8},{9},{4},{4},{8},{8},{11},{12},{9},{17},{7},{1},{7},{21},{38},{39},{4},{6},{11},{11},{3},{4},{11},{3},{11},{5},{9},{8},{5},{17},{14},{32},{12},{23},{9},{8},{9},{27},{9},{12},{15},{13},{12},{19},{12},{15},{22},{28},{25},{7},{3},{1},{6},{6},{4},{4},{12},{4},{3},{12},{10},{6},{6},{29},{3},{13},{17},{10},{5},{6},{14},{15},{15},{5},{5},{5},{5},{7},{3},{8},{9},{5},{4},{9},{5},{4},{1},{6},{9},{5},{4},{5},{1},{5},{6},{7},{4},{24},{16},{19},{14},{12},{1},{3},{27},{58},{140},{37},{37},{88},{304},{160},{60},{133},{149},{33},{294},{37},{48},{18},{28},{13},{21},{16},{121},{2},{73},{18},{65},{271},{60},{37},{396},{13}};
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (3826 bytes) */
-const char* const cstring = "BZh91AY&SY\352^\361S\000\0025\177\377\377\377\377\377\377\377\377\377\277\377\377\377\377\377\377\372\377\377\377\337\377\337\355\377\300@@@O\340\300\000`\r\337z\272#n\363\335\356\273+ns\235\326\332;\273\243H\311\223n\233`\300\360\000\024p\270\206\204D\205<LI\265\031<\232\2150\322z\032\233e=\000\321\211\223\324\300T\364\311\017\024\365\017S\311\215#(i\223\311\246\024\323\324mOI\352lj\2322<\nd\323\324\365\036I\342\232\031\2426\243@J!2\000\t\246\223\320LS\310\246j\214\324\321\246\207\244\r\000d\000\000h\001\240\000\017I\240\031='\244\365\032z\200=@\003@\000\000\032h\320h&\022F\251\342eO\324\217\324L\233P4\032\r\352\230\2324\000\000h\000\001\240\001\240\006\232\032\000\017P\000\000\000\000\000\000\000\004\211\023D\310\251\372#S\324\310\332\206\321\246\206\243@4z\200\000\006\215\000\r\000\000\000\0004\032\000\364\203@\000\000\000\000\000\006\204\014\214\206\232d\006C@\014\203#F\203!\240i\241\241\210\000\3102\0324\006@\030 \3202\000\320\000\323@\014\215\030#@h\000I @\tOMS\332\236\242~\223H\314Q\265\006\200\000\000\001\240\000\000\000\365\000\000h\000\000i\246\217P\000\000\000\0004\000\274e\336\271\251\302\326i\3354&\010\336\212\375\010 \367\275}\023`\014\236\360e\362\375c\240@\204x\003\252d\023\214\346W2\205qI:\207;\021*\277S\366m\241\264+\202*\204Jr`\301R\214aO\374(Y\263\323\t\344\266n\221j\271\222d\300\303\r\200\332\0060m6\r4\2061\350\253U\\[\201\013\020\303C\031\t\273\263\372\364\376\354\275\354\311\333\257\337x?\274\375\r\262\302\274\251\207\031\223&A\025@\2043:\374\305\212\264\r\215\266\3206\233\023cbM\246\305xV\212\320\255\241\261\265h\305Z\241Ji\n\315\242\375\223\013\210F=\220\212\332*`\323ci\223u+\366\261\215\246\306\321\\A\n\335B\260\n\313\320\331\177l\305\250&=\214\245\n\252G\211Q\035\203\3079X\361l\332\244\006\272\"\242T\245H5\030\004j(\217&\204\244\261\326\226(\201/$\311R)L\363\317:\332\2643\253\310HWB1\227P\361\312]]\212F\205\317\n\340\341\265\324Ut\325B\021\332J\332\306\243f\037\022O\"a\226\266\373\305\006\236|\202gPQ,\370\276\275\251$\226\255\010\356g\373<""\036Q\275\257K\3079r\316\365\347Y\020\365\221\r\353\253\372\247\261,\244l\034\274\210\3252\351\303/l\275\023\367\277\207\007\212\313\254\303}y3\016u4\254\322g,\374\376\013\375\374\247PKfZ\201r\2463\021\206%\316s|s\2522\335\246\374P\n\021\305\003\010\301\246\031C\226\\\253B\2023\223\n\210j\256y^\t\003Q\254\211\263N7|\225\221\021nX\325\232\210\2737j\005J\256\034:\253\361\202\324\231\325\270\254kd-\230\006e\266\332B\212)\231\221\3040mR\373h\210\244u\207\230U\016\324\371\242x\230\361\330\356\227'W\312\372w\225\327\354\273_r\235,\253\333\214Q\227:8\302j\2459\250\034\312\310R%$B\207\223\022\273*\376\233\232\310\234\215&\271\221|\251j\222\247M\224\265-4I\324\357g\275<xN\020|G\216\252]V\302\267\225y\365RY\026k\264\272H\320M\244+\320\364\002\270\030TU.\335\305\217\003\273\277G\213E|9>\270F\316j\322e2\276\261\373\377DE\030\325N\243\016[\240t=^\237x\265\222\322LW^\321F\201:5\201\331\023\360R\257>\037D0\371<X\005h\025\242J\225\230^\326\n\252\343\325\245\352\345k\305jR\n\221A\020\030\324\3048\205\003~\025a\235\272\344=6E\332\020\364>\025\267\305\353\201{y\324h\357\001\204=@\234T\024\316udJ\\\031\305B\245$3\354_\014l{\204\250\023=\266~\2553\345\320\251\021$\377\023\271\341\225:\035\r\"\r\242\256\177sg@\223y\206\273\256\277\n\362\231l\263\023!\276\375\020\264R\321R\250\002\244-,\233h\324F\226\003\322\030\244\231\016\025\315\224*h@\260\026L@\217\211\024\305\305\303\033\026t\365\225\252J\262F\244 @\256\365\267\334;V\265\032\036s\306\371\016t\330q\225\027\227WwGjh\332?.\216\354a$\30531\303G\345\247\244xZ\376u\t$\212-,\362:]\326f\014\215\027\226O<k\261\365.\335:\330\345k*\322\310u\345\217\022\255u#[t\235z\274\326^uk\215\362|\205d9:\253\213e\031\221\214\314\363\rN\"\262\330\260\276\224A\014\350\232(\326\013\245\010\2121\033\022\337:\300\242\033U\024\327Z\300\013\252 \022\302.d)\003\236\t\366c`\214\312$\314\304\336\013\206\202\036\005\2557\357\221=\207P9\003s\\\364)e\223\263\212\341;<0+tc6^L\367\222\264'\225%xM**a\250-\030\031\230\243\"\3655\204\322\031\312\241\020}i\220\333-\035\273""\0021\032\016C\340+\367\302\244M\n\215\nQW\234!\310L%\305%\230(AU\"\031}\264\346\001\200`\260E\347\210\202\272\312;\251(m\211\247\204\210w\340\332i\202Y\246b\324\214\324f\031i\314\353\032\276\031\361+F(\366\261\316\030\327\254Q7\304D\370[\303\301zT\245l\331\267\000V\363p\222\316\316*f\036\225\271\373,\354d\355S^\314\241E\022\266\263\030\323\222S\265\0211\274\010\313)YF\306\212\2248a\224\325\036\235\252\233f\325;M\213\230\\\350\361\266\250\202\312\242\324\311\224\215@{\214\324\331L\222\363\360),D\026\245]\231\220\326iM\317#\332\034D(b\303yH\233R\250'3I\205(\254\276\203\021\343F4\355\202':+\311\215\225\343\337$\245d\311\2266^\001\205\034\233\261A\244[~.*\311\234\3624F&^\004\364\022Z\024\262j\246\331\226QL\226=*\234\025\304P\230\306\223L3\356\363\232@ \360\001\3348\026\\%W\230\024I\036\213\004\006\002\261\246f=M\341\233z\365\372\026\327p\325 fI\316y!\253/Jt\225\014\234\31415\224\341\201Cjg\246\202\322T\032\200\252\364'^\\\333_v\231\227=.\2222j-}-\2321\025m\203\321@n\214\210\t\312`\347:\245\".\253Uu\231\020n\025\303\317\231\036\205x\353G\237\320h]\263\276C9\020j\230\341\232D\330\251\"\303\001\210\341K\363\264\023s\010\356d\036-\002\253r\330\266\316NO\033\024UY\366\327_3u\366\025\2326!p\341\210lT\006\264\272\375M\023\n\367\016v1\247Z0]x\251:\245P\231[\235M\253\022\220\360\227L\3620l\207(\007\213r-\024.\306\254\270\302lF\013)\222\032\300S\005\032X\331\224\241T\340\367\301K\2430\224\342K\250N\020\226g\323\234\212\207\021A\025\020ux\342\005\210\0337qf\325\"1\344\271\020\223\227VmX)\323\t\020-C-\211\274\rw\227H5\261\204c2\272!J\250\215\227aA\211T\236\212\3067F\271\022%\206\010\230\260\270zV\342\014S\321m\3653\235\222c\300\3504Pe0\2340[3\343\005f-<gbH0\024\000\310\025o\241\321\2736\023\004\222\231\253\306\236@y\002\")\262\272\222\230\304`) \260\274\252\002d\245\"@&\233T\222\224\222\232\030\215\035e\371bL\262r\213\353\0308k\256\274\341%k\002\020\341\220\245\003\035\315\265\r\313\013\323]6\310j\360_CC%\016\213\333\r\374pA\302\010a\026\322d\017&\001V\346\031\003\\\017a\004*\306I"",\"b2. \260\302#\027\220F \373\341\220\244]o\240\361\337C\263\354\353\227\2175\227\233\226\364\300|]\245w\351\324\242d\3150\232\024+\313=\023\001\327f`\tuc\333A\034\274\312\031\276\343],%\210mQ\013{r\320\371f\270\001\3744\264b\3232|\315\305\221\232\215`;Z@\317\036GV\343\\M\266Fw\216\213\336\231\363\\\2554\316\005\205\0146\322\223\214QI\367\017l\245%\233)&cG\001\2426<\375S\200\226I\206\334\030j\033\233\006\260n9XU\035\002\206\3741\005\270\265\016T\312\032\233\255\"\250\301Y/\326\303\030\215h\365Y\014\005\006(\026n\324\206I\341z\215Xr\231(\244Fw\314%A\312\334,h\325`\261\203<\r\252{\245\216\372<\226]$G\223\2461a<T\361\335\037\023\253c\342\266}\025\t\222tU9\315\211\323\314\341\225^\331_\025\212$+cS\025u\265\340\322\022F\301\314\232\211\302\214\233\r\271\314\375}5\230hV0\226\372\213U\343\204TA\351\335U\223\031U\216Lm\264\334\310\206\335',5\350(-]\004\334D0\30187\240\\VP\021H0\204\356\250\340a\317\321M\202#\343\020\316I\215\205\026\001\245\r\2526\301]\025\210\2031m\263\307\022\253\224\245\n,Jb\022\305,\205\202Q=!\031\010q&(b\230\230\240\321sl\250\016\270\025\253\220\322\226\033K\307\222\232/X\355K\3143\022#\366JvP\246I\256\352\216^\314i)!{3\245*\240(\216W\327<hsq\206\360\206\331\235\321\216y`\254\010\334\306fICz[\273\217\036U(\214\333\"fn\240\217\252ju\350\233\344ihZ\315j\330\342\216b\3151g\252$\251G\351b0\336\327o\327\3323C2\224\265s\201\235\371\033\024l\037\367\374\243f\306\241\007\371\311\206I\214\275\367\366\304\021Tl\314\343\311\004\305\3675UkB\036\006\013\026\373\212\274}*k\372k\266i\261\246\233b4,]\323f\247d\243\213\033\337\003\2135\226\307\235\3170}\360)\357\020\214\247!\353\345\0044\336\376\324maP\037^\220$l\340\234\327\347R*\375(\274#\375\202\244X}\214{'\n{%\230fH\273'\374R-Vy\215sy\345\255\202\021\014\335\\\267`\347\331\331\265\253\326\265\234p\275\301\360:\003l\316;'\271\262\006\241uPC\3403\242\032<cv\356FAQ\333\265\030\007\241\216\246\031I\035\247\004\020\255\214%!\226Ag\373:j\321\244_-\002(Q\212S\030\224\331\205\031h\302\220\"\321\203\034p6DX\247\307/!\223""\004\334\031\270\000\374`\030!\026\030G\\\201\0132\370\305\032\351B\217\237q\224u\341\220\331\033Tt\362\235(T\205\337\245\246\255X\347\026\021\274`\363\331\373\3440|*\307\314yL<y\363\367\022\367\260\303-2\031Y\274\313z;\005\370\035v\264\023S\025\335\006\026\301\201\nX\2155\245\007\322`B\256LH1-\342I\334II\031\010\020\314B\3242%*\3413 \234L\336\240\240L\214\2243S\204|.cZ\210dB\347\324-\226\3040!\204!\261\024x\005\200\223\361\220\032\322\242K\326\022\273p\342rq\253\371C\222\025`zl\254*\306\254oA\327\204\021\035\021\234\0100\372\321#F@\332\005\374hq\236\201\233\031\262\206\344\034\334h\203\002\tlE\230\213\024\344\262\244\335\312E(:\025\332!\002\342\315044\2578\221b\024\275\340A\020*\006\274\030!\022:\324\"\210\214\275.\213\350uf\204\232c\304I~\270\241\371\221>\034M\230\3521\333+\305\316,\031\263!\004\000\032\246\353\277\177\321\013K\317\225;Z\227\315\212\023^\363PT\204/oZ\255*x\010:J\205\0001\002\230\311\365r#@\320\316\262\346\352;\332:\314\027\353x+;\332\257\260\332f\2641[\237\204\325\366\321k[\0261^r\3073\277\325\370\220.\2729\204(%\342\332l\231\177[fk\346F\330\327\203\022\037\362\256\345\013\347\255\032\255\032x0\353_\363CH\240{*\364\365]\366\336\251\244\030\205Yy41\202\371\241_#1\336;v\363\255\331\016\347\252\335\335:\273;\001\303\2479\007\262a\301\001L\003|\341P\005\030\036\002\027D\364\300\025'O/\265m\213o\213GIo;\356/+ym\225\257\213UQb\346\231\033\3219\233\241n\202\312\332\326\317$\255\250\255\027\237\254K\252\177\240b\223\375\"\242\316r\001\250\234\206\345\350f\347f\200P\025$M\277\371\010\2203\266\214\332\377r\311\261\363:\374\025\325#\226\016,G \323\215_E\237\306\240\356\343\343\210s\374\255\227\021\341}\257\034n\274\274\032}\321\272\347\366}\252s\261\252qYW\276Q\246\010\224\310\005\320\244\322\002`o0EUD\351\313e\316\014i\240\326mU\223,\006,\347\315D8\273\2174Z\3206\034\002M\036f\367\201\"\356E\327\\\345.\314t\306V\023\177\330T\213\335\216\367T<\367\375\2072)\264\250'\347\233\251\312\327\301\034\356\023*M$\036$U\333\211\215\010I\224\006\010\251\\\252\025\315b""\r\334 \242\"\264R\342P$\235%\331\250\261\031\267R]\340\254TT\2505\255\304<\325\253D\245f\216u\210\201\004l\316\324\334e\342e\3033 @\260\211F:5$(\200\320 \036l\253\302\232,\204\302\352\026\210$\3534]:V\304\244\355'F\207Tw\240\303\254\366\377\317\357\361\374<\340\237U\235\231\376\245\341\000\265u\202\376\353,\346w\035\331\206FC\036B\223\3009E\376>\021k\337\231\230L8\3416\333\tY.\376\267\331\361\333\361j \366w\211\323\371^\361>\214\237\372\3124\240\177\335?.\005\377\2515\226x\027O\356\373\331\035.\361\252V\300\347\251\223\207\227#>\010E\272\224\031\026\377\0014\365%\344\357\364$\334\024\r\237\250x#h\331!\227W\001\022gS\254u\203W\333\2632\303n\034\333\213q\341\212\263\230\370sF_\223i\216\256\241^\216L\324\234\033\235\334\014\3008kfy\033\230\233\315\226\250\255\245\253t\216\230tN\324\037)kO\374]\311\024\341BC\251{\305L";
-    PyObject *data = __Pyx_DecompressString(cstring, 3826, 2);
+    const struct { const unsigned int length: 10; } index[] = {{1},{1},{13},{10},{50},{68},{91},{72},{23},{15},{6},{0},{1},{1},{2},{7},{15},{6},{15},{2},{11},{33},{9},{3},{4},{4},{4},{4},{4},{4},{3},{3},{3},{3},{3},{3},{69},{51},{20},{24},{32},{24},{25},{27},{941},{38},{20},{16},{25},{30},{27},{37},{33},{36},{69},{39},{45},{20},{20},{23},{16},{19},{1},{0},{17},{3},{12},{13},{8},{18},{4},{10},{9},{4},{4},{7},{1},{8},{18},{19},{3},{9},{9},{6},{17},{5},{22},{18},{5},{11},{8},{20},{4},{9},{9},{12},{10},{11},{6},{9},{15},{7},{15},{2},{9},{8},{12},{12},{14},{6},{4},{7},{7},{7},{1},{5},{5},{8},{8},{7},{3},{10},{20},{16},{17},{15},{12},{11},{17},{8},{4},{3},{2},{3},{8},{19},{13},{9},{4},{5},{1},{3},{4},{5},{9},{6},{8},{2},{5},{4},{8},{11},{3},{13},{3},{5},{10},{7},{1},{4},{8},{9},{4},{4},{8},{8},{11},{12},{9},{17},{7},{1},{7},{21},{38},{39},{4},{6},{11},{11},{3},{4},{11},{3},{11},{5},{9},{8},{5},{17},{14},{32},{12},{23},{9},{8},{9},{27},{9},{12},{15},{13},{12},{19},{12},{15},{22},{28},{25},{7},{3},{1},{6},{6},{4},{4},{12},{4},{3},{12},{10},{6},{6},{29},{3},{13},{17},{27},{10},{5},{6},{14},{15},{15},{5},{5},{5},{5},{14},{21},{7},{3},{8},{9},{5},{4},{9},{5},{4},{1},{6},{9},{5},{4},{5},{1},{5},{6},{7},{4},{24},{16},{19},{14},{12},{1},{3},{27},{58},{140},{37},{37},{88},{304},{160},{60},{133},{149},{41},{294},{37},{48},{18},{28},{13},{21},{16},{121},{2},{73},{18},{65},{370},{60},{37},{396},{13}};
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (3896 bytes) */
+const char* const cstring = "BZh91AY&SY\326\345\035\212\000\002G\177\377\377\377\377\377\377\377\377\377\277\377\377\377\377\377\377\372\377\377\377\337\377\337\355\377\300@@@O\340\300\000`\016<4\027w\336\347{N\265\243j\r\n\025\004\004\212\221\016\302\000\000\016\036y\303M\"\022 j`\207\251\204\310\364\023\324\300\364h\t\264\236\247\223&\023\024d\232`C\323S0I\352di\265<M\r&'\251\3441&\021\351\223Q\201\r\244\315M\006L\231\r\002Q\023 \0011\0324&\236\246\"\021\251\344\217S\324\000\032\003@\0004\000\006F\200\031\031\000\037\250\322\r=@\036\240\000\000\000\000\00051\030\222h\221\351OPa\r\250`\231\030\320L\004i\223\023L\002d\301\014\2312`&\000\021\221\246\002`L\206\206&FLM4\323&FM4\3010\221 I\211\224\310\233E=5&\301OM=\024i\211\2402\000\0324h\000\000\000\000\000\000h\006\201\3524z\200\000\000\032\000\321\240\002\006FCM2\003!\240\006A\221\243A\220\3204\320\320\304\000d\031\r\032\003 \014\020h\031\000h\000i\240\006F\214\021\2404\000E\t\2411\244\331@\003F\200\000\000\000\000\000\000\r\032\000\000\000\000\000\320\003 \000\000\000\320\000h\006\206\321\324mf\357\330\363\313\201\335K\202T\252\356I\240\374\037g\244G\317\010Q k\363\367\004L\231\010\355GI\220N;fY\251\225-\025\223\230\347r%O\352\177f\332\033B\300(\264\"\267\026\r\314\025);\377\362'\247\272\351\205\"\275\324Ud\263i4\301\214l\006\304\332c\006\323`\323Hc\037\036\312\230\027\351\022\250\245\345\250Jw\247\362\352\375\231?\004\251\335/\333x?\276\374\255\256\262\254\251\233\214\266\333DU\002\030w\247\306\33650\336lm\266\201\260lM\215\2116\233\026\204\257J\360\263Ccj\361\245eR\265\345\0262\306\351\243\002\021\273t\"\315\024`\323ci\223tX\336\3066\201\260l\013D\020\027\363\225\300X\321\r\254x&\022)\021\245\031d\265\0132\355EI\315\305G\253\222\313\022\245\031\231z\311\226\222\200.c\025L-y}\333KS\020_\305\202\3153,q1\231r,\354\347\332GP\253:1\226N\362\005,\252\265\"B\307\244h\265D\341\265RSd\326\rC\316\270\250\221\202A*\005\224)X0(^k\240\204bn\366\"'14R\273\022S\245DDJ\004\010.\237erl\016GR\374m\203\3561\300|\252e*\223\271{\276\334\020\371\325\276,\346\253p""\240pq\205\003It\303\334\203\307q\205\003\212G\210\037(\227n]\304#\024\220T\014\320\314\206\321\201\324\250\200)K\027K\024\246O\217\311|2k~9g\021\336N\200m\232\272\007Z\252\272\336\266SVM\334\311D9IJ\322J\320@\262Z\035\350\275\013\315\262n\031\252\3325\374\2205/L\300\234&\241B\204E\306\212\246\357\177\212\211\266>!(\265\212\365\253V\255\001Z\265E7\2201\033\n4\262\022\234mc\032D\0131\202\022\231\364\376\221\274\332\035_\261\321\317\t\351\355\375\231\270Nm\004\346\251S,\\+\232\032\2665\250\240\264<b4kPb1qce\3356\376gg\255\320\031<\272\241a2nD\227\016\004\305aq\022:\022\004\202\004\001\300\212H :\213\243\341R\220\236u\022\010\342\214\345\322\315\255\257V\002y\357\200\216\267\021\221\262i\255\315[\336\367\372\333vT=\037\352\007O\331\320B\220\246D\327\367\277;\221\034\351d\331\233\205\216q\352}\226\030\320\250\225\304M\035\321\373\022$9\301\331\023g\241^r\367]@\277\342q\336\025\240jK\005\250\336\335\224\r\271\236\211n\271\271Tr\211\331N\316e\254Q\311\226\241\013C\305\021\270\357:\006\013\317\301\272\030\272\273\311\352)\224o\302\370\004}>J\202\322\031\002;\240 \232\333\344\357&\252\350\211`%\010\3021\240Iv+d\333\023\332\374\261\240\t\317\344\266Q*V\212\305\t\t\325\227\343l\2219yu\2106z}\356\222\276R3q\233e\226]\230\253)\226\272\360)\356\3567\345\330RA\231\202\300\014\021\232\340\356\347_nu\212\316\324W*C\264\252\3519\223\226\\!\200r\363\210y\017/\023\341N\254\005\205\202\234\252\311j*I\3120/d\300\341\305WY{\006dL{o6\337\027\343\274<\270sJL\245\265[\324\336\2337\217\312pw\243\010\345(\225\220\r ~l\324\374\223\245_\312\241%\225\0311\026\337_\337\340(\243W|AY\3512\365\373\331.]\251\006\357*\374Z,\\b\326\357F\366d)Bo[\000Be,\320\301G\"\300\311\nLt!\312\"\237FVD+\220\027YAX\334b\224A\014\364\215+v&*\321\0227\035\024\266\236\213\023\207M\021!\271y\n\001\212\006\020F4\256\351\000O\207[\"\2209I\003\221\020{\000\2261\014\254*\311\355V\250B\267\275\001\344\235\\\262\264\215:b\347\0221\224\231s\230n,\272T\257#v\355\244\262\013\253y\216\303y\0301\3502\0306\315\033{W\342\026\250\341`""\"r\3054\237o\322\350n#|\365\220\211LZ\365\206\tq\332\220d\233\354\004s\314\005\266dj\330\302\315\252\021\306\327\226\360\020\006\307\004h{H-b\257\n\312\033bi\346D<`\343WL\273\371\317\\C:\256y\324\256.\256O\256\255\034\210\244\025\2342\224%*:R]\365\320\303\223\203=\311J\2253\207\034\300\255\350\346zrr\022\252\215D\237\257\371\334\232\210\226U\253|h\344+\226'\010\356*\256z(p\310\010\346\225\261V\306\212(p\303\230\325_R\325\033f\311\336|\2670\301\325\356l\213;\332y\301\203.`Vf\366Z\262\321\177\272\330djHy\267\310\336GPp\256]K\262q\020\241\246\326z\024\202mJ\2019\234\254\322\213\030\240\332{\221\271;\340\211\316\253Bce\267q$\245t\311\2276h\001A\352\325X\221\207\022l\254\2551\202\rZJ\270\347E\275\251\235\023\027?\0161\351\000\335\332\322pZ\"\244\3064\232a\266\364;\247a\025\260<\035\213\360R\225n\2618\270\372\224\250\334\210\t\325\306\275\336\365\231\311\317=\251\230\343\230\360@\332Q\022*<M\252\334\222\320\32462\332o\3313C\344]~\203Yz$\201\272\234\0144\276v<\233nS\013\2702\245.0\323\256\271H0\270M\353\265S\001\272\262 ')\202\301\003\232\321\222\273\237,Z\230u\320\261l5}\010r\247\r\227\347Y \230\207\001\301\256S\202X\323\205\255\016\333\010S\031\306\340\220.\\\027m\305\252=#r\335\324\365\342bct1\26765\025sv\335YQ\247\205\013\010\006!\302\250\rie\332\332&j\266\225\271\332#N\300`\2734):\245P\314\255\301LU\312C\321\266W\221\003c8\200h\235\201@\220S\251'\244\274\352\212\023\310\364E\234\022\020\217;\247\326\220K\0205\260)dE\362\033\322\311\323\200$\225\364i\035<\003\241ED \253\014\000\255\003\207n\373\370#F<\222\324#\346S~\274\312uB4\014\210e\2557\001\262\342\310\306\266 \210fX\034#\345p\273'#3\254\024\221\210\316\271\346\212\225\3314X\322fI,\267\303~\355\031kV\210\3358w\"n\210:v(\030eiRkN\377\005.ePn\032\000h\0262\321\024\317\233;\005R\263\307\205H\231\"e\004_\247\034\022\261\276n\027\220\\hT\002d\245\"@&\r\205d\245$\246\206#\221c\031mL\272r\214V\340x|0\320\341%{\002\022p\310R\201\217\006\332\206\345\233\346\3417\266\361\334\326\207=\324E$\366k\341\232\017\020!\210\312\363l""\221`\0260\306\220\363\t1\004\360\341*\226\3012\2253&\266N\2036\220R\201-a\266\312u\236[\301\364{>\317j\376;\353\270\332\267&a\356\364\325]\253Z\211m\362\211\245B\254\263O(\035+\330\002YP\366\316\204R99\263\267u\206\312\030J\341\264\270[\233\226\207\311-\200\017\340\245\242\224\033\342\337\321h\346\243\210#\253&s\311\024\346A\332\026\347R\351\021H\264\34179f\2627\340\026\301\2151\361\322\203~\211K2O\247U\\\332\3256t\267\016\220\370y\374\270\002\274\223;\364\302\316\203p\301\255=\016fj\256\241S\260\030\202\375T\034\253\314\034\332\262EQ\202\262O\245~\207\033\021\352\261\231\205\006(\025\355\326\205\263Cr\215Xk\342l\243I\275L\213\341\306\211b\267b\227\320\225\265\3469*h}\342\373[\273t\327\342\242+s\236D\210\367Q\307d[\340\245\217vI\264\322%\263\"\251\341Z\350*\236g1\025nd\225\302\350TE\251\214M\013\036J\2634\206H\230B\216l\323\316\021[\302c\201\267ON\032\313\365+\030e\313Qk\25114\207\324\272X\230\312\\\344\306\333M\314\210m\326r\332\266\375@\353\352&\342!\214U\035fK\215|\304\256\031\n\265\224T77g'B\"\273\013R\2526P\233\260t\350\3452Z\207:jH\216\tk\306\35276d\215:\226N\022\265+\206\261'\232\200\210\206\0364\301\014\023\003\004\032-\370\322\007H\025\253i\255+8\213\207\222\032nX\262\tq\232\3624~2\035\2244G-\234\303\036\035\024\024\020\334\314\022\205P\024H\025\365M\022\035\r\020\356\010q\226\016\244SI\n\260\"\201\214\275$\r\311\223o\036\216*\021\031\214i{u\204\\\215N\232&\350\332d\014\214\330\255\211\321JW\251\330R\344\245G\352b(\240ch=}\342\350\026\201\031\001\252\010\344\025\301A|\177\2772\017A\005\025\000\377+\300\322\214\352~\027\373\242\010\244\177\323\266>h&/\336\325,\267\303\265\323r\360:\227\312\345\246\277\313^\341\246\306\232m\244o\261{\306\316\253\242\243\262\033\360\001\331\035\235\361\333\372\006\017\340\202\237{\204s\034\207\357\245\0044\337b\324t\301@;\216PH\377\260Nk\372Q\024\356j\276)\377 \242.?k\037E\302\237Eq\034R0\344\377\265\"\365w\320k\316\353]\244\020\210gX\345\327\007\276E\301H\023\n`\010wC\264]\000\2220\007\310u\244((\251l\241L\034\005R\202\374?""\272\004(p\\\226\020\016?1\216:\270\237}\022\005O\200\242\322\224\277Lm\347m\235d\245o\302\241X)\0051\027\264\370i1\252\343\024+U\3025\300e\tr\316\271?\322\216#\360M\020\007\314\001\010%\312\013UF$\341\374DR6\2300\003\362\331a\035\230t<\257T\3620\252\2306\001\274E\334\367j\307\t/\014'0\327\031\356\303\\:xq\034\3139\n\026\007ex\0357\035\214\350u\252\260\260\366C\246\235\243[\223!\212\\\255\341\270\353\216\220$\345\320\256L\350\350\020$\326\255\351\221]\275\256\234\262|\361A\036Q\022\177\002\210\306Y.\034\203]\213\313\006\204\337\234\022K(\226 \337L\335\211H\203}52\236As(*\017\004\261\342\025\342s\314\200d\345\303\355\260\313\371\345Wm9;=\250\332\006W\236\333\255\014\260\253\032!^\273@\301.\255\t\221&\273\235.l\325\017H\342M\256\233\014\014Y\2570g\001\364\346\314\0272S\3016zd\302\373\2379\nvbI\307\217\220\0246fl\2701\376\353]T\311i\231\265\n%\270[\334\223\337\225(*\332\265\202h\230\354D\272\213.\021T^\340\362\"\334\266h\214Q\"\345\035Z\332\260\216\302[6}\240\227z\n$\201\037\243\026-\320\202\266\353\313g_\361\370\336H\362\243\360c\265\212\202\342\342\2662T\310Qy\035\262\2249\"\240\245duZ\320T\230\226v\226\320\351+.\342\267d\"xvQ8\261\235\212#;\033\032\362-m\307\2152lS\222\226\333\341o\374}\\u\r\221jB\244\244\362x\336\\.\223\316\327\372C\316;\322\246K\362\263\263\256\213\022Af\352<1{[\032\334GVG+\224\327\375\330}z\306HQ\306H\266\271\301\312\r\267\014\345;i\022\0348\203\235\261\352\010zFC\264\203Vv\243\332\2518\207(\2124\002\240\n.\250\330\001J\007\211\005\232C \n\243S\231\361\330\361\354\270\364\264\326Z\035\353x\263\364\334\376\377\032\rM\204\nu\177\257\201\237\326?Q\270\261\336npR\307_\272n6J6\rd\014u\024\276\204G\375Z@\013\022\220\roJ\237\002\234\000\035\001\035`i?\362\004\014\000\213\225\247{\312\0374\203\267\275\314<\343\007\270(\354\004\002\272\315\233\374mg\267\336\346s\004\255N\327*\216\323M\366\302\242\317gn\3523\306\253\207\324\367\252\r\204\032(uzV\025\273\023\267\350\2375.B\t\341?v \324\350Nc\013@>\214\330\215\213\007n\353\201\315\306\240\261\006\2535\352""\r\335\013\302\201\027\255m\242\240\304\263\304\337\375fv\314\213\341\317\274\177\372\215\200\340x<8\002\027\007u\002\372\237\"\207Q\243~\310\rn\230p\264\356\261t\217\034\352\261\232dp\252\007\305\006\022\006\207;D\010\244\214\304\252\014D\315$\321\250q\006\345\027YJ(\315gJ\243\263F\024!\241\316\004\223\250ef\223\2239\315\342\2456f\r\002\224\226Q\272\272\263\275T`\204QY\311\211\002 \"Y\231\311\212+\025\010\030I\203\002\263tVB4pv*\210E\023\016Sx\245\350\347A\305\355\345\0312\241\252\304X\340\271\236\016\377\367\375q\201\361\220\241\027\270D\340\002tt\200\373\263[\006\017&$\300c\227P!\253qM\217\310\234\021y\224H\327\225\0007\321\220!K\360\223\005_\226\275<\006L\014\220L\354+\0213\315~\224t\370\200\n\017\2432\n\351\204@\005\177*\221a\306hsl\240XP%\201\357\024\267\203\231\033;pv\332\020c\267\177\344\325\326\223\235\376\364\244\271\347\0337X\353\214F\307\016]y\307&\nw\350+\032\275\263/Xq\315\320\260\311\243\201\325\034\327\303\320\031u\270\2325\365\212\264\363\257\240\317fx\370`jZ\356\215_\221\237\305\314T\306\253\252\250\252\330\272\310(\306\212\3068\325\377\305\334\221N\024$5\271Gb\200";
+    PyObject *data = __Pyx_DecompressString(cstring, 3896, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (3782 bytes) */
-const char* const cstring = "x\332\245W\377s\023\327\265G\251\001\333\310\211\205El\276\225\025\270\320\024\354D`\240\230\220\214\202\023\207\020\014\3026$P\262]\357\256\245\215W\273\322\356\312\266\222a\252\244i#\010\201mK\222\235$\017\366\265M\273\323\246f3/\323npB\364\243\177\334\037\365\243fb\311\346\247\362'\274s\356\256d\001J^g\036\303\256\356\275{\356\271\347\313\347|\356q\377\220\300Q99K\245xF\242N1\n\223\3425^\241F5\205gR\242\240Q,#\212\023\014;EI\360\35105*\244\322\"?\2521\212FeU^\245d\211M2R\202o\330!\247\322\262\304K\032%p\360\026\264\034\225\256)>LI\262F\251\331tZV4\236\243\004\251Q\343\212\016Uc4\276oB\2208AJ\300,'\302\331p\0365\315\210Y\376\0105)+\224\226\344a\277\240\t\214\350-S\214\304\325\3559Bi25\243\010\032O\241\371\355\024\374[\232\373\357%\375\267\325K\371\352\247\227\306\217-\315\277\2638\377\317\177\177}e\371\313\233\313_\376\311\233.}\374N\245\360Ie\376\366w\371\267\252\237|Y\375\320\256\374\376J\365\346g\313\267\376HT\214K\n\317\312\tIx\003\254\257\273E\235aD\010\244\234\326\004YR\007q\n\346\364=\273\207\342\004\225\231\020y\212\223!V\350;?+\250\032/\221E\364bEG\202\245\004\025<\232&\272\004\365\201P\241s3\014\010$$Y\341A\257\247\204K3}\360?\n\317^x\366\3013\000\317~x\016\244'\372\322b_Z\351Kk}\351\331\276t\256\357\274\302\247\344i\236f\223\202\310)\274DO\344\350\264\300]\240*\227\336_\372\373\255\273\371\217\227n~V\371\363\027\313_~\206\201\371\346\363\245\353_,:\363\225;\177[\272z\253\362\233O+\267?\030\244\276G\t\315\2509\211m\246j\220RI\222ULr\277\252\322,x\320\337lm\202\001L\255\254?\351\257?Y\307T\177:\327l_\212\021\244f\353YM\020U-\211qU\251\224\314e!\352\215\272*_\334\250\346\377\352\341b\351\213y\222b\017*\327\255\305\333W\375\017ud\020i\010\314\242s\333C\021\354\251\334x\017>\325\300T\250\\\371M\365\275\317\357\376\327\rj:\313k\302d\216\252}\272T\275\246/\336\371di\376\346\242\223\257k[\236\373\366\356Gs\000\262\305o\347\252\327\277\252^\375\254r\355O\337\345\337^1e\321\271\372\200.\330L\245\0259M\371\346\203\256+\267+\205\277\377\373\353\217\311\216h\377""\367m\250\032\267\250XV\223\307\323\034\024\330\220\300jTe\356\306\342\235\367\210S\363\313\177y\313s\274\372\201]}\177\256\362\017\243\362\266\005\266-\277\373\267\312e\313\253\007r\302\336~\252\372\351\347D\247JA\020<\327@`\321\261+\267\256\240E\227o.\377\372\033P\353\005\244f\032\374\353\243\232\206\300\363\034\"\230\3405\252\372\341W\325\377\371\000b\266\262\251z\351\253\273\357^\363k\322OD!K\374h*n\334\251|}my\356\316\3227suq\265\271j/H\225\302\277@u])\315\246\232\312^\372\252:w\331\323X\371\363;\000\017L\372_\336\246\246\005U\200z\254\t\223\327\335\374\333~<\233\243\305\017\016\225\324R\"\020\016\253\252\360N\213\331\004\360\342\322?.=\214\242\373\200\361]^\257\374\341\375\312\355\353\340h\365\372\255\352\225\267\276\313\377\016\254\331\373\324\336\003}O\035\350\213\036\2440V\177\274\321\340\000F\206\210B}.\177\373.\020=\270z\n\322\370\234\317\265K\363\277\253\314}\\)\330u\325K\227\377Y\315\277\325\240\240\362\315\037\274}T%\377u\345\232Q\271\362a\365#B\244\r0\361cJ\342\324x\270\027\210\371\277V/}[\203O-\036\336\366\345\253\377\252\334\371\250~:\200\250r\371\023OC\003\375\035\246\330$\017\267\022^\002+\027\016'\263*}\364\344\211\023'G\350\343#'\317\302\373l\354\364\360\350\321\232\304\tFb\022\274\362\340\274\237\246\361&\241\351\207>0\034G\327\365?\364\025\240J3\254&L\363?\360\t\366K\032\360S\223cQ\210\025y\006\034B\006U\037\022\020\324\225\323\277\357\244\346l\334\377\264(\303\335\255>\323\017\032D\221g5\232\343U\226\2278F\322\324\377P\311\177(\3461?\375b\354\345\227\307\217\036\033\211\215=?\344\007\236\246O\345f\341A\246\241G\370Y\3554?\371 \344\306G\032SE\303{d%r\376\371*\344\201\244\302\357F\356K\013\243$X9\013\277h\205 \367\003\363\313@\374\022\2572\232\246\320\344\205\335K}\200\267\014\366\026~\177\301\326\264\322\004S4\271\222i\322Rx\013*\374\244\030zj\006NRY\360\027\222\306\300\025\343\375\214\200F\177\356\257CZ\241\357H\321^nk\t\256\303\200\244\232\025a\010\250\2435\205ay<\235\025e\025z\013\272\346\016l\2279\036\225>\234?\364\035\037\2605\301\327""\003\261\002\025\201[\t\035\234\313\t\330\230\360\n\014'\205D\335\220\025\213\340\326\004\003`J\264H\323\274\242\235b\264\344\336qEd\323,\336\246\350\030\0160~\2546\013\013\0026w\034\233U\024<\221\030\342\217\265$\364q\360E\223''\201J\031\216\237d\262\242\306\t\223\223\2420A\323P\2464\315\203\244\222\343\247q\003=\231\005\374xo\205W\023\274\304\317\246\025\010\343J\0255\253\247\007\313\307\233C\024\351\024\243A\316\274\005\364jV\203|\022y\260\314\323\202Y\"\210\240\223\220\376,+H\000K\216\006vIA\003\311\211\274\242&\005\tz\007p\022t\327\030\242IEzk>\346`\254&\321\"D\000>\352\324\024\237\203\377\352\224$\317H\344E\303=\344\201\351i\221IMp\3143bJ\224gx\005\333\030\232nx{\221L1i\230\203\271>\314R\202\004\275\014/\302\210\2644\360\233K+`\254\204\331\241i\377\315\317x \206`j\350\026\361\rPL~@\247,r\264_\0028\254EF\226h\257\205\246aD\032q\177\316\371\375m:\r\345\007\233\374\037\032\233,\350\362=\2144]\\!#?\265\377\207T-,\010*R\215\240\226 \013C\237\006Q\210\213\234M$!\351\230\367\264\010%\224\004\037x%-C\250\322\n\356\342q\000A\301[\206\204\004\007\000\354\034\271v\310\253\277\001\005\265\005/\315\367\317\036\266\314\023\240\353zA\366\301hy\313\240\337\033\010\376\202Z[\200A\023\217\311'\215Ix\003\257\025i\034C[\342M\375~\203\2463YF\3642\276\002\356\032\243\251\365\025y\342\365\032y\373\337\232s\371\0171|\355[\035\3775)\2107\246\000JW\365\270\022\210\0148H\345\305I\3703\205\303\007\360\253\252\220N\025)\t\352\020k\300\007*\214|\206\200\221\206u\207\365\323\254\235_!5\205\255\255\221\034\303\304+\005\265\237W\024YQ\311>uF\320\222^N\310\333\033\372\220W\351\373\2478\313\0225\302\244\000\307C\330aM\021\322\344\257O\370;\014\014\313\251\364\004\350e\0224\215\332h\277>a;\002rF\023\240He\340i\021\376\240\323\344)04\227\346\263^\342\352\351#\177\223d\263\002\207\317\3004)Q\362R\375\224\0023H\370\334OL\036a\320\344C\326\347\221\251\231\007\246(2\223\204\264\325I\037CP\343\300\331Y\201\313\007J-\353\n\321\302\013\372v\375E#f\214\233;\314W\254\270\305\333Qw\325n+ZnY\233\327\n\321Rk""[\251\245\323\355\374\211y\332T\255\210u\300\356\262c\245\226\326\302\352B\274\324\272\256\260\267pV\217\225\202[@\303y+\340\256\332aF\357u\256Z\335\232\237-\250z\244\324\372X!S\002Mo\350!\375\t\003\264u\352k\365i#\216\037r\306j\343\264\241\232\275f\302:k\017;\007\213\273\026\272\335S\277p\177q\001\216\324\333\215\035 \327\322Q\210\373Z\202\205\347\n\254\276\311\330g\274n\265X/\331\234\363\263\342\320B\273{\372\214{\346,:\263\257\300\024ft\316\335\364s'\340\204\362\261{\217\256j\013\222U\315\355B\0072\245`\227>\340v\3572\025+T\206q4\037+\203\023\003\2057\215\010X\007+\373\215G\214=&cf\312p\250\246\017\350\031#\000\232\202\250\351\240\036\321\017\030\233\315!\253\335\216\330\007\235\2103\340d\212k\213o\272\247_u_=G\024\352/\030\273\315\370\2755\253::\013o\030]F\254\324\371\270\2362\243\245\316-\306I+jA\254:\365\026=\246\2377\003\336\341\250\365\240\321gj\356\356g\034\266\330U\214\025\307\026B\013\221r\3601\242a\310\245\242v\330\036s\017\035\303\345R\347\217\r\316\335\276\027,\210\226;\273`k\3048\002\006\365\332\t'\356L-ltO\217\226\302;\314\303V\302\276P\214\024\017/0\245p\267~\221X\275\303\036sB\245\236^\267w\300\216\241\312\023\013\361\005\246\034\204\004Sf\300\334j1x\352\214\316\3503$\310\303v\324~\336\331X\204S\267\031Ys\330:\002\221\335\3400%8\370\210\331\002\013Qk\304\211\224\302\333\214L)\334\343\366\354\261b\326\005\\\240\314\016\000\023S\n\206\365\347\215P\271\365\321\202h\000\034\202\205!\342=\301\316\240>j\004JA\310p!\005\321\357\350\326U\220!\363\327\215\200\261\325dJ\255!\000N\257\316\020\010\270-`\344\275\307W\265m\205\260\022U\035\306\230\271\331z\301\216x\001\277h\014{\221>f\216Y!+\202\361\0314F\3156+l\235\263U\264k\003:\010p\330ef\300?\310N\304\014\231;\255@\2713T\no2\2360\243f\254\024F\rq8\036\342\030m\230E\314\215V\304\335}\330y\272\250.<\211)\257m'\366\345\301\252\260>\344\366<ie\354\000VNp\275\336\007\221\t\366\030\001w\343A{\306!\216\\\004\363\203\340\230\273\376\260\023ub\376\336{\324\252\266v\250\235\266\rn\370\247V\300\n\241\213\303z\324\003""\314q#\003\276\257A\030\036\322O\232\373L\326\332h\357\001}\230\273]\246\346A\013\000\210\032\332\277\377\340\262w\360\021\300\312}{\313^\200\267x\221}\t#\356\235\336\032t\203\333\214_Y\254\035\"c,\360\326Um\035\205\343\372\233f\257\273\363\200=\351\304\356\265c\370g\0015\014\330\030\n\023T\0362_\2628{\227\023rv\0257\002p!\230\007\255]\366V\207qf\212L\331\007\345Z\210\325\243\016S\356\301P\367lq\267<e\007P\006Pj\236\260Cv$O,\032!\350q\203\333\315\210oR\206\374>aa\241?\216q\031\324\343:\207\000\352\302\240\205\3640\314\031\254\260}\205\204>f\204\310\2072f\310XG\322\014\237\016\021,\006I\251\273\335@{\3261;nKE\000F\267\236\361\010\304\227\t\353\307\2148TE\000\251\243[\317A\275\374\330\3129\001\004T\316\370\021\000\270s3\370\0343_\303\302\254\017\355\030\nd\260b\016\001I\236\303p\273{\260\322\001p[=\215\356\023\220\217\372\314\033$!\303!\253\327\232\264\237\263\231\362\377o\267\007\260\373\2120\000D\0325^\002\246\273\010|^+3\214u]\350y=T#\253s\200\276v`\377\375\366\032\233\2613\315\344\033V0\232Q\210r\300\007\314\001\304\262oB\003\251\256L\332\315\2109\210ta\374\314<\n\205\t!\266vX\247\255L>Pnis\3330\351@\377\303\310\342q\202\374\355\366Q\002j\270Z\020\007\205X\341\274\321j\006\334\010\360\232\273\377\370\302~\367\024\355\322\277t\177\311\273\374\244;\231(?$3\\\314\272/_p/\274\346\2766\341N$\334D\322MN\271S\242+f\334\214R\210\273-[\361\232jFXH\363\r+\217\030\275\020\370\037a\025Y\361\332W\214\230\307\n\346\263\366ng\314\215\215\272\243c\356\3309\367\334\371B\000\3533\202\301]\255\277R\2430D\310\200\256AVNX]P\314P\037PN\310\253d\340n\333\207`\"\372\335\226\355f\277\375\230\223\271\267iU['\362u\271\265\033\266\356\005\256\013\230a\363\214\025\365\231\250\317\212\22715eb\353Y$\036\274UBxIy\220<\212'l5^\305;\317\243N\240:$\232\r\372\2601\000^\254\263\366A\031G\354A\347\\\361\242;6\356\221\320 T\324&\240!\316\002?6A\004\246\220pQ\373\2330a\214Y\354\026P_\254\014\257\027L\270\316z\214\240y\322>\340\2001m~\000\302\330;@\241\021\242\362\247\033\261R\037\007\002\nn\306+y\275""\276\203\324\365N\363\021\323\333\201\271<\256g\334\236\237\326x\027Z\231\032J\326\271\353\266\031\032)\357Fl\004\315\230\373\223\023\013\343p9\372Pp{\242\204]\002\215\215NC[3\252\007\352mM>\000\224\027\354(5Hv\024\316\324\240[jY\257\3574Z@\024\332\0250Go\205\313+\014\255\215f\356\007\013[\010\217\002$^\201\272\344\314\355\300y\253\001'-\340\261\321\003\267G\2579\0017\321Q+\353\016\274\270\260\006n\353\373\255X\013\227\342v\343\250\273m\000 \2578]p_@t&\215!\310t\027T\213Vk*\326\300\255\235\301\004\314\002\022\006I\235l\200\304m\267\207\234G\200\201C\245N\010\020\264\005,tp\307\2000\300\237V\024\316`\235v\270\035;\361\272}\264\220D\016\305N\r\232CT\033\3207\033/#\311<\353d\213'\t\206\307\275\275\356c\024\264\00013\376\260l\334\215\223\246\014\345\240\343s\273\201\246\255\235v\253\263\332\031+\256/\356+&\026\342?t\002\366\200\356\005\250K\326e\271RG\010\231\310\317\205\361\206\025v\373\236\205\306k\335B\364\177\001\020\204[E";
-    PyObject *data = __Pyx_DecompressString(cstring, 3782, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (3878 bytes) */
+const char* const cstring = "x\332\245W\355s\023\327\271\267R\0036\310\211\205Ml\336\312\n\\h\nv\"0p1!\031\305&\204\020\014\362\013$\246d\273\326\256\245\215\365\272\273\262\255d\230\253\244\351\215 \004\266\267$\331Irao\333\264;mj6s3\355\006'D\037\375q?\352\243fb\311\346S\371\023\356\357\234]\311\002\224\334\316\\\206]\235s\366\234\347<\317\357\371=/\356{fH\344\231l2\303\304\005.\301\234\345$..(\202\304\214*\222\300\305c\242\302\204\271Xl\222\013O3\t|:\312\214\212\361TL\030U8Ia2\262 3\311D8\312%\"B\335\211d<\225L\010\t\205\021y\274E%\313\244\252\202\2172\211\244\302\310\231T*))\002\317\210\211z\211\2532d\205S\204\336I1\301\213\211\010f\331\030\356\306}\314\014\027\313\010\307\230\251\244\304(Q\001\347EE\344b\3162\303%\370\232>\307\030%\311\314J\242\"0D\375\365\014\376-\317\377\367\262\372\037\225\313\271\312g\227\307O./\274\273\264\360\367\177~su\345\253[+_\375\301\231.\177\362n9\377iy\341\316\367\271\267+\237~U\371\310,\377\347\325\312\255\317Wn\377\236\212\030OHB8\031I\210oB\373\232Y\3149.\006 \223)EL&\344\0012\205:\275\317\357cxQ\346&c\002\303'\201\025\261]\230\023eEH\320Eb\305\252\214H\230\021eX4Ce\211\362CP\021\343f9l\210$\222\222\000\271\216\020>\305\365\342\177\000\317~<\007\360\364\3439\210\347Pj\2627\025\353MI\275)\24575\327\233\312\366^\220\204xrF`\303Q1\306KB\202\235\314\262)\221\277\310\224/\177\260\374\327\333\367r\237,\337\372\274\374\307/W\276\372\234\000\363\355\027\3137\276\\\262\026\312w\377\262|\355v\3717\237\225\357|8\300\374\200\020\226\223\263\211p#Q\003\214L\235,\023'\367\3112\033\206\005}\215\326&9pju\375iw\375\351\032\247\372R\331F\347\342\234\230h\264\236Q\304\230\254D\t\2562\023O\362\031\240^/\253\374\345\315J\356\317\016/\226\277\\\240.v\250r\303X\272s\315\375Pc\006\335\r`\226\254;\016\213p\246|\363}|\252\222)_\276\372\233\312\373_\334\373\257\233\314LFP\304\251,S\375t\271r]]\272\373\351\362\302\255%+W\223\2662\377\335\275\217\347A\262\245\357\346+7\276\256\\\373\274|\375\017\337\347\336YUe\311\272\366\220,\034fRR2\305\270\352C\326\325;\345\374_\377\371\315'\364D""\240\357\207\016T\264\333L0\243$\307S<\002lH\014+Ly\376\346\322\335\367\251Q\013+\177z\3331\274\362\241Y\371`\276\3747\255\374\216\001\335V\336\373K\371\212\341\304\003\275a\177\037S\371\354\013*Sf\000\202c\0326,Yf\371\366U\242\321\225[+\277\376\026b\035@\252\252\341_/\323\020\002\307r \030\021\024\246\362\321\327\225\377\371\020\230\255\036\252\\\376\372\336{\327\335\230t\035\221\317P;\032n\327\356\226\277\271\2762\177w\371\333\371\332v\271\261h\007\244r\376\037\020]\023\312\206\343\r\367^\376\2722\177\305\221X\376\343\273\240\007q\372\237\336afDYD<V7\323\327\275\334;.\236\215\331\342\202\303D\225x\014\t',\313x\247b\231\010\362\342\362\337.?\312\242\007\210\361}N-\377\356\203\362\235\0330\264r\343v\345\352\333\337\347~\013m\366?\263\377P\3573\207z\003\207\031\202\325\357o\326\031@\220\241[\021\237+\337\275\207D\017S\317\302\215/\270\271vy\341\267\345\371O\312y\263&z\371\312\337+\271\267\353\004\224\277\375\235s\216)\347\276)_\327\312W?\252|L\023i\035M\\L)N\365\227;@,\374\271r\371\273*}\252x8\307W\256\375\243|\367\343\332\355 Q\371\312\247\216\204\272\364w\224\tG\005T%R\004V\013\016\237\014\313\354\340\231\323\247\317\014\263\247\206\317\234\307\373|p\344\304\350`u\307i.\301E\004\351\341y\037\313\222J\302\262\217|\340x\236\255\311\177\344+\250\312raE\234\021~\344\023\316'\024\344\247\006\327\222M\341\230\300\301 \222A\345G6\210\362\352\355?tS\343l\334\367l,\211\332-?\327\007\t\261\230\020VX^\220\303B\202\347\022\212\374/\n\371\027\2679\231\237})\370\312+\343\203'\207\203c\307\207\\\340Y\366lv\016\017\3114\354\2600\247\214\010S\243\343g\317\216\034\037\035\305\246\3013\303c\301\223\303\307G\330\223C\0173q|\270\336\203,\336\303\253\200\272j\311p\017\365\220\333\244<\340-N\212\204\223\031\374\022\345\304d\037\nB\022\365 !\310\234\242H,}\221\246\2466 \305\207\264\034n\333\021\256Je)\325XZ\251Y\332i8\0132~\342\034;=\213\233\3440`\200/9T\036\347g\030\022\335\271\273\016o\243\035\211\263\216\313\253~\257\261\2032 \034\303\020dd\025\211\013\013\344\366p,)\243\345`\253\346""\340x\222\027\210\320G\335Jl'\017t\215\0105 V\031$\362\253\320\341^^$\375\212 a8%Fj\212\254j\204b\n\0050\245R\0223\202\244\234\345\224\350\376q)\026N\205I\221%\206\221\001\301/\254\314aA$=\037\037\316H\022\271\221*\342\216\225(\332;|Q\222SS\310\260\034/Lq\231\230\302\213SS1q\222e\021\275,+`\247\224\025f\310\001v*\003Z9oI\220#BB\230KI\200q5\270\032\205\331\303Q\345\314\201\"\033\347\024\370\314Y V\315)\360'\335\017\315\034)\304K\224\021l\024\356\317\204\305\004h\311\263H:q\364\225|L\220\344\250\230@K\001#!\273\2328\032\004\252\263\346r\016c9J4\"\014 \217<=-d\361_\236N$g\023\364\305\242<9dz6\306\305'y\356\271X<\226\234\025$\322\335\260l\335\333A2\316\2450\207\272.\315\342b\002-\216\020\303\210v:\370\315\246$(\233 \336aY\367-\314:$\006\230\n1\213\332\006\026\323\037\310L\306x\326\r\0012\254\"\223L\260Ng\315bD\373sw\316\273mo*\205\360\303!\367\207%\275\027\232\177\207#\r\027Ws\224\353\332\377cW\025\026B*\032\215\020K\231E\240Oa+pIf\"Q8\235\370=\025C\010Ea\203 \245\222\200*%\221S\002\031\000\024R|($d\000bgi5\242\257\276:\026T\027\0347?8{T3g\003[\223\213\275\017\243\345,C\2763\020\335\005\271\272\200A\003\213\351'\205\2138\003\247C\251\037\243[q\246n\033\302\262\351\014\027s<\276J\356jF\223k+\311\3117\2529\335\375\3268\305\377X\342\257~\253\361\277\272\013x\023\027 te'W\"\221!\007\311Bl\n\177\275\360\344\001\177e\031\356\224IJB\034\222\030p\211\212\221\233!0RH\334\221\370i\324\345\257&5)\\]\243>\306\304\t\005\271O\220\244\244\004\317`\211\374MEtz \371\262T\244<+*Q\307]\364\355\014\335h\220\331\007\247d\226\2417\210S\"4\203G\260&\211)\372\367*n\241bW/kx\261,gev\022Ws\021\226%\027\262nt\343\006B\347YED\210'\221\345c\370+QIN\303\314lJ\3108n\2579\237\376\241\223\311\210<y\372gh\200\323\227\354\022\002y%A\236\007\323\232\223nX\372!\343f\241\351\331\207\246d\313l\024N\257\225\014\202R5\203\316\315\211|\316Sl\336\220\017\344_Tw\252/iAm\\\337\245\277j\204\014\301\014\330M{\215@\251y]N\311\007\212-\255\305\346v\273\375g\372\210.\033~\343\220\331a\006\213\315-\3715\371P\261eC~\177""\376\274\032,z\267A\302\005\303c7\355\322\003\367\333\233\326\264\344\346\362\262\352/\266<\221O\027!\351M\325\247>\245AZ\273\272N\235\321B\344CV[\243\215h\262\336\243G\214\363\346\t\353pa\317b\227}\366\227\366//\342Ju\275\266\013\373\232\333\362!W\2127\377B>\254n\321\016ho\030\315\306\313&o\375\2420\264\270\336\0369g\237;O\2149\220\347\362\263*oo\3717\313c\371r\301\373\2177\265z\351\252bw\020\003\322Eo\207\332ow\355\321%\303W\3028\220\013\226`D\177\376-\315\017\355\260rP{L\333\247sz\272\204K\025\265_Mk\036H\362\022I\207U\277zH\333\252\017\031\353M\277y\330\362[\375V\272\260\256\360\226=\362\232\375\332\004\025\250\276\250\355\325C\367\3276\265\265\347\337\324:\264`\261\375I5\256\007\212\355\333\2643F\300\000V\355j\263\032T/\350\036\347r\"\365\260\326\253+\366\336\347\254p\241\243\020,\214-\372\026\375%\357\023T\302\220\315\004\314Ns\314>r\222,\027\333\177\252\361\366\316\375\320 Pj\357\300Q\277v\014\n\365\230\021+dM/n\266GF\213\235\273\364\243F\304\274X\360\027\216.r\305\316.\365\022\325z\2279f\371\212\335=vO\277\031$\"O/\206\026\271\222\027\016ft\217\276\335\340\310\255\263*\247\316R\220O\230\001\363\270\265\271\200[wh\031\375\204q\014\310n\262\270\".>\2467c!`\014[\376b\347\016-]\354\354\266\273\367\031A\343\"Y`\3646\220\211+z;\325\343\232\257\324\362x>\246\201\016\336\374\020\265\236rg@\035\325<E/<\234\217\003\375\266.U\306\036:\177C\363h\333u\256\330\342\003qzT\216R\300n\206\222\367\237lj\335\016X\251\2506mL\337j\274h\372\035\300/i'\034\244O\352c\206\317\360\023|\006\264Q\275\325\3504&L\231\350\265\211\030\010:\354\321\323\260\017\336\361\353>}\267\341)\265\373\212\235[\264\247\364\200\036,v\022\t!\\\017\034\003u3\277\276\331\360\333{\217Z\317\026\344\305\247\211\313\253\307\251~9h\325\251\016\331\335O\033i\323C\"\307\273Q\355\0052\336n\315co>l\316Z\324\220KP\337\013\303\354\215G\255\200\025t\317\336g\232Z\327#vZ7\331\235?7<\206\217\230xB\r8\2049\245\245a\373ZB\303#\352\031\375\200\03666\233\373 \217\370n\217\2568\324\002\001\211\204\365?|q\311\271\370\030\270""\362\300\331\222\003\3606\007\331\227\t\342\316\355-^\333\273C\373w#l\372\350\230\004xKSk[\376\224\372\226\336c\357>dNY\301\373\353\t\374s`\r\007\035}\235\224\225G\364\227\r\336\334c\371\254=\205\315 .\300<l\3541\267[\2345[\340J.)\327\001\253\307-\256\324M\240\356\336fo{\306\364\220=`\251~\332\364\231\376\034\325h\230\262\307\366\356\324\375\256Ji\372\373\024\002\231\374\0021@\370$\301g@\r\251<!R\007\001\317\247vb\316\221H;\220\217\250c\232\217~(\021Oi\033\250\273\361\351\010\345\244\227\206\274\335\205\364g\2344Cf\242\000\202t\251i'\221\270{:\325\223Z\010\321\341!)\244K\315\"n~jd-\017!VV\373\t\210\334\276\025\266\007\365\327I\200\326\206f\220lH\223\3109\202d9A`\267\367\221\210\007\361\266;\022\355\247\340\227\332\314\031D\341i\237\321cL\231/\230\\\351\377w\332!\332\003\301\350AB\rh/#\343]B^\257\206\033\301\274\266\351\270\352\253&\255\t\260p=\252\300As\255\311\231\351F\373\353V\010\232\001\240\354q\211s\210p\332U\241.\271\256N\326\353~}\200\244\r\355\027\372 \002\024\020\033\273\214\021#\235\363\224\232[\355V\342|\224\201\023$\233\207h\004\3544\007)\271Qb\010\037\362\301\374\005\255E\367\330~\3447\373\340\251\305\203\366Y\326f\177e\377J\260\205){*Rzd\317\211B\306~\345\242}\361u\373\365I{2bG\242vt\332\236\216\331\261\264\235\226\362!\273y;)W\215\022\027I\367u+\217i=\000\376'$\232\214P\365+A\314\311\016\372\363\346^k\314\016\216\332\243c\366\330\204=q!\357!q\352'\340\256Q_\255\2462\302\220~U\201WN\033\035\010j\304\t\302\212\344W:\260w\034 d\242\362\355\346\235z\237\371\204\225\276\277\245\251\265\235\344\355RK\027\216\356G\316\363\350\235\3729#\340f\244^#T\"\256)Q]\317\223\004D\252\213\217\024+\207\222\203\344\206\355\332k\244\3669)\024)\017qM\003\352\274v\034\342&\014\031e\306I\033\273u\036<@|\265\221\002\207\202\200LC\210\177T\217\242\360LXTF\320]&\010\266o\321h\025I\327\357\307\224$\223M\352\t\255\037@m0\016 c\370\315\001k\242p\311\036\033w\362\335\000\202v\0132\036.,z\267\000\344i\222\333\211\001oa\302is\2441\241\327\225\360zQG\345\354\326\274\372\031\363\220""\005{[]\214;I\233\202X\2469\321\235n&\311\200h\343\335J\252\377Fu\027M\035\273\365\307t\347\004\241\313)5mw\377\274\232\342\3215U\211\270\301\336\260CSh\006\251\247\237W\017\332?;\2758\216:\354\262\315\356\016\320D\346\251\357\251\352:\250Q\325S\353\240r\036\000\002P\353v\266\345\317U\243\243\330\274Q\335\2555c+:#\250\243\266\240Nv\242\213R\364\203\320\260\231\246l\260\356U\204>\257\357Dz]\003*6\303b\255\033\205\252G\237D\321\03342v\377K\213k\321\030<\250\305:\324\337\235\332\240\275\243\037Q%Y\035(M@gJ\033\002\231:\020\220J\265\177Y\213\006!M\0340\007\262\r\320P\334\004\307\3554\207\254\307\220\354}\305v\000\204\016$\214f\361$r\022\354i!\233\323$\025\264\331m\273Ie\177<\037%i\2324\205\350C\211X\217\272U{\205\344\261\347\255L\341\014\r\223q\347\254\375\004\203n#\250\207\036\335\033\262C\264\377#\373\320\\\332]\250\010\306n\263\305Zc\215\0256\026\016\024\"\213\241\037\273\201\264\233\366E\204~\330\016\363\3056\037Iv\256/\2647\215N\273\367y\364x\033\026\003\377\013\225U\2455";
+    PyObject *data = __Pyx_DecompressString(cstring, 3878, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (6839 bytes) */
-const char* const bytes = ".Did you mean Parameter Streamlit callback name; SimpleStart uses onchangeStreamlit component identity parameter; not supported in SimpleStartStreamlit state-binding style; use value= for the initial value and onchange= to write back\n    \347\256\241\347\220\206\346\211\200\346\234\211UI\347\273\204\344\273\266\357\274\214\350\264\237\350\264\243\347\273\204\344\273\266\347\232\204\345\210\233\345\273\272\343\200\201\346\233\264\346\226\260\345\222\214\346\237\245\350\257\242\n    Unrecognized parameter Valid options: Value -?, disable does not existenable for parameter gc is invalid is not supported and was ignoredisenabledpa-pa-1pa-2pa-3pa-4pa-5pa-6pb-pl-pr-pt-px-py-[remove_children_by_pid] \345\211\215\347\253\257\351\200\232\347\237\245\345\244\261\350\264\245\357\274\214\350\275\254\347\224\261\344\270\273\345\276\252\347\216\257\345\205\234\345\272\225: [remove_children_by_pid_async] \345\211\215\347\253\257\351\200\232\347\237\245\345\244\261\350\264\245: simplestart.ss_core.simplestart.ss_core.basesimplestart/ss_core/component.pysimplestart.ss_core.mainsimplestart.ss_core.utilsthis is module component.py\345\261\236\346\200\247\347\256\241\347\220\206\347\261\273\n    \n    \347\224\250\344\272\216\347\256\241\347\220\206\347\273\204\344\273\266\347\232\204\345\261\236\346\200\247\357\274\214\344\270\272\346\211\200\346\234\211\347\261\273\345\236\213\347\232\204\347\273\204\344\273\266\357\274\210\345\214\205\346\213\254\351\235\236 vuetify \347\273\204\344\273\266\357\274\211\346\217\220\344\276\233\347\273\237\344\270\200\347\232\204\345\261\236\346\200\247\350\256\277\351\227\256\345\222\214\344\277\256\346\224\271\346\216\245\345\217\243\343\200\202\n    \n    \344\270\216 vuetify \347\273\204\344\273\266\347\232\204 prop \345\261\236\346\200\247\347\232\204\345\214\272\345\210\253\357\274\232\n    1. vuetify \347\273\204\344\273\266\347\232\204 prop \346\230\257 AutoUpdateDict \345\256\236\344\276\213\357\274\214\344\270\273\350\246\201\347\224\250""\344\272\216\346\225\260\346\215\256\345\255\230\345\202\250\345\222\214\350\207\252\345\212\250\346\233\264\346\226\260\n    2. \346\234\254 props \347\261\273\346\217\220\344\276\233\346\233\264\344\270\260\345\257\214\347\232\204\345\212\237\350\203\275\357\274\214\345\214\205\346\213\254\357\274\232\n       - \347\273\237\344\270\200\347\232\204\345\261\236\346\200\247\350\256\277\351\227\256\346\216\245\345\217\243\357\274\210get \346\226\271\346\263\225\357\274\211\n       - \346\211\271\351\207\217\346\233\264\346\226\260\345\261\236\346\200\247\357\274\210update \346\226\271\346\263\225\357\274\211\n       - \346\230\276\345\274\217\350\256\276\347\275\256\345\261\236\346\200\247\357\274\210set \346\226\271\346\263\225\357\274\211\n       - \347\273\204\344\273\266\345\210\267\346\226\260\357\274\210update_cm \346\226\271\346\263\225\357\274\211\n       - \347\211\271\346\256\212\345\261\236\346\200\247\345\244\204\347\220\206\357\274\210\345\246\202 visible\357\274\211\n    \n    \351\200\202\347\224\250\344\272\216\346\211\200\346\234\211\347\261\273\345\236\213\347\232\204\347\273\204\344\273\266\357\274\214\345\214\205\346\213\254 html\343\200\201css\343\200\201plugin \347\255\211\351\235\236 vuetify \347\273\204\344\273\266\343\200\202\n    \n    \343\200\220\345\223\215\345\272\224\345\274\217\346\224\257\346\214\201\343\200\221\357\274\2102026-06-17 \346\226\260\345\242\236\357\274\211\n        - \346\224\257\346\214\201\351\200\232\350\277\207 StatePropBinding \347\273\221\345\256\232\345\210\260\345\223\215\345\272\224\345\274\217\347\212\266\346\200\201\n        - \345\275\223 State \345\200\274\345\217\230\345\214\226\346\227\266\357\274\214\350\207\252\345\212\250\346\233\264\346\226\260\347\273\204\344\273\266\345\261\236\346\200\247\n        - \346\211\200\346\234\211\347\273\247\346\211\277 props \347\232\204\347\273\204\344\273\266\350\207\252\345\212\250\350\216\267\345\276\227\345\223\215\345\272\224\345\274\217\350\203\275\345\212\233\n   ""  was ignored; check the component docs_COMMON_KNOWN_KWARGSComponentManagerComponentManager.__init__ComponentManager.add_componentComponentManager.get_activeComponentManager.get_active_containerComponentManager.get_cleared_pidsComponentManager.is_component_activeComponentManager.remove_children_by_pid.<locals>._collect_descendantsComponentManager.remove_children_by_pidComponentManager.remove_children_by_pid_async_HALLUCINATED_KWARGS__Pyx_PyDict_NextRefStatePropBindingUNKNOWN_KWARGS_WARN_active_componentsaddadd_callbackadd_componentargcountasyncio.coroutinesattr_attr_nameattr_namebasebindbindingccallback_check_param_valuecheck_schema_kwargscid__class__classNameclass___class_getitem__clearcleared_container_pidscline_in_tracebackcloseco_argcount__code___collect_descendantscompcomp_pagecomponentcomponent_idcomponentsconditionerconfigcontainercontainer_stackcontentconvertPath2Urlcpcss_classcss_namectx_clientidcurrent_pagecurrent_threadcutoffdatadefaultdifflib__doc__eentryevent__func__func_resgenexprgetget_activeget_active_containerget_cleared_pidsget_close_matchesget_context_varget_reactive__getattr__hallucinated_normhandlershinthitidids__init__is_component_active_is_coroutineis_shareditemitemskkeykeysknownknown_setkwargs<lambda>lmlowermain__main__main_threadmap__metaclass__minmodel__module__myprintnname__name__new_valuenextnorm_norm_kwnorm_mapold_bindingold_reactiveon_change_on_state_changedoptionsppaddingpadding_utility_classpadding_utility_class.<locals>.genexprpadding_utility_class.<locals>.<lambda>pageparamsparent_comppassthroughpidpidsplaceholderpop__prepare__printprop_namepropertypropsprops.__getattr__props.__init__props.__init__.<locals>.<lambda>_props__nameprops._on_state_changedprops.getprops.idprops.setprops.set.<locals>.<lambda>props.tagprops.updateprops.update_cmprops.visible__qualname___reactive_callbacksreactive_objremove_callbackremove_children_by_pidremove_children_by_pid_asyncremove_component_childrenreplaceressschemasec_idselfsendsend_messagesentset__s""et_name__setdefaultsettersharedsimplestart.ss_core.componentsrcss_core.printss_modules.errorsstartswithstate_statestate_bindings_state_bindingsstatus_modifiedstepsstripstylesupersys_bartag__test__threadingthrowtimeto_deletetokentypeuupdateupdate_cmutilsuuiduuid4vvaluevaluesvisiblewarnwarn_hallucinated_kwargs_warn_unknown_kwwarn_unknown_kwargswhen_conditionwith_contextxxid\200\001\330\004\013\2101\210F\220\"\220H\230A\230U\240#\240X\250Q\250e\2601\320\000+\2501\340\004\007\200t\2101\330\010\t\330\004\020\320\020%\240R\240s\250!\2506\260\023\260A\330\004\010\210\005\210Q\330\010\013\2102\210W\220A\330\014\034\230A\230[\250\001\320\000#\2401\360\020\000\005\010\200x\210s\220!\330\010\017\210q\330\004\007\200z\220\021\220)\2301\330\010\020\220\007\220v\230Q\330\010\017\210y\230\005\230R\230s\240$\240g\250W\260G\2707\300'\310\027\320P\\\320\\]\330\004\020\220\n\230#\230Q\330\004\r\210Q\330\010\017\210q\330\004\014\210B\210c\220\032\2303\230j\250\004\250J\260d\270*\300D\310\n\320RV\320VW\330\004\013\2103\210a\210w\220d\320\0328\270\001\270\021\200A\360\016\000\t\014\2103\210a\210t\320\023%\240R\240q\330\014\023\2204\320\027'\240r\250\021\340\014\023\2201\200A\340\010\013\2104\210{\230!\2301\330\014\023\2205\230\002\230,\240a\240q\340\010\017\210t\2204\220q\230\001\200A\360\014\000\t\014\2107\220!\2206\230\033\240D\250\n\260!\2607\270!\2704\270q\300\007\300{\320RY\320YZ\340\014\023\2201\220F\230+\240Q\360\006\000\r\020\210z\230\023\230A\330\020\026\220m\2401\330\020\034\230O\2501\250A\330\014\020\220\004\220A\220[\240\001\200A\340\010\013\2107\220!\2207\230-\240t\320+>\270c\300\023\300A\300T\310\021\310!\340\014\017\210z\230\023\230D\320 1\260\024\260T\3209I\310\021\310!\330\020\036\230d\320\"2\260!\2601\340\020\023\2207\230!\230=\250\n\260$\260g\270Q\270k\310\031\320RS\330\024#\240;\250g\260]\300!\300;\310a\330\024\027\220}\240D\250\n\260#\260T\270\021\330\030$\320$4\260A\260T\3209M\310Q\310a\340\014\020\320\020 \240\001\240\035\250a\340\014\017\210w\220a\220w\230j\250""\004\250G\2601\260E\270\031\300!\330\020\037\230u\240G\250=\270\001\270\025\270a\330\020\023\220=\240\004\240G\2501\250N\270!\330\024\037\230q\330\024\030\320\030,\250A\250]\270!\330\024 \240\r\250Q\250a\330\014\024\220E\230\021\340\010\016\210l\230!\330\010\014\210D\220\004\220A\220Q\330\010\013\210:\220S\230\001\330\014\r\210Q\210m\2301\330\r\027\220s\230!\330\014\r\210Q\210j\230\001\230\035\240a\330\010\021\220\021\220$\220a\330\010\017\210q\320\004 \240\001\360\026\000\t\035\230A\330\010\014\210D\220\r\230T\240\033\250F\260!\360\006\000\r\020\210}\230G\2401\330\020\034\230I\240T\250\021\250!\340\020\023\220:\230S\240\t\250\024\250Z\260s\270!\330\024\025\340\014\017\210t\320\023'\240q\250\004\250A\330\020!\240\021\240&\250\001\340\020\021\330\024\032\230)\2401\240A\330\024\034\230I\240Q\240a\330\024#\2401\330\024\034\230I\240Q\240a\330\024!\240\031\250!\320+;\270<\300s\310/\320YZ\340\020!\240\021\240&\250\001\330\010\017\210q\200A\330\010\024\220D\320\030/\250q\260\001\330\010\t\330\014\022\220-\230q\330\014\030\230\001\320\0317\260w\270a\330\010\017\210}\230A\330\014\021\220\021\320\022;\2701\270A\330\010\017\210q\200A\360 \000\t\n\360\020\000\t\025\320\024(\250\001\250\021\330\010\014\210G\2201\330\014\020\220\004\220K\230q\240\001\360\006\000\t\014\2109\220O\2403\240c\250\031\260,\270a\330\014\020\320\020'\240t\2501\250A\330\014\023\2201\360\020\000\t\n\330\014\022\220-\230q\330\014\030\230\001\320\0317\260w\270a\330\010\017\210}\230A\340\014\021\220\021\320\022=\270Q\270a\330\014\020\320\020'\240t\2501\250A\340\010\017\210q\320\004\034\230A\330\010\014\210J\220a\330\010\014\210G\2201\330\010\014\320\014\037\230\177\250c\260\021\330\010\014\320\014#\2401\360\010\000\t\r\210K\220{\240$\320&6\260f\270A\360\n\000\r\020\210x\220w\230a\360\006\000\021\024\2207\230!\2309\240J\250d\260'\270\021\270'\300\031\310!\330\024#\2407\250'\260\035\270a\270w\300a\340\024\027\220}\240D\250\007\250q\260\016\270a\340\030#\2401\330\030\034\320\0340\260\001\260\035\270a\330\030$""\240M\260\021\260!\200A\330\010\014\210N\230!\330\010\014\320\014\"\240!\330\010\014\320\014\037\230q\330\010\014\320\014)\250\021\200A\360\026\000\t\014\210:\220Q\220d\230!\330\014\023\2201\330\014\021\220\024\220Q\220a\340\010\013\2103\210g\220T\230\021\330\014\023\2201\340\010\024\220D\230\013\2401\240A\330\010\013\2109\220A\220Q\330\014\017\210t\2204\320\027+\2501\250I\260Q\260n\300A\330\020\027\220q\360\016\000\t\014\2109\220A\220Q\330\014\024\220I\230Q\230j\250\001\250\021\340\014\027\220y\240\001\240\036\250y\270\001\340\014\017\210y\230\003\2301\330\020\033\2309\240A\240^\2601\340\020\033\2309\240A\240^\2601\260A\340\014\017\210q\330\020\023\2209\230A\230Z\240t\2501\320,>\270c\300\021\330\024\035\230Q\230j\250\001\320)=\270Q\330\024\035\230Q\230j\250\001\330\024\035\230Q\230h\240c\250\021\250$\250f\260B\260a\340\020\023\2209\230A\230Z\240t\2501\320,>\270c\300\021\330\024\035\230Q\230j\250\001\320)=\270Q\330\024\035\230Q\230j\250\001\330\024\035\230Q\230h\240c\250\021\250$\250f\260B\260a\340\010\017\210q\200A\340\010\016\210l\230!\330\010\014\210D\220\001\220\032\2301\230J\240a\240}\260A\330\010\021\220\021\220$\220a\200A\330\010\016\210l\230!\330\010\014\210E\220\021\330\014\020\220\004\220A\220Z\230q\240\n\250!\2505\260\006\260a\260q\330\010\021\220\021\220$\220a\200A\330\010\016\210l\230!\330\010\021\220\021\220$\220a\200A\330\010\017\210t\2201\220D\230\001\330\010\014\320\014#\2406\250\021\330\010\017\210q\200A\340\010\017\210t\2204\220q\230\001\200A\340\010\017\210t\2204\220q\230\n\240!\240:\250Q\250a\230*\240C\240q\250\001\250\021\250#\250R\250q\200\001\340\004\t\320\t\"\240!\330\004\014\210G\320\023%\240Q\240c\250\031\260\"\260C\260w\270a\330\004\007\200q\330\010\014\210A\210[\230\010\240\001\320!4\260A\3205K\3105\320P_\320_`\320`e\320ef\320fg\340\010\014\210A\210[\230\010\240\001\320!4\260A\3205G\300u\320L]\320]^\320^b\320bg\320gh\320hk\320kl\320lq\320qr\210Q\320\004\035\230Q\330\010\014\210D\220\004\220A\220Q\330\010\013\210:\220S\230\001\330\014""\023\2201\220A\220Q\330\010\013\210:\220S\230\002\230$\230j\250\003\2501\250A\250Q\330\014\023\2201\220A\220Z\230q\240\001\330\010\017\210q\240?\260+\270T\320AS\320ST\320TZ\320Z[\210\001\330\014\022\220!\330\014\020\220\005\220X\230T\240\033\250F\260!\330\020\023\2204\220t\2301\230M\250\023\250A\330\024\027\220w\230a\230q\330\024\027\220w\230a\320\0373\2601\260A\330\014\023\2201\320\004\"\240.\260\017\270q\360\032\000\t\020\210w\220a\340\010\027\220t\2302\230S\240\001\240\024\240V\2501\330\010\024\220D\320\030-\250Q\340\010\021\220\021\340\010\013\210:\220W\230A\330\014\017\210z\230\021\230+\240Q\330\020\023\2209\230C\230q\330\024\035\230Y\240a\240q\330\020\034\230I\240Q\240a\360\006\000\t\025\220G\2304\230q\240\013\2503\250d\260!\260:\270Z\300}\320TU\360\006\000\t\014\210:\220T\230\032\2403\240d\250!\330\014\032\230$\230k\250\021\250!\330\014\017\210{\230$\230a\230x\240s\250!\330\020\034\230A\340\020\034\230F\240!\340\014\030\230\014\240O\2606\270\021\340\010\t\330\014\022\220!\330\014\024\220A\330\014\027\220q\330\014\030\230\001\330\014\024\220A\330\014\031\230\021\330\014\026\220a\330\014\033\2301\330\014\022\220#\220Q\220d\230&\240\002\240!\330\014\024\220A\340\010\014\210K\220q\320\030(\250\001\330\010\017\210q\200\001\330\004\t\320\t\"\240!\330\004\013\320\013\037\230t\2401\240A\330\004\007\200q\330\010\014\210A\210[\230\014\240A\320%M\310U\320RS\340\010\014\210A\210[\320\0301\260\021\260!\200\001\340\004\007\200t\2101\330\010\t\330\004\010\210\005\210Q\330\010\013\2102\210S\220\001\330\014\034\230A\230[\250\001\200\001\360\010\000\014\r\330\004\007\200t\2101\330\010\t\330\004\r\210V\2204\220q\230\n\240!\330\004\022\220&\230\004\230A\230Q\330\004\017\210q\220\010\230\001\230\024\230R\230t\2405\250\001\330\004\014\210G\2201\220A\220X\230Q\230d\240\"\240D\250\005\250Q\330\004\030\230\001\230\030\240\021\240$\240b\250\004\250C\250u\3204H\310\006\310a\330\004\010\210\005\210Q\330\010\013\2102\210S\220\007\220s\230\"\230C\320\0374\260C\260r\270\023\270A\330\014""\026\220f\230D\240\001\240\023\240C\240t\2501\250A\330\014\020\220\006\220a\220q\330\014\017\210x\220t\230:\240Q\240c\250\025\250d\260\"\260D\270\002\270'\300\021\330\020\"\240!\240;\250c\260\023\260I\270Q\330\014\r\330\010\017\210x\220q\230\001\330\010\r\320\r&\240a\330\010\016\210h\220d\230!\2301\330\010\013\2101\330\014\020\220\001\220\033\230L\250\001\320)?\270u\300O\320ST\320TU\330\014\r\330\010\017\320\017 \240\004\240A\240Q\330\010\013\2101\330\014\020\220\001\220\033\230L\250\001\320)Q\320QV\320VW\330\014\r\330\010\020\220\007\320\027)\250\021\250&\260\010\270\005\270T\300\022\3003\300g\310Q\330\010\013\2101\330\014\020\220\001\220\033\230L\250\001\320)?\270u\300O\320ST\320T\\\320\\]\320]b\320bc\320cd\330\r\021\220\021\330\014\034\230A\230[\250\001\230z\250\024\320-?\270q\300\013\3101";
+    #else /* compression: none (7032 bytes) */
+const char* const bytes = ".0Did you mean Parameter Streamlit callback name; SimpleStart uses onchangeStreamlit component identity parameter; not supported in SimpleStartStreamlit state-binding style; use value= for the initial value and onchange= to write back\n    \347\256\241\347\220\206\346\211\200\346\234\211UI\347\273\204\344\273\266\357\274\214\350\264\237\350\264\243\347\273\204\344\273\266\347\232\204\345\210\233\345\273\272\343\200\201\346\233\264\346\226\260\345\222\214\346\237\245\350\257\242\n    Unrecognized parameter Valid options: Value -?, disable does not existenable for parameter gc is invalid is not supported and was ignoredisenabledpa-pa-1pa-2pa-3pa-4pa-5pa-6pb-pl-pr-pt-px-py-[remove_children_by_pid] \345\211\215\347\253\257\351\200\232\347\237\245\345\244\261\350\264\245\357\274\214\350\275\254\347\224\261\344\270\273\345\276\252\347\216\257\345\205\234\345\272\225: [remove_children_by_pid_async] \345\211\215\347\253\257\351\200\232\347\237\245\345\244\261\350\264\245: simplestart.ss_core.simplestart.ss_core.basesimplestart/ss_core/component.pysimplestart.ss_core.mainsimplestart.ss_core.utilsthis is module component.py\345\261\236\346\200\247\347\256\241\347\220\206\347\261\273\n    \n    \347\224\250\344\272\216\347\256\241\347\220\206\347\273\204\344\273\266\347\232\204\345\261\236\346\200\247\357\274\214\344\270\272\346\211\200\346\234\211\347\261\273\345\236\213\347\232\204\347\273\204\344\273\266\357\274\210\345\214\205\346\213\254\351\235\236 vuetify \347\273\204\344\273\266\357\274\211\346\217\220\344\276\233\347\273\237\344\270\200\347\232\204\345\261\236\346\200\247\350\256\277\351\227\256\345\222\214\344\277\256\346\224\271\346\216\245\345\217\243\343\200\202\n    \n    \344\270\216 vuetify \347\273\204\344\273\266\347\232\204 prop \345\261\236\346\200\247\347\232\204\345\214\272\345\210\253\357\274\232\n    1. vuetify \347\273\204\344\273\266\347\232\204 prop \346\230\257 AutoUpdateDict \345\256\236\344\276\213\357\274\214\344\270\273\350\246\201\347\224\250""\344\272\216\346\225\260\346\215\256\345\255\230\345\202\250\345\222\214\350\207\252\345\212\250\346\233\264\346\226\260\n    2. \346\234\254 props \347\261\273\346\217\220\344\276\233\346\233\264\344\270\260\345\257\214\347\232\204\345\212\237\350\203\275\357\274\214\345\214\205\346\213\254\357\274\232\n       - \347\273\237\344\270\200\347\232\204\345\261\236\346\200\247\350\256\277\351\227\256\346\216\245\345\217\243\357\274\210get \346\226\271\346\263\225\357\274\211\n       - \346\211\271\351\207\217\346\233\264\346\226\260\345\261\236\346\200\247\357\274\210update \346\226\271\346\263\225\357\274\211\n       - \346\230\276\345\274\217\350\256\276\347\275\256\345\261\236\346\200\247\357\274\210set \346\226\271\346\263\225\357\274\211\n       - \347\273\204\344\273\266\345\210\267\346\226\260\357\274\210update_cm \346\226\271\346\263\225\357\274\211\n       - \347\211\271\346\256\212\345\261\236\346\200\247\345\244\204\347\220\206\357\274\210\345\246\202 visible\357\274\211\n    \n    \351\200\202\347\224\250\344\272\216\346\211\200\346\234\211\347\261\273\345\236\213\347\232\204\347\273\204\344\273\266\357\274\214\345\214\205\346\213\254 html\343\200\201css\343\200\201plugin \347\255\211\351\235\236 vuetify \347\273\204\344\273\266\343\200\202\n    \n    \343\200\220\345\223\215\345\272\224\345\274\217\346\224\257\346\214\201\343\200\221\357\274\2102026-06-17 \346\226\260\345\242\236\357\274\211\n        - \346\224\257\346\214\201\351\200\232\350\277\207 StatePropBinding \347\273\221\345\256\232\345\210\260\345\223\215\345\272\224\345\274\217\347\212\266\346\200\201\n        - \345\275\223 State \345\200\274\345\217\230\345\214\226\346\227\266\357\274\214\350\207\252\345\212\250\346\233\264\346\226\260\347\273\204\344\273\266\345\261\236\346\200\247\n        - \346\211\200\346\234\211\347\273\247\346\211\277 props \347\232\204\347\273\204\344\273\266\350\207\252\345\212\250\350\216\267\345\276\227\345\223\215\345\272\224\345\274\217\350\203\275\345\212\233\n   ""  was ignored; check the component docs_COMMON_KNOWN_KWARGSComponentManagerComponentManager.__init__ComponentManager.add_componentComponentManager.get_activeComponentManager.get_active_containerComponentManager.get_cleared_pidsComponentManager.is_component_activeComponentManager.remove_children_by_pid.<locals>._collect_descendantsComponentManager.remove_children_by_pidComponentManager.remove_children_by_pid_async_HALLUCINATED_KWARGS__Pyx_PyDict_NextRefSUPPRESSED_CONTAINER_IDStatePropBindingUNKNOWN_KWARGS_WARN_active_componentsaddadd_callbackadd_componentargcountasyncio.coroutinesattr_attr_nameattr_namebasebindbindingccallback_check_param_valuecheck_schema_kwargscid__class__classNameclass___class_getitem__clearcleared_container_pidscline_in_tracebackcloseco_argcount__code___collect_descendantscompcomp_pagecomponentcomponent_idcomponentsconditionerconfigcontainercontainer_stackcontentconvertPath2Urlcpcss_classcss_namectx_clientidcurrent_pagecurrent_threadcutoffdatadefaultdifflib__doc__eentryevent__func__func_resgenexprgetget_activeget_active_containerget_cleared_pidsget_close_matchesget_context_varget_reactive__getattr__hallucinated_normhandlershinthitidids__init__is_component_active_is_coroutineis_shareditemitemskkeykeysknownknown_setkwargs<lambda>lmlowermain__main__main_threadmap__metaclass__minmodel__module__myprintnname__name__new_valuenextnorm_norm_kwnorm_mapold_bindingold_reactiveon_change_on_state_changedoptionsppaddingpadding_utility_classpadding_utility_class.<locals>.genexprpadding_utility_class.<locals>.<lambda>pageparamsparent_comppassthroughpidpidsplaceholderpop__prepare__printprop_namepropertypropsprops.__getattr__props.__init__props.__init__.<locals>.<lambda>_props__nameprops._on_state_changedprops.getprops.idprops.setprops.set.<locals>.<lambda>props.tagprops.updateprops.update_cmprops.visible__qualname___reactive_callbacksreactive_objremove_callbackremove_children_by_pidremove_children_by_pid_asyncremove_component_childrenreplaceressschemasec_idselfsen""dsend_messagesentset__set_name__setdefaultsettersharedsimplestart.ss_core.componentsrcss_core.printss_modules.errors__ss_suppressed_container__startswithstate_statestate_bindings_state_bindingsstatus_modifiedstepsstripstylesuper__suppressed__suppressed_containerssys_bartag__test__threadingthrowtimeto_deletetokentypeuupdateupdate_cmutilsuuiduuid4vvaluevaluesvisiblewarnwarn_hallucinated_kwargs_warn_unknown_kwwarn_unknown_kwargswhen_conditionwith_contextxxid\200\001\330\004\013\2101\210F\220\"\220H\230A\230U\240#\240X\250Q\250e\2601\320\000+\2501\340\004\007\200t\2101\330\010\t\330\004\020\320\020%\240R\240s\250!\2506\260\023\260A\330\004\010\210\005\210Q\330\010\013\2102\210W\220A\330\014\034\230A\230[\250\001\320\000#\2401\360\020\000\005\010\200x\210s\220!\330\010\017\210q\330\004\007\200z\220\021\220)\2301\330\010\020\220\007\220v\230Q\330\010\017\210y\230\005\230R\230s\240$\240g\250W\260G\2707\300'\310\027\320P\\\320\\]\330\004\020\220\n\230#\230Q\330\004\r\210Q\330\010\017\210q\330\004\014\210B\210c\220\032\2303\230j\250\004\250J\260d\270*\300D\310\n\320RV\320VW\330\004\013\2103\210a\210w\220d\320\0328\270\001\270\021\200A\360\016\000\t\014\2103\210a\210t\320\023%\240R\240q\330\014\023\2204\320\027'\240r\250\021\340\014\023\2201\200A\340\010\013\2104\210{\230!\2301\330\014\023\2205\230\002\230,\240a\240q\340\010\017\210t\2204\220q\230\001\200A\360\014\000\t\014\2107\220!\2206\230\033\240D\250\n\260!\2607\270!\2704\270q\300\007\300{\320RY\320YZ\340\014\023\2201\220F\230+\240Q\360\006\000\r\020\210z\230\023\230A\330\020\026\220m\2401\330\020\034\230O\2501\250A\330\014\020\220\004\220A\220[\240\001\200A\340\010\013\2107\220!\2207\230-\240t\320+>\270c\300\023\300A\300T\310\021\310!\340\014\017\210z\230\023\230D\320 1\260\024\260T\3209I\310\021\310!\330\020\036\230d\320\"2\260!\2601\340\020\023\2207\230!\230=\250\n\260$\260g\270Q\270k\310\031\320RS\330\024#\240;\250g\260]\300!\300;\310a\330\024\027\220}\240D\250\n\260#\260T\270\021\330\030$\320$4\260A\260T\3209M\310Q""\310a\340\014\020\320\020 \240\001\240\035\250a\340\014\017\210w\220a\220w\230j\250\004\250G\2601\260E\270\031\300!\330\020\037\230u\240G\250=\270\001\270\025\270a\330\020\023\220=\240\004\240G\2501\250N\270!\330\024\037\230q\330\024\030\320\030,\250A\250]\270!\330\024 \240\r\250Q\250a\330\014\024\220E\230\021\340\010\016\210l\230!\330\010\014\210D\220\004\220A\220Q\330\010\013\210:\220S\230\001\330\014\r\210Q\210m\2301\330\r\027\220s\230!\330\014\r\210Q\210j\230\001\230\035\240a\330\010\021\220\021\220$\220a\330\010\017\210q\320\004 \240\001\360\026\000\t\035\230A\330\010\014\210D\220\r\230T\240\033\250F\260!\360\006\000\r\020\210}\230G\2401\330\020\034\230I\240T\250\021\250!\340\020\023\220:\230S\240\t\250\024\250Z\260s\270!\330\024\025\340\014\017\210t\320\023'\240q\250\004\250A\330\020!\240\021\240&\250\001\340\020\021\330\024\032\230)\2401\240A\330\024\034\230I\240Q\240a\330\024#\2401\330\024\034\230I\240Q\240a\330\024!\240\031\250!\320+;\270<\300s\310/\320YZ\340\020!\240\021\240&\250\001\330\010\017\210q\200A\330\010\024\220D\320\030/\250q\260\001\330\010\t\330\014\022\220-\230q\330\014\030\230\001\320\0317\260w\270a\330\010\017\210}\230A\330\014\021\220\021\320\022;\2701\270A\330\010\017\210q\200A\360 \000\t\n\360\020\000\t\025\320\024(\250\001\250\021\330\010\014\210G\2201\330\014\020\220\004\220K\230q\240\001\360\006\000\t\014\2109\220O\2403\240c\250\031\260,\270a\330\014\020\320\020'\240t\2501\250A\330\014\023\2201\360\020\000\t\n\330\014\022\220-\230q\330\014\030\230\001\320\0317\260w\270a\330\010\017\210}\230A\340\014\021\220\021\320\022=\270Q\270a\330\014\020\320\020'\240t\2501\250A\340\010\017\210q\320\004\034\230A\330\010\014\210J\220a\330\010\014\210G\2201\330\010\014\320\014\037\230\177\250c\260\021\330\010\014\320\014#\2401\360\010\000\t\r\210K\220{\240$\320&6\260f\270A\360\n\000\r\020\210x\220w\230a\360\006\000\021\024\2207\230!\2309\240J\250d\260'\270\021\270'\300\031\310!\330\024#\2407\250'\260\035\270a\270w\300a\340\024\027\220}\240D\250\007""\250q\260\016\270a\340\030#\2401\330\030\034\320\0340\260\001\260\035\270a\330\030$\240M\260\021\260!\200A\330\010\014\210N\230!\330\010\014\320\014\"\240!\330\010\014\320\014\037\230q\330\010\014\320\014)\250\021\340\010\014\320\014(\250\001\200A\360\026\000\t\014\210:\220Q\220d\230!\330\014\023\2201\330\014\021\220\024\220Q\220a\340\010\013\2103\210g\220T\230\021\330\014\023\2201\340\010\024\220D\230\013\2401\240A\330\010\013\2109\220A\220Q\330\014\017\210t\2204\320\027+\2501\250I\260Q\260n\300A\330\020\027\220q\360\016\000\t\014\2109\220A\220Q\330\014\024\220I\230Q\230j\250\001\250\021\340\014\027\220y\240\001\240\036\250y\270\001\340\014\017\210y\230\003\2301\330\020\033\2309\240A\240^\2601\340\020\033\2309\240A\240^\2601\260A\340\014\017\210q\330\020\023\2209\230A\230Z\240t\2501\320,>\270c\300\021\330\024\035\230Q\230j\250\001\320)=\270Q\330\024\035\230Q\230j\250\001\330\024\035\230Q\230h\240c\250\021\250$\250f\260B\260a\340\020\023\2209\230A\230Z\240t\2501\320,>\270c\300\021\330\024\035\230Q\230j\250\001\320)=\270Q\330\024\035\230Q\230j\250\001\330\024\035\230Q\230h\240c\250\021\250$\250f\260B\260a\340\010\017\210q\200A\340\010\016\210l\230!\330\010\014\210D\220\001\220\032\2301\230J\240a\240}\260A\330\010\021\220\021\220$\220a\200A\330\010\016\210l\230!\330\010\014\210E\220\021\330\014\020\220\004\220A\220Z\230q\240\n\250!\2505\260\006\260a\260q\330\010\021\220\021\220$\220a\200A\330\010\016\210l\230!\330\010\021\220\021\220$\220a\200A\330\010\017\210t\2201\220D\230\001\330\010\014\320\014#\2406\250\021\330\010\017\210q\200A\340\010\017\210t\2204\220q\230\001\200A\340\010\017\210t\2204\220q\230\n\240!\240:\250Q\250a\230*\240C\240q\250\001\250\021\250#\250R\250q\200\001\340\004\t\320\t\"\240!\330\004\014\210G\320\023%\240Q\240c\250\031\260\"\260C\260w\270a\330\004\007\200q\330\010\014\210A\210[\230\010\240\001\320!4\260A\3205K\3105\320P_\320_`\320`e\320ef\320fg\340\010\014\210A\210[\230\010\240\001\320!4\260A\3205G\300u\320L]\320]^\320^b\320bg\320gh\320hk\320k""l\320lq\320qr\210Q\320\004\035\230Q\330\010\014\210D\220\004\220A\220Q\330\010\013\210:\220S\230\001\330\014\023\2201\220A\220Q\330\010\013\210:\220S\230\002\230$\230j\250\003\2501\250A\250Q\330\014\023\2201\220A\220Z\230q\240\001\330\010\017\210q\240?\260+\270T\320AS\320ST\320TZ\320Z[\210\001\330\014\022\220!\330\014\020\220\005\220X\230T\240\033\250F\260!\330\020\023\2204\220t\2301\230M\250\023\250A\330\024\027\220w\230a\230q\330\024\027\220w\230a\320\0373\2601\260A\330\014\023\2201\320\004\"\240.\260\017\270q\360\032\000\t\020\210w\220a\340\010\027\220t\2302\230S\240\001\240\024\240V\2501\330\010\024\220D\320\030-\250Q\340\010\021\220\021\340\010\013\210:\220W\230A\330\014\017\210z\230\021\230+\240Q\330\020\023\2209\230C\230q\330\024\035\230Y\240a\240q\330\020\034\230I\240Q\240a\360\n\000\t\014\210:\220W\230E\240\024\240Z\250s\260$\260a\330\014\020\320\020&\240d\250!\2501\330\014\r\330\020\026\220a\330\020\030\230\001\330\020\033\230;\240h\250g\260Z\270q\330\020\034\230A\330\020\030\230\001\330\020\035\230Q\330\020\032\230!\330\020\037\230q\330\020\026\220a\330\020\030\230\001\330\020\037\230q\360\010\000\t\025\220G\2304\230q\240\013\2503\250d\260!\260:\270Z\300}\320TU\360\006\000\t\014\210:\220T\230\032\2403\240d\250!\330\014\032\230$\230k\250\021\250!\330\014\017\210{\230$\230a\230x\240s\250!\330\020\034\230A\340\020\034\230F\240!\340\014\030\230\014\240O\2606\270\021\340\010\t\330\014\022\220!\330\014\024\220A\330\014\027\220q\330\014\030\230\001\330\014\024\220A\330\014\031\230\021\330\014\026\220a\330\014\033\2301\330\014\022\220#\220Q\220d\230&\240\002\240!\330\014\024\220A\340\010\014\210K\220q\320\030(\250\001\330\010\017\210q\200\001\330\004\t\320\t\"\240!\330\004\013\320\013\037\230t\2401\240A\330\004\007\200q\330\010\014\210A\210[\230\014\240A\320%M\310U\320RS\340\010\014\210A\210[\320\0301\260\021\260!\200\001\340\004\007\200t\2101\330\010\t\330\004\010\210\005\210Q\330\010\013\2102\210S\220\001\330\014\034\230A\230[\250\001\200\001\360\010\000\014""\r\330\004\007\200t\2101\330\010\t\330\004\r\210V\2204\220q\230\n\240!\330\004\022\220&\230\004\230A\230Q\330\004\017\210q\220\010\230\001\230\024\230R\230t\2405\250\001\330\004\014\210G\2201\220A\220X\230Q\230d\240\"\240D\250\005\250Q\330\004\030\230\001\230\030\240\021\240$\240b\250\004\250C\250u\3204H\310\006\310a\330\004\010\210\005\210Q\330\010\013\2102\210S\220\007\220s\230\"\230C\320\0374\260C\260r\270\023\270A\330\014\026\220f\230D\240\001\240\023\240C\240t\2501\250A\330\014\020\220\006\220a\220q\330\014\017\210x\220t\230:\240Q\240c\250\025\250d\260\"\260D\270\002\270'\300\021\330\020\"\240!\240;\250c\260\023\260I\270Q\330\014\r\330\010\017\210x\220q\230\001\330\010\r\320\r&\240a\330\010\016\210h\220d\230!\2301\330\010\013\2101\330\014\020\220\001\220\033\230L\250\001\320)?\270u\300O\320ST\320TU\330\014\r\330\010\017\320\017 \240\004\240A\240Q\330\010\013\2101\330\014\020\220\001\220\033\230L\250\001\320)Q\320QV\320VW\330\014\r\330\010\020\220\007\320\027)\250\021\250&\260\010\270\005\270T\300\022\3003\300g\310Q\330\010\013\2101\330\014\020\220\001\220\033\230L\250\001\320)?\270u\300O\320ST\320T\\\320\\]\320]b\320bc\320cd\330\r\021\220\021\330\014\034\230A\230[\250\001\230z\250\024\320-?\270q\300\013\3101";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 262; i++) {
+    for (int i = 0; i < 267; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
-      if (likely(string) && i >= 45) PyUnicode_InternInPlace(&string);
+      if (likely(string) && i >= 46) PyUnicode_InternInPlace(&string);
       if (unlikely(!string)) {
         Py_XDECREF(data);
         __PYX_ERR(0, 1, __pyx_L1_error)
@@ -16092,7 +16278,7 @@ const char* const bytes = ".Did you mean Parameter Streamlit callback name; Simp
       stringtab[i] = string;
       pos += bytes_length;
     }
-    for (int i = 262; i < 292; i++) {
+    for (int i = 267; i < 297; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyBytes_FromStringAndSize(bytes + pos, bytes_length);
       stringtab[i] = string;
@@ -16103,14 +16289,14 @@ const char* const bytes = ".Did you mean Parameter Streamlit callback name; Simp
       }
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 292; i++) {
+    for (Py_ssize_t i = 0; i < 297; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }
     }
     #if CYTHON_IMMORTAL_CONSTANTS
     {
-      PyObject **table = stringtab + 262;
+      PyObject **table = stringtab + 267;
       for (Py_ssize_t i=0; i<30; ++i) {
         #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
         #if PY_VERSION_HEX < 0x030E0000
@@ -16174,7 +16360,7 @@ typedef struct {
     unsigned int num_kwonly_args : 1;
     unsigned int nlocals : 5;
     unsigned int flags : 10;
-    unsigned int first_line : 9;
+    unsigned int first_line : 10;
 } __Pyx_PyCode_New_function_description;
 /* NewCodeObj.proto */
 static PyObject* __Pyx_PyCode_New(
@@ -16191,157 +16377,157 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   PyObject* tuple_dedup_map = PyDict_New();
   if (unlikely(!tuple_dedup_map)) return -1;
   {
-    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_GENERATOR), 114};
+    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_GENERATOR), 119};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_p};
     __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_genexpr, __pyx_mstate->__pyx_kp_b_iso88591_Q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 117};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 122};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_s};
     __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_lambda, __pyx_mstate->__pyx_kp_b_iso88591_Cq_Rq, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 215};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 241};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_cid, __pyx_mstate->__pyx_n_u_ids, __pyx_mstate->__pyx_n_u_xid, __pyx_mstate->__pyx_n_u_comp};
     __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_collect_descendants, __pyx_mstate->__pyx_kp_b_iso88591_XT_F_4t1M_A_waq_wa_31A_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 391};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 417};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_v, __pyx_mstate->__pyx_n_u_attr};
     __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_lambda, __pyx_mstate->__pyx_kp_b_iso88591_TASSTTZZ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 468};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 494};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_v};
     __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_lambda, __pyx_mstate->__pyx_kp_b_iso88591_z_q_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 22};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 27};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_warn, __pyx_mstate->__pyx_n_u_hint};
     __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_warn_unknown_kw, __pyx_mstate->__pyx_kp_b_iso88591_t1A_q_A_A_MURS_A_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 31};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 36};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_k};
     __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_warn_hallucinated_kwargs, __pyx_mstate->__pyx_kp_b_iso88591_t1_Q_2S_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 40};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 45};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_known, __pyx_mstate->__pyx_n_u_known_set, __pyx_mstate->__pyx_n_u_k};
     __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_warn_unknown_kwargs, __pyx_mstate->__pyx_kp_b_iso88591_1_t1_Rs_6_A_Q_2WA_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 50};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 55};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_s};
     __pyx_mstate_global->__pyx_codeobj_tab[8] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_norm_kw, __pyx_mstate->__pyx_kp_b_iso88591_1F_HAU_XQe1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[8])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 54};
+    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 59};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_v, __pyx_mstate->__pyx_n_u_options, __pyx_mstate->__pyx_n_u_difflib, __pyx_mstate->__pyx_n_u_warn, __pyx_mstate->__pyx_n_u_close};
     __pyx_mstate_global->__pyx_codeobj_tab[9] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_check_param_value, __pyx_mstate->__pyx_kp_b_iso88591_G_Qc_Cwa_q_A_4A5K5P___eeffg_A_4, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[9])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 20, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 64};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 20, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 69};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_schema, __pyx_mstate->__pyx_n_u_difflib, __pyx_mstate->__pyx_n_u_params, __pyx_mstate->__pyx_n_u_passthrough, __pyx_mstate->__pyx_n_u_norm_map, __pyx_mstate->__pyx_n_u_hallucinated_norm, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_options, __pyx_mstate->__pyx_n_u_v, __pyx_mstate->__pyx_n_u_norm, __pyx_mstate->__pyx_n_u_warn, __pyx_mstate->__pyx_n_u_hit, __pyx_mstate->__pyx_n_u_hint, __pyx_mstate->__pyx_n_u_close, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_v};
     __pyx_mstate_global->__pyx_codeobj_tab[10] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_check_schema_kwargs, __pyx_mstate->__pyx_kp_b_iso88591_t1_V4q_AQ_q_Rt5_G1AXQd_D_Q_b_Cu, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[10])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 100};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 105};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_padding, __pyx_mstate->__pyx_n_u_css_class, __pyx_mstate->__pyx_n_u_token, __pyx_mstate->__pyx_n_u_steps, __pyx_mstate->__pyx_n_u_genexpr, __pyx_mstate->__pyx_n_u_genexpr};
     __pyx_mstate_global->__pyx_codeobj_tab[11] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_padding_utility_class, __pyx_mstate->__pyx_kp_b_iso88591_1_xs_q_z_1_vQ_y_Rs_gWG7_P_Q_Q_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[11])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 126};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 131};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[12] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_init, __pyx_mstate->__pyx_kp_b_iso88591_A_N_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[12])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 133};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 140};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[13] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_get_active_container, __pyx_mstate->__pyx_kp_b_iso88591_A_3at_Rq_4_r_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[13])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 13, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 145};
+    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 13, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 152};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_type, __pyx_mstate->__pyx_n_u_content, __pyx_mstate->__pyx_n_u_handlers, __pyx_mstate->__pyx_n_u_conditioner, __pyx_mstate->__pyx_n_u_config, __pyx_mstate->__pyx_n_u_component_id, __pyx_mstate->__pyx_n_u_container, __pyx_mstate->__pyx_n_u_sec_id, __pyx_mstate->__pyx_n_u_is_shared, __pyx_mstate->__pyx_n_u_parent_comp, __pyx_mstate->__pyx_n_u_comp_page, __pyx_mstate->__pyx_n_u_entry};
     __pyx_mstate_global->__pyx_codeobj_tab[14] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_add_component, __pyx_mstate->__pyx_kp_b_iso88591_q_wa_t2S_V1_D_Q_WA_z_Q_9Cq_Yaq, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[14])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 199};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 225};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_pid, __pyx_mstate->__pyx_n_u_collect_descendants, __pyx_mstate->__pyx_n_u_collect_descendants, __pyx_mstate->__pyx_n_u_to_delete, __pyx_mstate->__pyx_n_u_cid, __pyx_mstate->__pyx_n_u_send_message, __pyx_mstate->__pyx_n_u_e};
     __pyx_mstate_global->__pyx_codeobj_tab[15] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_remove_children_by_pid_2, __pyx_mstate->__pyx_kp_b_iso88591_A_G1_Kq_9O3c_a_t1A_1_q_7wa_A_Qa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[15])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 248};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 274};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_pid, __pyx_mstate->__pyx_n_u_to_delete, __pyx_mstate->__pyx_n_u_send_message, __pyx_mstate->__pyx_n_u_e};
     __pyx_mstate_global->__pyx_codeobj_tab[16] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_remove_children_by_pid_async_2, __pyx_mstate->__pyx_kp_b_iso88591_A_D_q_q_7wa_A_1A_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[16])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 257};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 283};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_pids};
     __pyx_mstate_global->__pyx_codeobj_tab[17] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_get_cleared_pids, __pyx_mstate->__pyx_kp_b_iso88591_A_t1D_6_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[17])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 262};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 288};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_id, __pyx_mstate->__pyx_n_u_state, __pyx_mstate->__pyx_n_u_item, __pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_argcount, __pyx_mstate->__pyx_n_u_func_res};
     __pyx_mstate_global->__pyx_codeobj_tab[18] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_is_component_active, __pyx_mstate->__pyx_kp_b_iso88591_A_Qd_1_Qa_3gT_1_D_1A_9AQ_t4_1IQn, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[18])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 314};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 340};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_state, __pyx_mstate->__pyx_n_u_current_page, __pyx_mstate->__pyx_n_u_active_components, __pyx_mstate->__pyx_n_u_id, __pyx_mstate->__pyx_n_u_component, __pyx_mstate->__pyx_n_u_comp_page, __pyx_mstate->__pyx_n_u_placeholder};
     __pyx_mstate_global->__pyx_codeobj_tab[19] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_get_active, __pyx_mstate->__pyx_kp_b_iso88591_A_D_T_F_G1_IT_S_Zs_t_q_A_1A_IQa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[19])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 370};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 396};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_res, __pyx_mstate->__pyx_n_u_state_bindings, __pyx_mstate->__pyx_n_u_attr_name_2, __pyx_mstate->__pyx_n_u_binding, __pyx_mstate->__pyx_n_u_reactive_obj, __pyx_mstate->__pyx_n_u_callback};
     __pyx_mstate_global->__pyx_codeobj_tab[20] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_init, __pyx_mstate->__pyx_kp_b_iso88591_A_Ja_G1_c_1_K_6fA_xwa_7_9Jd_7_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[20])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 396};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 422};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_attr_name_2, __pyx_mstate->__pyx_n_u_new_value, __pyx_mstate->__pyx_n_u_convertPath2Url};
     __pyx_mstate_global->__pyx_codeobj_tab[21] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_on_state_changed, __pyx_mstate->__pyx_kp_b_iso88591_A_7_6_D_7_4q_RYYZ_1F_Q_z_A_m1_O1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[21])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 412};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 438};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name};
     __pyx_mstate_global->__pyx_codeobj_tab[22] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_getattr, __pyx_mstate->__pyx_kp_b_iso88591_A_4_1_5_aq_t4q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[22])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 421};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 447};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[23] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_id, __pyx_mstate->__pyx_kp_b_iso88591_A_t4q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[23])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 425};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 451};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[24] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_tag, __pyx_mstate->__pyx_kp_b_iso88591_A_t4q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[24])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 432};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 458};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_update_cm};
     __pyx_mstate_global->__pyx_codeobj_tab[25] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_update_cm, __pyx_mstate->__pyx_kp_b_iso88591_A_l_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[25])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 436};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 462};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_update_cm, __pyx_mstate->__pyx_n_u_x};
     __pyx_mstate_global->__pyx_codeobj_tab[26] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_update, __pyx_mstate->__pyx_kp_b_iso88591_A_l_E_AZq_5_aq_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[26])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 442};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 468};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_prop_name, __pyx_mstate->__pyx_n_u_default, __pyx_mstate->__pyx_n_u_c};
     __pyx_mstate_global->__pyx_codeobj_tab[27] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_get, __pyx_mstate->__pyx_kp_b_iso88591_Q_D_AQ_S_1AQ_S_j_1AQ_1AZq_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[27])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 9, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 451};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 9, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 477};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_prop_name, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_old_binding, __pyx_mstate->__pyx_n_u_old_reactive, __pyx_mstate->__pyx_n_u_reactive_obj, __pyx_mstate->__pyx_n_u_callback, __pyx_mstate->__pyx_n_u_update_cm, __pyx_mstate->__pyx_n_u_c};
     __pyx_mstate_global->__pyx_codeobj_tab[28] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_set, __pyx_mstate->__pyx_kp_b_iso88591_A_7_7_t_c_AT_z_D_1_T9I_d_2_1_7_g, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[28])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 482};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 508};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[29] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_visible, __pyx_mstate->__pyx_kp_b_iso88591_A_t4q_Qa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[29])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 486};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 512};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_update_cm};
     __pyx_mstate_global->__pyx_codeobj_tab[30] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_component_py, __pyx_mstate->__pyx_n_u_visible, __pyx_mstate->__pyx_kp_b_iso88591_A_l_D_1Ja_A_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[30])) goto bad;
   }

@@ -2730,7 +2730,7 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_kp_b_iso88591_a __pyx_string_tab[111]
 #define __pyx_kp_b_iso88591_q_4wawhc_fCq_1E_5_Ql_gQa_a_1 __pyx_string_tab[112]
 #define __pyx_kp_b_iso88591_q_4wawhc_fCq_Ql_gQa_a_1 __pyx_string_tab[113]
-#define __pyx_kp_b_iso88591_t5_4vS_1_q_xq_xxt81_q_3axy_1_4r __pyx_string_tab[114]
+#define __pyx_kp_b_iso88591_t5_4vS_1_q_xq_xxt81_q_3axy_1_U __pyx_string_tab[114]
 #define __pyx_kp_b_iso88591_wawhd_q_9CuA_5_Qa_S_Q_5_Qa_5_1 __pyx_string_tab[115]
 /* #### Code section: module_state_clear ### */
 #if CYTHON_USE_MODULE_STATE
@@ -5073,53 +5073,106 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
  *         else:
  *             #
  *             clean_path = htmlpath.path  #             # <<<<<<<<<<<<<<
- * 
- *         #
+ *             #  '#' / '?'
+ *             # "xxx #tag.mp4"urlparse  fragment / query
 */
     /*else*/ {
       __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_htmlpath, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 153, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __pyx_v_clean_path = __pyx_t_1;
       __pyx_t_1 = 0;
+
+      /* "simplestart/ss_core/utils.py":158
+ *             # /media/  404
+ *             #
+ *             if clean_path != path and os.path.exists(path):             # <<<<<<<<<<<<<<
+ *                 clean_path = path
+ * 
+*/
+      __pyx_t_1 = PyObject_RichCompare(__pyx_v_clean_path, __pyx_v_path, Py_NE); __Pyx_XGOTREF(__pyx_t_1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 158, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 158, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__pyx_t_3) {
+      } else {
+        __pyx_t_5 = __pyx_t_3;
+        goto __pyx_L11_bool_binop_done;
+      }
+      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 158, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_6);
+      __pyx_t_8 = __pyx_t_6;
+      __Pyx_INCREF(__pyx_t_8);
+      __pyx_t_7 = 0;
+      {
+        PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_path};
+        __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_exists, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+        __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 158, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+      }
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 158, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      __pyx_t_5 = __pyx_t_3;
+      __pyx_L11_bool_binop_done:;
+      if (__pyx_t_5) {
+
+        /* "simplestart/ss_core/utils.py":159
+ *             #
+ *             if clean_path != path and os.path.exists(path):
+ *                 clean_path = path             # <<<<<<<<<<<<<<
+ * 
+ *         #
+*/
+        __Pyx_INCREF(__pyx_v_path);
+        __Pyx_DECREF_SET(__pyx_v_clean_path, __pyx_v_path);
+
+        /* "simplestart/ss_core/utils.py":158
+ *             # /media/  404
+ *             #
+ *             if clean_path != path and os.path.exists(path):             # <<<<<<<<<<<<<<
+ *                 clean_path = path
+ * 
+*/
+      }
     }
     __pyx_L9:;
 
-    /* "simplestart/ss_core/utils.py":156
+    /* "simplestart/ss_core/utils.py":162
  * 
  *         #
  *         if not os.path.isabs(clean_path):             # <<<<<<<<<<<<<<
  *             #
  *             possible_paths = [
 */
-    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 156, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_8 = __pyx_t_6;
-    __Pyx_INCREF(__pyx_t_8);
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 162, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_8);
+    __pyx_t_6 = __pyx_t_8;
+    __Pyx_INCREF(__pyx_t_6);
     __pyx_t_7 = 0;
     {
-      PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_clean_path};
+      PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_v_clean_path};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_isabs, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-      __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-      __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 156, __pyx_L1_error)
+      __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+      __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 162, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
-    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 156, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 162, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __pyx_t_3 = (!__pyx_t_5);
     if (__pyx_t_3) {
 
-      /* "simplestart/ss_core/utils.py":160
+      /* "simplestart/ss_core/utils.py":166
  *             possible_paths = [
  *                 clean_path,
  *                 os.path.join(os.getcwd(), clean_path),             # <<<<<<<<<<<<<<
  *                 os.path.join(os.getcwd(), 'ss_help_demo', clean_path),
  *                 os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', clean_path),
 */
-      __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 160, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_8);
-      __pyx_t_6 = __pyx_t_8;
-      __Pyx_INCREF(__pyx_t_6);
+      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 166, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_6);
+      __pyx_t_8 = __pyx_t_6;
+      __Pyx_INCREF(__pyx_t_8);
       __pyx_t_11 = __pyx_v_os;
       __Pyx_INCREF(__pyx_t_11);
       __pyx_t_7 = 0;
@@ -5127,30 +5180,30 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
         PyObject *__pyx_callargs[2] = {__pyx_t_11, NULL};
         __pyx_t_10 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getcwd, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
-        if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 160, __pyx_L1_error)
+        if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 166, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_10);
       }
       __pyx_t_7 = 0;
       {
-        PyObject *__pyx_callargs[3] = {__pyx_t_6, __pyx_t_10, __pyx_v_clean_path};
+        PyObject *__pyx_callargs[3] = {__pyx_t_8, __pyx_t_10, __pyx_v_clean_path};
         __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_join, __pyx_callargs+__pyx_t_7, (3-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-        __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+        __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 160, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 166, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
       }
 
-      /* "simplestart/ss_core/utils.py":161
+      /* "simplestart/ss_core/utils.py":167
  *                 clean_path,
  *                 os.path.join(os.getcwd(), clean_path),
  *                 os.path.join(os.getcwd(), 'ss_help_demo', clean_path),             # <<<<<<<<<<<<<<
  *                 os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', clean_path),
  *             ]
 */
-      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 161, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_6);
-      __pyx_t_10 = __pyx_t_6;
+      __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 167, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_8);
+      __pyx_t_10 = __pyx_t_8;
       __Pyx_INCREF(__pyx_t_10);
       __pyx_t_12 = __pyx_v_os;
       __Pyx_INCREF(__pyx_t_12);
@@ -5159,40 +5212,40 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
         PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
         __pyx_t_11 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getcwd, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-        if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 161, __pyx_L1_error)
+        if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 167, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
       }
       __pyx_t_7 = 0;
       {
         PyObject *__pyx_callargs[4] = {__pyx_t_10, __pyx_t_11, __pyx_mstate_global->__pyx_n_u_ss_help_demo, __pyx_v_clean_path};
-        __pyx_t_8 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_join, __pyx_callargs+__pyx_t_7, (4-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+        __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_join, __pyx_callargs+__pyx_t_7, (4-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 161, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_8);
+        __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 167, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
       }
 
-      /* "simplestart/ss_core/utils.py":162
+      /* "simplestart/ss_core/utils.py":168
  *                 os.path.join(os.getcwd(), clean_path),
  *                 os.path.join(os.getcwd(), 'ss_help_demo', clean_path),
  *                 os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', clean_path),             # <<<<<<<<<<<<<<
  *             ]
  * 
 */
-      __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 162, __pyx_L1_error)
+      __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 168, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       __pyx_t_11 = __pyx_t_10;
       __Pyx_INCREF(__pyx_t_11);
-      __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 162, __pyx_L1_error)
+      __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 168, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_14);
       __pyx_t_13 = __pyx_t_14;
       __Pyx_INCREF(__pyx_t_13);
-      __pyx_t_17 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 162, __pyx_L1_error)
+      __pyx_t_17 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 168, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_17);
       __pyx_t_16 = __pyx_t_17;
       __Pyx_INCREF(__pyx_t_16);
-      __Pyx_GetModuleGlobalName(__pyx_t_18, __pyx_mstate_global->__pyx_n_u_file); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 162, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_18, __pyx_mstate_global->__pyx_n_u_file); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 168, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_18);
       __pyx_t_7 = 0;
       {
@@ -5201,7 +5254,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
         __Pyx_XDECREF(__pyx_t_16); __pyx_t_16 = 0;
         __Pyx_DECREF(__pyx_t_18); __pyx_t_18 = 0;
         __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
-        if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 162, __pyx_L1_error)
+        if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 168, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_15);
       }
       __pyx_t_7 = 0;
@@ -5211,45 +5264,45 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
         __Pyx_XDECREF(__pyx_t_13); __pyx_t_13 = 0;
         __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
         __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 162, __pyx_L1_error)
+        if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 168, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_12);
       }
       __pyx_t_7 = 0;
       {
         PyObject *__pyx_callargs[5] = {__pyx_t_11, __pyx_t_12, __pyx_mstate_global->__pyx_kp_u__3, __pyx_mstate_global->__pyx_kp_u__3, __pyx_v_clean_path};
-        __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_join, __pyx_callargs+__pyx_t_7, (5-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+        __pyx_t_8 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_join, __pyx_callargs+__pyx_t_7, (5-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
         __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 162, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_6);
+        if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 168, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_8);
       }
 
-      /* "simplestart/ss_core/utils.py":158
+      /* "simplestart/ss_core/utils.py":164
  *         if not os.path.isabs(clean_path):
  *             #
  *             possible_paths = [             # <<<<<<<<<<<<<<
  *                 clean_path,
  *                 os.path.join(os.getcwd(), clean_path),
 */
-      __pyx_t_10 = PyList_New(4); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 158, __pyx_L1_error)
+      __pyx_t_10 = PyList_New(4); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 164, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_INCREF(__pyx_v_clean_path);
       __Pyx_GIVEREF(__pyx_v_clean_path);
-      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 0, __pyx_v_clean_path) != (0)) __PYX_ERR(0, 158, __pyx_L1_error);
+      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 0, __pyx_v_clean_path) != (0)) __PYX_ERR(0, 164, __pyx_L1_error);
       __Pyx_GIVEREF(__pyx_t_1);
-      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 1, __pyx_t_1) != (0)) __PYX_ERR(0, 158, __pyx_L1_error);
-      __Pyx_GIVEREF(__pyx_t_8);
-      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 2, __pyx_t_8) != (0)) __PYX_ERR(0, 158, __pyx_L1_error);
+      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 1, __pyx_t_1) != (0)) __PYX_ERR(0, 164, __pyx_L1_error);
       __Pyx_GIVEREF(__pyx_t_6);
-      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 3, __pyx_t_6) != (0)) __PYX_ERR(0, 158, __pyx_L1_error);
+      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 2, __pyx_t_6) != (0)) __PYX_ERR(0, 164, __pyx_L1_error);
+      __Pyx_GIVEREF(__pyx_t_8);
+      if (__Pyx_PyList_SET_ITEM(__pyx_t_10, 3, __pyx_t_8) != (0)) __PYX_ERR(0, 164, __pyx_L1_error);
       __pyx_t_1 = 0;
-      __pyx_t_8 = 0;
       __pyx_t_6 = 0;
+      __pyx_t_8 = 0;
       __pyx_v_possible_paths = ((PyObject*)__pyx_t_10);
       __pyx_t_10 = 0;
 
-      /* "simplestart/ss_core/utils.py":165
+      /* "simplestart/ss_core/utils.py":171
  *             ]
  * 
  *             for try_path in possible_paths:             # <<<<<<<<<<<<<<
@@ -5262,65 +5315,65 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_10);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 165, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 171, __pyx_L1_error)
           #endif
           if (__pyx_t_9 >= __pyx_temp) break;
         }
-        __pyx_t_6 = __Pyx_PyList_GetItemRefFast(__pyx_t_10, __pyx_t_9, __Pyx_ReferenceSharing_OwnStrongReference);
+        __pyx_t_8 = __Pyx_PyList_GetItemRefFast(__pyx_t_10, __pyx_t_9, __Pyx_ReferenceSharing_OwnStrongReference);
         ++__pyx_t_9;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 165, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_6);
-        __Pyx_XDECREF_SET(__pyx_v_try_path, __pyx_t_6);
-        __pyx_t_6 = 0;
+        if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 171, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_8);
+        __Pyx_XDECREF_SET(__pyx_v_try_path, __pyx_t_8);
+        __pyx_t_8 = 0;
 
-        /* "simplestart/ss_core/utils.py":166
+        /* "simplestart/ss_core/utils.py":172
  * 
  *             for try_path in possible_paths:
  *                 try_path = os.path.normpath(try_path)             # <<<<<<<<<<<<<<
  *                 if os.path.exists(try_path):
  *                     clean_path = try_path
 */
-        __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 166, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 172, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
-        __pyx_t_8 = __pyx_t_1;
-        __Pyx_INCREF(__pyx_t_8);
+        __pyx_t_6 = __pyx_t_1;
+        __Pyx_INCREF(__pyx_t_6);
         __pyx_t_7 = 0;
         {
-          PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_try_path};
-          __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_normpath, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-          __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
+          PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_v_try_path};
+          __pyx_t_8 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_normpath, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+          __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-          if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 166, __pyx_L1_error)
-          __Pyx_GOTREF(__pyx_t_6);
+          if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 172, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_8);
         }
-        __Pyx_DECREF_SET(__pyx_v_try_path, __pyx_t_6);
-        __pyx_t_6 = 0;
+        __Pyx_DECREF_SET(__pyx_v_try_path, __pyx_t_8);
+        __pyx_t_8 = 0;
 
-        /* "simplestart/ss_core/utils.py":167
+        /* "simplestart/ss_core/utils.py":173
  *             for try_path in possible_paths:
  *                 try_path = os.path.normpath(try_path)
  *                 if os.path.exists(try_path):             # <<<<<<<<<<<<<<
  *                     clean_path = try_path
  *                     break
 */
-        __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 167, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_8);
-        __pyx_t_1 = __pyx_t_8;
+        __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 173, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_1 = __pyx_t_6;
         __Pyx_INCREF(__pyx_t_1);
         __pyx_t_7 = 0;
         {
           PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_try_path};
-          __pyx_t_6 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_exists, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+          __pyx_t_8 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_exists, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-          __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-          if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 167, __pyx_L1_error)
-          __Pyx_GOTREF(__pyx_t_6);
+          __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+          if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 173, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_8);
         }
-        __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_6); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 167, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+        __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_8); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 173, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
         if (__pyx_t_3) {
 
-          /* "simplestart/ss_core/utils.py":168
+          /* "simplestart/ss_core/utils.py":174
  *                 try_path = os.path.normpath(try_path)
  *                 if os.path.exists(try_path):
  *                     clean_path = try_path             # <<<<<<<<<<<<<<
@@ -5330,16 +5383,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
           __Pyx_INCREF(__pyx_v_try_path);
           __Pyx_DECREF_SET(__pyx_v_clean_path, __pyx_v_try_path);
 
-          /* "simplestart/ss_core/utils.py":169
+          /* "simplestart/ss_core/utils.py":175
  *                 if os.path.exists(try_path):
  *                     clean_path = try_path
  *                     break             # <<<<<<<<<<<<<<
  *             else:
  *                 #
 */
-          goto __pyx_L12_break;
+          goto __pyx_L15_break;
 
-          /* "simplestart/ss_core/utils.py":167
+          /* "simplestart/ss_core/utils.py":173
  *             for try_path in possible_paths:
  *                 try_path = os.path.normpath(try_path)
  *                 if os.path.exists(try_path):             # <<<<<<<<<<<<<<
@@ -5348,7 +5401,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
 */
         }
 
-        /* "simplestart/ss_core/utils.py":165
+        /* "simplestart/ss_core/utils.py":171
  *             ]
  * 
  *             for try_path in possible_paths:             # <<<<<<<<<<<<<<
@@ -5357,25 +5410,25 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
 */
       }
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-      goto __pyx_L14_for_else;
-      __pyx_L12_break:;
+      goto __pyx_L17_for_else;
+      __pyx_L15_break:;
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-      goto __pyx_L15_for_end;
+      goto __pyx_L18_for_end;
       /*else*/ {
-        __pyx_L14_for_else:;
+        __pyx_L17_for_else:;
 
-        /* "simplestart/ss_core/utils.py":172
+        /* "simplestart/ss_core/utils.py":178
  *             else:
  *                 #
  *                 clean_path = os.path.normpath(os.path.join(os.getcwd(), clean_path))             # <<<<<<<<<<<<<<
  * 
  *         #  file_key_map  /media/{file_key}
 */
-        __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 172, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_8);
-        __pyx_t_6 = __pyx_t_8;
-        __Pyx_INCREF(__pyx_t_6);
-        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 172, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 178, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
+        __pyx_t_8 = __pyx_t_6;
+        __Pyx_INCREF(__pyx_t_8);
+        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_os, __pyx_mstate_global->__pyx_n_u_path); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 178, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
         __pyx_t_12 = __pyx_t_11;
         __Pyx_INCREF(__pyx_t_12);
@@ -5386,7 +5439,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
           PyObject *__pyx_callargs[2] = {__pyx_t_15, NULL};
           __pyx_t_14 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_getcwd, __pyx_callargs+__pyx_t_7, (1-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
-          if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 172, __pyx_L1_error)
+          if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 178, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_14);
         }
         __pyx_t_7 = 0;
@@ -5396,25 +5449,25 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
           __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
           __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 172, __pyx_L1_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 178, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_1);
         }
         __pyx_t_7 = 0;
         {
-          PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_t_1};
+          PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_t_1};
           __pyx_t_10 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_normpath, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-          __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+          __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-          __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 172, __pyx_L1_error)
+          __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 178, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_10);
         }
         __Pyx_DECREF_SET(__pyx_v_clean_path, __pyx_t_10);
         __pyx_t_10 = 0;
       }
-      __pyx_L15_for_end:;
+      __pyx_L18_for_end:;
 
-      /* "simplestart/ss_core/utils.py":156
+      /* "simplestart/ss_core/utils.py":162
  * 
  *         #
  *         if not os.path.isabs(clean_path):             # <<<<<<<<<<<<<<
@@ -5423,7 +5476,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
 */
     }
 
-    /* "simplestart/ss_core/utils.py":175
+    /* "simplestart/ss_core/utils.py":181
  * 
  *         #  file_key_map  /media/{file_key}
  *         from .file_map import file_key_map             # <<<<<<<<<<<<<<
@@ -5432,48 +5485,48 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
 */
     {
       PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_file_key_map};
-      __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_file_map, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_file_map, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 175, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_Import(__pyx_mstate_global->__pyx_n_u_file_map, __pyx_imported_names, 1, __pyx_mstate_global->__pyx_kp_u_simplestart_ss_core_file_map, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 181, __pyx_L1_error)
     }
     __pyx_t_10 = __pyx_t_2;
     __Pyx_GOTREF(__pyx_t_10);
     {
       PyObject* const __pyx_imported_names[] = {__pyx_mstate_global->__pyx_n_u_file_key_map};
       __pyx_t_9 = 0; {
-        __pyx_t_8 = __Pyx_ImportFrom(__pyx_t_10, __pyx_imported_names[__pyx_t_9]); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 175, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_8);
+        __pyx_t_6 = __Pyx_ImportFrom(__pyx_t_10, __pyx_imported_names[__pyx_t_9]); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 181, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_6);
         switch (__pyx_t_9) {
           case 0:
-          __Pyx_INCREF(__pyx_t_8);
-          __pyx_v_file_key_map = __pyx_t_8;
+          __Pyx_INCREF(__pyx_t_6);
+          __pyx_v_file_key_map = __pyx_t_6;
           break;
           default:;
         }
-        __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
+        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       }
     }
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-    /* "simplestart/ss_core/utils.py":176
+    /* "simplestart/ss_core/utils.py":182
  *         #  file_key_map  /media/{file_key}
  *         from .file_map import file_key_map
  *         file_key = file_key_map.add(clean_path)             # <<<<<<<<<<<<<<
  *         ##myprint(f"[convertTxt2Url] path: {path} -> clean_path: {clean_path} -> file_key: {file_key}")
  *         return "/media/" + file_key
 */
-    __pyx_t_8 = __pyx_v_file_key_map;
-    __Pyx_INCREF(__pyx_t_8);
+    __pyx_t_6 = __pyx_v_file_key_map;
+    __Pyx_INCREF(__pyx_t_6);
     __pyx_t_7 = 0;
     {
-      PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_clean_path};
+      PyObject *__pyx_callargs[2] = {__pyx_t_6, __pyx_v_clean_path};
       __pyx_t_10 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_add, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-      __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 176, __pyx_L1_error)
+      __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
+      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 182, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
     }
     __pyx_v_file_key = __pyx_t_10;
     __pyx_t_10 = 0;
 
-    /* "simplestart/ss_core/utils.py":178
+    /* "simplestart/ss_core/utils.py":184
  *         file_key = file_key_map.add(clean_path)
  *         ##myprint(f"[convertTxt2Url] path: {path} -> clean_path: {clean_path} -> file_key: {file_key}")
  *         return "/media/" + file_key             # <<<<<<<<<<<<<<
@@ -5481,7 +5534,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
  * 
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_10 = PyNumber_Add(__pyx_mstate_global->__pyx_kp_u_media, __pyx_v_file_key); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 178, __pyx_L1_error)
+    __pyx_t_10 = PyNumber_Add(__pyx_mstate_global->__pyx_kp_u_media, __pyx_v_file_key); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 184, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __pyx_r = __pyx_t_10;
     __pyx_t_10 = 0;
@@ -5525,7 +5578,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_9convertPath2Url(CYTHON_
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/utils.py":181
+/* "simplestart/ss_core/utils.py":187
  * 
  * 
  * def handle_event_data(event, event_data):             # <<<<<<<<<<<<<<
@@ -5574,39 +5627,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,&__pyx_mstate_global->__pyx_n_u_event_data,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 181, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 187, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 181, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 187, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 181, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 187, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "handle_event_data", 0) < (0)) __PYX_ERR(0, 181, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "handle_event_data", 0) < (0)) __PYX_ERR(0, 187, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("handle_event_data", 1, 2, 2, i); __PYX_ERR(0, 181, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("handle_event_data", 1, 2, 2, i); __PYX_ERR(0, 187, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 181, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 187, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 181, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 187, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
     __pyx_v_event_data = values[1];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("handle_event_data", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 181, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("handle_event_data", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 187, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5642,31 +5695,31 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("handle_event_data", 0);
 
-  /* "simplestart/ss_core/utils.py":189
+  /* "simplestart/ss_core/utils.py":195
  *         event_data:
  *     """
  *     if event_data:             # <<<<<<<<<<<<<<
  *         # event.data
  *         if not hasattr(event, 'data') or event.data is None:
 */
-  __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_v_event_data); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 189, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_v_event_data); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 195, __pyx_L1_error)
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/utils.py":191
+    /* "simplestart/ss_core/utils.py":197
  *     if event_data:
  *         # event.data
  *         if not hasattr(event, 'data') or event.data is None:             # <<<<<<<<<<<<<<
  *             event.data = {}
  *         # eventDataevent.data
 */
-    __pyx_t_2 = __Pyx_HasAttr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 191, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_HasAttr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 197, __pyx_L1_error)
     __pyx_t_3 = (!__pyx_t_2);
     if (!__pyx_t_3) {
     } else {
       __pyx_t_1 = __pyx_t_3;
       goto __pyx_L5_bool_binop_done;
     }
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 191, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 197, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __pyx_t_3 = (__pyx_t_4 == Py_None);
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
@@ -5674,19 +5727,19 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
     __pyx_L5_bool_binop_done:;
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/utils.py":192
+      /* "simplestart/ss_core/utils.py":198
  *         # event.data
  *         if not hasattr(event, 'data') or event.data is None:
  *             event.data = {}             # <<<<<<<<<<<<<<
  *         # eventDataevent.data
  *         if isinstance(event_data, dict):
 */
-      __pyx_t_4 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 192, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 198, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      if (__Pyx_PyObject_SetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data, __pyx_t_4) < (0)) __PYX_ERR(0, 192, __pyx_L1_error)
+      if (__Pyx_PyObject_SetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data, __pyx_t_4) < (0)) __PYX_ERR(0, 198, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "simplestart/ss_core/utils.py":191
+      /* "simplestart/ss_core/utils.py":197
  *     if event_data:
  *         # event.data
  *         if not hasattr(event, 'data') or event.data is None:             # <<<<<<<<<<<<<<
@@ -5695,7 +5748,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
 */
     }
 
-    /* "simplestart/ss_core/utils.py":194
+    /* "simplestart/ss_core/utils.py":200
  *             event.data = {}
  *         # eventDataevent.data
  *         if isinstance(event_data, dict):             # <<<<<<<<<<<<<<
@@ -5705,14 +5758,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
     __pyx_t_1 = PyDict_Check(__pyx_v_event_data); 
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/utils.py":195
+      /* "simplestart/ss_core/utils.py":201
  *         # eventDataevent.data
  *         if isinstance(event_data, dict):
  *             event.data.update(event_data)             # <<<<<<<<<<<<<<
  *         else:
  *             # event_datavalue
 */
-      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 195, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 201, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __pyx_t_5 = __pyx_t_6;
       __Pyx_INCREF(__pyx_t_5);
@@ -5722,12 +5775,12 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
         __pyx_t_4 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_update, __pyx_callargs+__pyx_t_7, (2-__pyx_t_7) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 195, __pyx_L1_error)
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 201, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
       }
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "simplestart/ss_core/utils.py":194
+      /* "simplestart/ss_core/utils.py":200
  *             event.data = {}
  *         # eventDataevent.data
  *         if isinstance(event_data, dict):             # <<<<<<<<<<<<<<
@@ -5737,7 +5790,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
       goto __pyx_L7;
     }
 
-    /* "simplestart/ss_core/utils.py":198
+    /* "simplestart/ss_core/utils.py":204
  *         else:
  *             # event_datavalue
  *             event.data['value'] = event_data             # <<<<<<<<<<<<<<
@@ -5745,14 +5798,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
  * 
 */
     /*else*/ {
-      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 198, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 204, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_value, __pyx_v_event_data) < 0))) __PYX_ERR(0, 198, __pyx_L1_error)
+      if (unlikely((PyObject_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_value, __pyx_v_event_data) < 0))) __PYX_ERR(0, 204, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     }
     __pyx_L7:;
 
-    /* "simplestart/ss_core/utils.py":189
+    /* "simplestart/ss_core/utils.py":195
  *         event_data:
  *     """
  *     if event_data:             # <<<<<<<<<<<<<<
@@ -5761,7 +5814,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
 */
   }
 
-  /* "simplestart/ss_core/utils.py":199
+  /* "simplestart/ss_core/utils.py":205
  *             # event_datavalue
  *             event.data['value'] = event_data
  *     return event             # <<<<<<<<<<<<<<
@@ -5773,7 +5826,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
   __pyx_r = __pyx_v_event;
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/utils.py":181
+  /* "simplestart/ss_core/utils.py":187
  * 
  * 
  * def handle_event_data(event, event_data):             # <<<<<<<<<<<<<<
@@ -5794,7 +5847,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_11handle_event_data(CYTH
   return __pyx_r;
 }
 
-/* "simplestart/ss_core/utils.py":202
+/* "simplestart/ss_core/utils.py":208
  * 
  * 
  * def get_event_action(event):             # <<<<<<<<<<<<<<
@@ -5842,32 +5895,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 202, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 208, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 202, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 208, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_event_action", 0) < (0)) __PYX_ERR(0, 202, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_event_action", 0) < (0)) __PYX_ERR(0, 208, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_event_action", 1, 1, 1, i); __PYX_ERR(0, 202, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_event_action", 1, 1, 1, i); __PYX_ERR(0, 208, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 202, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 208, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("get_event_action", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 202, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("get_event_action", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 208, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5900,41 +5953,41 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("get_event_action", 0);
 
-  /* "simplestart/ss_core/utils.py":212
+  /* "simplestart/ss_core/utils.py":218
  * 
  *     """
  *     if hasattr(event, 'data') and event.data:             # <<<<<<<<<<<<<<
  *         # data.action
  *         if 'action' in event.data:
 */
-  __pyx_t_2 = __Pyx_HasAttr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 212, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_HasAttr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(__pyx_t_2 == ((int)-1))) __PYX_ERR(0, 218, __pyx_L1_error)
   if (__pyx_t_2) {
   } else {
     __pyx_t_1 = __pyx_t_2;
     goto __pyx_L4_bool_binop_done;
   }
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 212, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 218, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 212, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_t_3); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 218, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_t_1 = __pyx_t_2;
   __pyx_L4_bool_binop_done:;
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_core/utils.py":214
+    /* "simplestart/ss_core/utils.py":220
  *     if hasattr(event, 'data') and event.data:
  *         # data.action
  *         if 'action' in event.data:             # <<<<<<<<<<<<<<
  *             return event.data['action']
  *         # data.value
 */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 214, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 220, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_action, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 214, __pyx_L1_error)
+    __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_action, __pyx_t_3, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 220, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/utils.py":215
+      /* "simplestart/ss_core/utils.py":221
  *         # data.action
  *         if 'action' in event.data:
  *             return event.data['action']             # <<<<<<<<<<<<<<
@@ -5942,16 +5995,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
  *         elif 'value' in event.data:
 */
       __Pyx_XDECREF(__pyx_r);
-      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 215, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 221, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_action); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 215, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_action); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 221, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       __pyx_r = __pyx_t_4;
       __pyx_t_4 = 0;
       goto __pyx_L0;
 
-      /* "simplestart/ss_core/utils.py":214
+      /* "simplestart/ss_core/utils.py":220
  *     if hasattr(event, 'data') and event.data:
  *         # data.action
  *         if 'action' in event.data:             # <<<<<<<<<<<<<<
@@ -5960,20 +6013,20 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
 */
     }
 
-    /* "simplestart/ss_core/utils.py":217
+    /* "simplestart/ss_core/utils.py":223
  *             return event.data['action']
  *         # data.value
  *         elif 'value' in event.data:             # <<<<<<<<<<<<<<
  *             return event.data['value']
  *         # data
 */
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 217, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 223, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_value, __pyx_t_4, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 217, __pyx_L1_error)
+    __pyx_t_1 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_n_u_value, __pyx_t_4, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 223, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_core/utils.py":218
+      /* "simplestart/ss_core/utils.py":224
  *         # data.value
  *         elif 'value' in event.data:
  *             return event.data['value']             # <<<<<<<<<<<<<<
@@ -5981,16 +6034,16 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
  *         else:
 */
       __Pyx_XDECREF(__pyx_r);
-      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 218, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 224, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 218, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_Dict_GetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 224, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
       __pyx_r = __pyx_t_3;
       __pyx_t_3 = 0;
       goto __pyx_L0;
 
-      /* "simplestart/ss_core/utils.py":217
+      /* "simplestart/ss_core/utils.py":223
  *             return event.data['action']
  *         # data.value
  *         elif 'value' in event.data:             # <<<<<<<<<<<<<<
@@ -5999,7 +6052,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
 */
     }
 
-    /* "simplestart/ss_core/utils.py":221
+    /* "simplestart/ss_core/utils.py":227
  *         # data
  *         else:
  *             return event.data             # <<<<<<<<<<<<<<
@@ -6007,14 +6060,14 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
 */
     /*else*/ {
       __Pyx_XDECREF(__pyx_r);
-      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 221, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 227, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __pyx_r = __pyx_t_3;
       __pyx_t_3 = 0;
       goto __pyx_L0;
     }
 
-    /* "simplestart/ss_core/utils.py":212
+    /* "simplestart/ss_core/utils.py":218
  * 
  *     """
  *     if hasattr(event, 'data') and event.data:             # <<<<<<<<<<<<<<
@@ -6023,7 +6076,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
 */
   }
 
-  /* "simplestart/ss_core/utils.py":222
+  /* "simplestart/ss_core/utils.py":228
  *         else:
  *             return event.data
  *     return None             # <<<<<<<<<<<<<<
@@ -6032,7 +6085,7 @@ static PyObject *__pyx_pf_11simplestart_7ss_core_5utils_13get_event_action(CYTHO
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
 
-  /* "simplestart/ss_core/utils.py":202
+  /* "simplestart/ss_core/utils.py":208
  * 
  * 
  * def get_event_action(event):             # <<<<<<<<<<<<<<
@@ -6846,34 +6899,34 @@ __Pyx_RefNannySetupContext("PyInit_utils", 0);
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_convertPath2Url, __pyx_t_2) < (0)) __PYX_ERR(0, 112, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/utils.py":181
+  /* "simplestart/ss_core/utils.py":187
  * 
  * 
  * def handle_event_data(event, event_data):             # <<<<<<<<<<<<<<
  *     """
  *      eventData
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_5utils_12handle_event_data, 0, __pyx_mstate_global->__pyx_n_u_handle_event_data, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_utils, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 181, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_5utils_12handle_event_data, 0, __pyx_mstate_global->__pyx_n_u_handle_event_data, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_utils, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 187, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_handle_event_data, __pyx_t_2) < (0)) __PYX_ERR(0, 181, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_handle_event_data, __pyx_t_2) < (0)) __PYX_ERR(0, 187, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_core/utils.py":202
+  /* "simplestart/ss_core/utils.py":208
  * 
  * 
  * def get_event_action(event):             # <<<<<<<<<<<<<<
  *     """
  * 
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_5utils_14get_event_action, 0, __pyx_mstate_global->__pyx_n_u_get_event_action, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_utils, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 202, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_7ss_core_5utils_14get_event_action, 0, __pyx_mstate_global->__pyx_n_u_get_event_action, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_core_utils, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 208, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_get_event_action, __pyx_t_2) < (0)) __PYX_ERR(0, 202, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_get_event_action, __pyx_t_2) < (0)) __PYX_ERR(0, 208, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
   /* "simplestart/ss_core/utils.py":1
@@ -6952,25 +7005,25 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 9; } index[] = {{1},{50},{36},{51},{0},{2},{1},{7},{6},{2},{9},{7},{28},{24},{28},{23},{20},{5},{7},{6},{3},{7},{18},{9},{20},{38},{6},{10},{18},{5},{10},{15},{4},{7},{7},{5},{1},{5},{10},{6},{8},{8},{12},{8},{4},{8},{3},{16},{10},{6},{17},{8},{4},{5},{13},{5},{5},{4},{4},{8},{8},{4},{13},{10},{9},{7},{8},{4},{8},{13},{2},{4},{3},{14},{5},{10},{12},{6},{4},{19},{9},{12},{9},{14},{15},{12},{10},{25},{12},{32},{25},{6},{13},{12},{15},{5},{9},{8},{5},{8},{4},{6},{7},{12},{8},{5},{6},{1},{4},{70},{64},{2},{106},{79},{289},{77}};
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (1247 bytes) */
-const char* const cstring = "BZh91AY&SY\333\234\367\210\000\000\203\177\377\377\377\377\373k\375\276\365\256a{\214\277\377\377\370je\342\311FB\375\326\300@@@G`\300\000P\004\026\233\014)%S\006\204\241H\232\232\003\302mA\352OQ\352\014\231\244h=A\221\2654\036\223F\232a\246\240\304\323L\214\231\032zM\244i\231\023\324\323F\232m\rA(\211\246&\246\001T\375\252~\211\245?S(\330\240\302\001\223@\000\000\000\r\000h\000d4\000\r\031\007\250\032i\032&\204\247\251\351\243\"m4\203 \320\000\000\000\006\200\000\006\200\003#j\000\000\000\000A\2014\302i\211\211\243&\000\230\002h0\023L\000\023&\000\000F\010\304\304`\023C\020\311\243\020`M0\232bbh\311\200&\000\232\014\004\323\000\004\311\200\000\021\20211\030\004\320\3042h\312\260\264\213\024%\272\300\251O\257\352\371\325U\234\376X\237I\363)\320\350\"\330$R\037\362!\234\316\260H\224 \020A/\002(\036\340\311\225DW\224H\020oE\027\301\230\243\021\321\036iJ\032\322\205\242b\002?b\010\213<\212\322\3531k\024Y\311L\215X\020\221!\343hB\203\0320\314\3432\327\021\211\321\252\256\227Gm\356\036\205\264X\274\372\312E\031s\032\202\215\006\003\211\005\364\210\264\245\373{\222\275\360\214e\210g#dz\334sL\215X\313\022\0330\253\224\353\225\265@\342\224\202\207\237\031\033\216\325q\034\255P\354I\001=\n\246\244\3142p\231\236z\225\310\353L \004\224*1\001\326\021\356\267\212\347O\215Wo\341\255\020i\271V\352\355\346\377\2603\027\256\014IR\024D[\035\236\364\2020\356\266F\033\345 \"\244\205\025\024\030\222\351\021\002h\204\036\247 D(\202\205&\030\356\013\"c*\267\351\205(\316&@hK\201\3712\270)\027A\200T\242i*\\0\034\212\033\326\"{\256D\230\333,\355w\215\200\332C\032\303'\326)\245\333\250p\256\035t\331,\306\246L\202\232\263\346\2051`\233Y\240a\270>\221\r\223-\024\006Q\"\335\230\267\327\241\312\\;\032IkAu\256I\006*\241\214\316\006\374I\301\316\330\n\317\203\001\264d6\351\353T\r\240\235Q\203*(QP\236(\221\251\317QWB\r1{\232\2705i\263\334\250\322\014\220\264g\265\025v\r\260\370\320\202w\030[\240L\036.\313X\n\022k\252]\034\261\014.\345\350\333B\t2$\251\307ZFqr\331yBZN\014\246\335\334\315\316\376\024J""\314U&\021\342\223{d\265d\262`\\\365N\002%\355y\030\266\251\257\211:\310a\300\024\244\323\005G \3062\254\360\035yb\361\360\251Q\021\252L\320\027m\002\312\301\312\325\214\316I\206\000\212\005\005&&f\004\304\205\"\207+\213\000IR%8\307J\243&\270|\005\233\nL\305C+\330Q[\250\270\322\243\326|\353\232\326=\255/\302F\023\201U7\317\031=\360\261\263\0221\341\233\307PndB\244\024\026\264g\016\344\232\235c\013\354\022(\244\0273\314\021\232\272\007\232T*\n\317\235\232\371\243:\242\210\275\302\300\226\004\241{fP\301u\010\323\302\3242\226\344Iic\320u\254Db\226\256b\3045\352ukk\021\346u\200L\013m\352\341\302\231\237\t\225\203\200\264C\210\212\00385\251\252%\032\2101\013\232\245.\231/\3603L\227\010\366|l\322V/\004\304x\253\237`\333\321\246r\240\250\334\210\233\005\356\354+\206\205\303ZNH\325 s\223.%\356\250\026cV\016\236PS\304\257\262\017\177\264\017#},\377T\337\337\361\203\300R\032\243-\236w\240\317H-j\315W\271N\220\251N\n?\t\330I\220GdFSDd\311\311\230\311\2454\370\231x\036\346\257\025\005\270+\217\222Oy\341\362\224\222\264\377\n\034\352\351Jx\363\314z+\344y\223B\323\277\342\t\035L\337(\247\316I9I\261\334\214\027\334\263\017\316\033\341D\257\360\351\317\013\035]\202a&b\317#\306\353\353/'\224::[\355\005\317\351)\320\241\255}4\254~Q\327\330\205\370\264\262\272,\241\350\\\302\354e\350\311,z\267g\367zQ\373\230\336\230\375\013\336\233\335\253\016\n\201\267\305\013\337\244\355\271w\364\017W\362\332]\274BF\320\243\207-\200\204\006\204\021\301\026\\\305\352\\\025Y\200\230\275\261U\243-\007\367\363\317\033O\333\177\260\377\211\250?7\2062\266j>\201\3038\023\036\256\243\362\302,Q\332\216\243\356\355S\320\004\377\213\271\"\234(Hm\316{\304\000";
-    PyObject *data = __Pyx_DecompressString(cstring, 1247, 2);
+    const struct { const unsigned int length: 9; } index[] = {{1},{50},{36},{51},{0},{2},{1},{7},{6},{2},{9},{7},{28},{24},{28},{23},{20},{5},{7},{6},{3},{7},{18},{9},{20},{38},{6},{10},{18},{5},{10},{15},{4},{7},{7},{5},{1},{5},{10},{6},{8},{8},{12},{8},{4},{8},{3},{16},{10},{6},{17},{8},{4},{5},{13},{5},{5},{4},{4},{8},{8},{4},{13},{10},{9},{7},{8},{4},{8},{13},{2},{4},{3},{14},{5},{10},{12},{6},{4},{19},{9},{12},{9},{14},{15},{12},{10},{25},{12},{32},{25},{6},{13},{12},{15},{5},{9},{8},{5},{8},{4},{6},{7},{12},{8},{5},{6},{1},{4},{70},{64},{2},{106},{79},{317},{77}};
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (1265 bytes) */
+const char* const cstring = "BZh91AY&SY\253]c\\\000\000\207\377\377\377\377\377\373o\375\276\365\256a{\214\277\377\377\370je\342\311FB\375\326\300@@@G`\300\000P\0048\320l\321\025S\016\230J$jG\250L\324\364\231\352\203\324\364\321\251\352\032`\232h\014@\323F\233Sjd\323\324h\300FLL\203&M\006\231\036\243\3224\306\233H4D\304\323A4\312\236\324\362\032\236\250\365\014\232\032\000\003@\000\000\000\000\000\320\000\000\000\000\001)\244\002\"bzOP\247\223Q\243@\000\014\200\000\000\000\0004h43FP\000\000\r\000\025SA\204f\2234\023\002\014M4\301\030\230\001\r0\004\300L\232a4\r\031\014\t\200\023#\020\321\246\204\0310M20\231\030\232i\200\230\023\000&\023L\00112`\000F#\000##C\004i\221\246M1\251\247AgA\177G\251\000H\372>o\205$\377\257\034o\224\337G3\230\3138\326k[\376f11z5S B\022\210U\210\220$\331\331\236)\232h[\006M\222D\223I\037\301Ci\256\204\013\225\321*\315\267UVe;\314\355\233>\274\035%2\370\264UC\356\016\014\t\200\204\002\210'\205B\023\221\241\005\370\2163\303\253]\325\034\211`\264\177I\004@\302-\274\014\356\354\210B\220l\361\351u\276\376\373\331\355{\177sA\352,\017}\237\327\365\241\017\214\334\322\353\rWq.60\327\230A&\233\221_\";\337{\002\231\363\020\351,\027=\360\202\313Y\033\334)J+\215\202=\272\223\0138\345\0214\021\305\245\r\317\022\020)\305\315\335\374Wh\250\262o\346\325\323\025\265\356\234\035\210\022I:\034\241\270q\371V\032G\"[\274\374m`\243\2449\225\305D\241dM+\3478\272\335(97\035)\362`=\222\245\263m\267\n\324\270\253\n\366\337#\274\367\310\250\"\r\006%=+\312\221\006\003QB\306\032'\265\250\216\222\010}\253\022(HA\371\000\245\222\003\027U\212C\022\311\202\346UF\360\255\017\0201]\021?\033P\013\004O\214\244a\221\002\025\212j\200\nZ\032\232\332\236\204\n1l*\210\203\254 v\035$\372\014\310P\362\200N\353pq\205D\374\215$.\331!\253<\311\203\235\t\246q\365\013\220\230\235\231\255\251* gQ\004\212\030\244\234\3518h\311\211M\n%\3368/1\t\303\254<\307\020\201&\272\334\037\017\t\315W\002\001?n\024\262\240\374\366\372\325` \371<D\350\250\260\232\260t\326\301\001J\026\002\"\227\026\024\334fe\242AA\223\300\230\014=\324""\016\277I\271\000[a\226\021\024\311`kS\033\330X\232\274s`FSjn\320c\212\255\242!\rlu\243<\271Y\245\226\262\231\246SRy\020yhU\203T\340\024a\304\325J\262\022\242\035\027\301\340\244\t'E\2569-\230\336\300\214\315|\\\213\2466pr\354\322\273T\332E\024\361Y4=!\003\r7\211\326\000\216)\226\3271\217\332K\301\302\214q\232\030\303\022\220\374d\014\003\220\221\217l\236\212\300\203\014\343Y\221U\222\206\226\224\260b+#\216\306\210\335)l\312\227;9H\300\304\267\001\253\302\241\253\303K\211P.\362\343\226\220\343\211\014 \251PD\203\022\234\"\321\013/\252C\225\004\303\025P\210-\030)\0222V3\253\310\200m\242\010\243\n\341h\311\230\2652\261\214iTP\245\362\273\177\002\213\276a\210\356\"\350\220\036TP\030\014\356^\030*\272\261\030\021\214F\202\274&V\226G\3529\354%\207\013\356\001J*s\323*0\r\341~u-\317\203\033\2714\340d\344\007\222\004\207AH \301\tJDTb\363\264q\r$\206\316\203\031.\233v|\321R\177\025\032\032xi\222X1\021\212j\014L\274\271\214M_9\244faf\263\222*\013rr\017zkE\212:\244\324|\336\024$\361\373jJ\32126Wk\002+\211\360\262\275\277\013K\215\017\030\247\307\252\253\246\246$\211\016\307\tv\004\317@P\r\243\225\340\327\326\010\333\021\211\207N<\306j\216Wu6\0264s\350\370\371o\266\027S\222\177\342\335\256\236X\240($\027.\336\017\325\022D\034 @J{\000\326\007K\311P5\302\t\230>r\361\003\0276\177F\326\353\224\306V\205\005\020\334\250\017\025f\246\345\366\016\311\215\376\263\276\266\253,\266\3050\336\354\220\241\026\202\230C\3565]b\2708\343\215hR\253\260\245\261\264\217Y\301\277\220wx\033FM\004\373\r8\006\031\223\250\273IL@\231/QiT\323\213\237\353\205F\265\210\272\300_\361w$S\205\t\n\265\3265\300";
+    PyObject *data = __Pyx_DecompressString(cstring, 1265, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (1111 bytes) */
-const char* const cstring = "x\332\215R\317o\033E\024\266i\022\\b7q~\224\022D\225\010\265\224\202\034%$\002\242\252\310j\221\312\005\325\211B\017 \215\306\273c{\232\375\225\235\331\330\206\213+\204\264H\025\035\016UGBB{\240\322^P\rE\305BA\3551\307\034\367\350\003\216\322S\362'\360f\327\206@s\210\264;\363\346\2337\337{\357{\257p\213\224\327lm\203\360\336\275\357\237\267\356\364~\372e\377\267\207\007\333\376\376\323\037\367\276{\330\273\367h\377\353?{\277\377\332\373\346\361\363\007?\037l\177\2732\373\317\213\304e\357A\260w\337?\330\276\253\214\307\367\023\232\223\370\374\365\307\335\375\247?\364\374'{O\374\275;\217\n\205\217t\312p\331 \304RkU\243,\261\364y\223\350\024\3173j:\006a\034\273\274\300\030\322l\227\024*\324 \310\304\316qw&\246\326\021|\276\217\317{\234\032\254\3404y\215\262Y\370L[\367\0142;\200\021\272\331l\300\177\235j\034}J\032|\225TJ\036\361\010.3\007\363\032\3268\265-\254\353\2305-\215\332\375\255\000\3346pX\204!\204\353\230r\204\312X\333\250\002j\351\010j\321\021\307l\3438\254p\305\2605l\260\253``\263\254\343\253eja\267\251\031\004[H\005\325\014 F\324B\334\305\032Q\034\232a3\242\331\246c[\304\342L\263\255-\342\362\233\340\273\270\356\032:\346X'\025\354\031\\\247\256\205AA\317t\030![\340\034/H\271\220\006e\034\362\215eL\326\r\322\034\354J\330\201\300\025\317\322\300#^\253\204\303\207\022\232D\016ufq\307\301\322\352z\r[:<\3747R\215\233\206*\244\306\271\243~\206h\334\216D2\325xF91\331m\233Z\267\231m\r\204@H\2651YM\302\030\256\022\264\251\272\001P\3347\330=\216U\016\314l:.\205xH\325\013+\364\316\262]S\205\265]Z\005I\2158\027;\356\243c;\216\315\030\205\t\213%f\361c\307\343\310\262\223\366mz\330H\250\230V#\020\035\372\025\367,\351\016\352\347\023C\21276\216\202\0342`\304\205\306@\251\246\211\325\363\3704H\031\230A\270~\014\302\373\035;n\230\343\351\034\\\270\004\233Gmt\\V/\334\017.\3426\rx\343\242\341P#\206\203tb\332\311\013jU\221\206\241j8RG\315(\322a\320\020\224\304@\031^s\355:\207`J8\336t\210\347\200\000\304saL+6l\006-\027\034\3542\005\305\373\0266\274da\215g3;\013\255\364\341Tjx$""\312\344vssA\276\233\201%\270\030\246\243\321\354\341H\352\364\204\230\221\013\335\314\250\377\276xS\224\242l^\344\305\\\224\315\035fR\247\317\212\317\203\227\202K\341\305v\032X\316\034a\2112\227\302t\230\007\216n&\257\030\242\027\031\242\314t\377\375\345v\261\205\201a<5\234im\252`K~]`Q\227\265@\013\247\303J\373Z{S=<'\363Q.\346\223\037\007\257\206\351.`\257\355\316\274\023.\267\323*\331\254\277\"J\302\010\346\224\363\264\250\312\222\304\200\347&\340\200\305W\200\017\215\372\013'\214\244nOH\367n\n\004\031Q\234\334_\026\247\304\222\330\222k\301\251\000\312\036\3637\273Cc~Cl\312tw\350\345V\003L.?\030\\A\214\367|\014XS\271\037\276\222\312\315\310\274\2121#\317\005\371\244\246%\337\205\200\025Y\224\245n\366\rY\212\306\363\321\370\204\270 <\200Ve=\320\303\271\377\001\273\227W:\377\301\274\340FX\014WC\257}\243S\354|\261svgkw\3753\025(/\262\262\030\215\277.\027\345z\360v\270\020\302aR,\212u\371\026\014\302\\4\245\33295\r\256\371\3631\321'a),\267\207\333\353\235\271\316b\347\326\263\353;\261\366c\273g\316K\034e&\305\025\311\203\205\240\330\205\002\277\224\023\262?a\231V\035\n\255\213\232\324\203\013A\\\371\207\342\232J/\312N\212e9\254\324\355\346\246\305\2322\217`*\311)8\244c\265\377\006}\345\362K";
-    PyObject *data = __Pyx_DecompressString(cstring, 1111, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (1132 bytes) */
+const char* const cstring = "x\332\215R\317o\033E\024\216i\022\\b7q~\224\022DU\253\264\224\202\034%$\002\242\252\310j\221\312\005\325\211B\016 \215\306\273c{\232\375\225\235\331\330\246\027W\010i\221*:\034\252\216\204\204\366@\245\275\240\032\212\332\010\005\265\307\034s\334\243\0178JO\311\237\300\233]\033\002\315!\322\356\374\370\346\315\367\336\373\276)\254\222\362\262\255\255\021\336\275\367\303\213\326\235\356\317\277\356\375\376p\177\313\337{\366\323\356\367\017\273\367\036\355}\363g\367\351o\335o\037\277x\360\313\376\326w\213\347\376\271\221\204\354>\010v\357\373\373[w\325\342\361\375\204\34681\177\375qw\357\331\217]\377\311\356\023\177\367\316\243B\341\023\2352\\6\010\261\324X\325(KV\372\214It\212g\0305\035\2030\216]^`\014i\266K\n\025j\020db\347\2503\023S\353\020>\323\303g<N\rVp\232\274F\3319\370L[\367\014r\256\017#t\263\331\200\377:\3258\372\2344\370\022\251\224<\342\021\\f\016\3465\254qj[X\3271kZ\032\265{S\001\270m\340\260\010C\010\3271\345\010\225\261\266V\005\324\322\021\364\242#\216\331\332QX\341\212ak\330`Wa\201\315\262\216\257\226\251\205\335\246f\020l!\225T3\200\030Q\013q\027kDqh\206\315\210f\233\216m\021\2133\315\2666\210\313oB\354\334\212k\350\230c\235T\260gp\235\272\026\006\005=\323a\204l@p< \025B\032\224q\2507\2261\031\327H\263?+a\373\002W<K\203\210x\254\022\016\037Jh\0229\324\236\305\216\303J\253\3535l\351p\361\337L5n\032\252\221\032\347\216\372\031\242\261\035\211d\312xF91\331-\233Z\267\230m\365\205@H\331\230\214&a\014W\tZWn\000\024\373\006\263\307\261\252\201\231M\307\245\220\017\251~a\004\357,\3335UZ\333\245U\220\324\210k\261c\037\035\333ql\306(\274\260Xb\026_v<\216,;\261o\335\303FB\305\264\032\201\354\340W\354Y\342\016\352\325\023C\2127^\034\0069T\300\210\013\306@\253\246\211\325\365x\327/\031\230A\270^\016\302{\216\035\365\230\343\327\331?p\t6\017\257\321QU\275t\336?\210m\352\363\306M\303\246F\014\007\351\304\264\223\033\324\252\"\rC\327\260\245\216z\243H\207\207\206\240%\006\312\360\232k\3279$S\302\361\246C<\007\004 \236\013\317\264b\303d\320r\301\301.SP<o`\303K\006""\326x>\275=\333J\035L\016\014\rG\351\354N6\037\344:i\030\202\213a*\032\311\034\014\017\234\034\027\323r\266\223\036\361?\024\347E)\312\344DN\344\243L\366 =p\362\264\3702x%\270\024^l\247\200\345\324!\226(})L\2059\340\350\244s\212!z\231!JO\365\356_n\027[\030\030\306\006\206\322\255u\225l\336\257\013,\352\262\026h\341TXi_k\257\253\213gd.\312\306|\362\323\340\3650\325\001\354\215\235\351\367\302\205vJ\025\233\361\027EI\030A^\005O\211\252,I\014xv\0346X\334\006|p\304\237=f&uzL\272\367\007@\220a\305\311\375\005qB\314\213\r\271\034\234\010\240\355Q\177\27538\3527\304\272Lu\006_m5`\311\345G\375#\310\361\201\217\001k\252\360\203\327\006\262\3232\247rL\3133AN\355\307\374\333\362\274\\\t\336\016\312\341P\270\332.\266K\321\330[\262\224\364;\357\273PLE\026e\251\223\0014\032\313Ec\343\342\202\360\000Z\222\365@\017\363\377\003v./n\376\007\363\202\033a1\\\n\275\366\215\315\342\346W\333\247\2677vV\276PE\344DF\026\243\2617\345\034\024\360n8\033\302fB\314\211\025\371\016<\222|4\251\254\236\234\202\320\334\331\230\350\263\260\024\226\333C\355\225\315\374\346\334\346\352\363\353\333\261/\243;\247\316J\034\245'\304\025\311\203\331\240\330\201\346\277\226\343\262\367\372\322\255:\210P\0275\251\007\027\202X\225\217\3055U^\224\231\020\013rH)\337\311N\211e\265<\204\251\"'a\223\212\235\370\033\250\361\375_";
+    PyObject *data = __Pyx_DecompressString(cstring, 1132, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (1832 bytes) */
-const char* const bytes = ".WebSocket\345\217\221\351\200\201\345\244\261\350\264\245\357\274\210\350\277\236\346\216\245\345\217\257\350\203\275\345\267\262\345\205\263\351\227\255\357\274\211: WebSocket\350\277\236\346\216\245\346\227\240\346\225\210\357\274\214\346\227\240\346\263\225\345\217\221\351\200\201WebSocket\350\277\236\346\216\245\346\227\240\346\225\210\357\274\214\346\227\240\346\263\225\345\217\221\351\200\201\344\272\214\350\277\233\345\210\266\346\266\210\346\201\257..?disableenablegcisenabled/media/simplestart.ss_core.file_mapsimplestart.ss_core.mainsimplestart/ss_core/utils.pythis is module utils.py__Pyx_PyDict_NextRefQueueabspathactionaddasyncioasyncio.coroutines__await__background_send_taskbackground_send_task.<locals>.<lambda>binaryclean_pathcline_in_tracebackclosecomponentsconvertPath2Urldatadefaultdirnamedumpseeventevent_dataexists__file__file_keyfile_key_mapfile_mapfunc__func__getget_event_actionget_socketgetcwdhandle_event_datahtmlpathhttphttps_is_coroutineisabsitemsjoinjson<lambda>__main__mainmessage_queue__module__mutationsmyprint__name__nextnormpathoriginal_dataospathpoppossible_pathsprintput_nowait__qualname__schemesendsend_binary_messagesend_datasend_messagesend_textserver_commandserver_mutation__set_name__setdefaultsimplestart.ss_core.utilssimplestreamsimplestream_send_binary_messagesimplestream_send_messagesocketss_core.printss_help_demostreaming_cachestriptask_done__test__throwtry_pathtypeupdateurlinfourllib.parseurlparsevaluevaluesx\300\032\3101\200\001\360\024\000\005\006\330\010\r\320\r!\240\021\340\010!\240\021\240&\250\001\330\013\014\360\006\000\t\022\220\032\2301\340\010\013\2107\220#\220Q\330\014\021\220\021\220!\330\014\r\360\010\000\t\026\220[\240\002\240(\250&\260\001\200\001\360\016\000\005\006\330\010\r\320\r!\240\021\330\010(\250\001\250\021\330\013\014\340\010\021\220\032\2301\330\010\013\2107\220#\220Q\330\014\021\220\021\220!\330\014\r\330\010\025\220[\240\002\240(\250*\260A\200a\200\001\360\020\000\005\010\200q\340\010\013\2104\210w\220a""\220w\230h\240c\250\025\250f\260C\260q\330\014\021\220\030\230\021\330\r\021\220\032\2301\230E\240\027\250\001\340\014\021\220\031\320\032+\2505\260\001\360\006\000\t\014\210:\220Q\220l\240!\330\014\021\220\025\220g\230Q\230a\360\006\000\r\022\220\025\220a\220{\240!\330\004\013\2101\200\001\360\020\000\005\010\200q\340\010\013\2104\210w\220a\220w\230h\240c\250\025\250f\260C\260q\330\014\021\220\030\230\021\340\010\013\210:\220Q\220l\240!\330\014\021\220\025\220g\230Q\230a\360\006\000\r\022\220\025\220a\220{\240!\330\004\013\2101\200\001\360,\000\014\r\360\006\000\005\010\200t\2105\220\003\2204\220v\230S\240\003\2401\330\010\017\210q\340\004\017\210x\220q\230\001\340\004\007\200x\210x\220t\2308\2401\330\010\017\210q\340\010\013\2103\210a\210x\220y\240\003\2401\360\n\000\r\032\230\021\360\006\000\r\032\230\030\240\021\360\006\000\t\014\2104\210r\220\025\220f\230A\230Q\340\014\035\230Q\330\020\021\330\020\022\220%\220u\230A\230R\230w\240d\250!\330\020\022\220%\220u\230A\230R\230w\240d\320*:\270!\330\020\022\220%\220u\230A\230R\230u\240H\250A\250R\250u\260H\270A\270\\\310\026\310v\320UV\360\006\000\r\021\220\014\230A\330\020\033\2302\230U\240)\2501\250A\330\020\023\2202\220U\230'\240\021\240!\330\024!\240\021\330\024\025\360\006\000\021\036\230R\230u\240I\250Q\250b\260\005\260U\270!\2702\270W\300D\310\001\360\006\000\t\017\320\016\036\230a\330\010\023\220<\230t\2401\240A\340\010\017\210z\230\022\2301\200\001\360\024\000\005\010\200w\210a\210w\220h\230d\240%\240q\340\010\013\2109\220C\220u\230A\330\014\023\2205\230\005\230Q\230a\340\r\025\220S\230\005\230Q\330\014\023\2205\230\005\230Q\230a\360\006\000\r\024\2205\230\001\330\004\013\2101";
+    #else /* compression: none (1860 bytes) */
+const char* const bytes = ".WebSocket\345\217\221\351\200\201\345\244\261\350\264\245\357\274\210\350\277\236\346\216\245\345\217\257\350\203\275\345\267\262\345\205\263\351\227\255\357\274\211: WebSocket\350\277\236\346\216\245\346\227\240\346\225\210\357\274\214\346\227\240\346\263\225\345\217\221\351\200\201WebSocket\350\277\236\346\216\245\346\227\240\346\225\210\357\274\214\346\227\240\346\263\225\345\217\221\351\200\201\344\272\214\350\277\233\345\210\266\346\266\210\346\201\257..?disableenablegcisenabled/media/simplestart.ss_core.file_mapsimplestart.ss_core.mainsimplestart/ss_core/utils.pythis is module utils.py__Pyx_PyDict_NextRefQueueabspathactionaddasyncioasyncio.coroutines__await__background_send_taskbackground_send_task.<locals>.<lambda>binaryclean_pathcline_in_tracebackclosecomponentsconvertPath2Urldatadefaultdirnamedumpseeventevent_dataexists__file__file_keyfile_key_mapfile_mapfunc__func__getget_event_actionget_socketgetcwdhandle_event_datahtmlpathhttphttps_is_coroutineisabsitemsjoinjson<lambda>__main__mainmessage_queue__module__mutationsmyprint__name__nextnormpathoriginal_dataospathpoppossible_pathsprintput_nowait__qualname__schemesendsend_binary_messagesend_datasend_messagesend_textserver_commandserver_mutation__set_name__setdefaultsimplestart.ss_core.utilssimplestreamsimplestream_send_binary_messagesimplestream_send_messagesocketss_core.printss_help_demostreaming_cachestriptask_done__test__throwtry_pathtypeupdateurlinfourllib.parseurlparsevaluevaluesx\300\032\3101\200\001\360\024\000\005\006\330\010\r\320\r!\240\021\340\010!\240\021\240&\250\001\330\013\014\360\006\000\t\022\220\032\2301\340\010\013\2107\220#\220Q\330\014\021\220\021\220!\330\014\r\360\010\000\t\026\220[\240\002\240(\250&\260\001\200\001\360\016\000\005\006\330\010\r\320\r!\240\021\330\010(\250\001\250\021\330\013\014\340\010\021\220\032\2301\330\010\013\2107\220#\220Q\330\014\021\220\021\220!\330\014\r\330\010\025\220[\240\002\240(\250*\260A\200a\200\001\360\020\000\005\010\200q\340\010\013\2104\210w\220a""\220w\230h\240c\250\025\250f\260C\260q\330\014\021\220\030\230\021\330\r\021\220\032\2301\230E\240\027\250\001\340\014\021\220\031\320\032+\2505\260\001\360\006\000\t\014\210:\220Q\220l\240!\330\014\021\220\025\220g\230Q\230a\360\006\000\r\022\220\025\220a\220{\240!\330\004\013\2101\200\001\360\020\000\005\010\200q\340\010\013\2104\210w\220a\220w\230h\240c\250\025\250f\260C\260q\330\014\021\220\030\230\021\340\010\013\210:\220Q\220l\240!\330\014\021\220\025\220g\230Q\230a\360\006\000\r\022\220\025\220a\220{\240!\330\004\013\2101\200\001\360,\000\014\r\360\006\000\005\010\200t\2105\220\003\2204\220v\230S\240\003\2401\330\010\017\210q\340\004\017\210x\220q\230\001\340\004\007\200x\210x\220t\2308\2401\330\010\017\210q\340\010\013\2103\210a\210x\220y\240\003\2401\360\n\000\r\032\230\021\360\006\000\r\032\230\030\240\021\360\n\000\r\020\210{\230#\230U\240$\240b\250\005\250W\260A\260Q\330\020\035\230Q\360\006\000\t\014\2104\210r\220\025\220f\230A\230Q\340\014\035\230Q\330\020\021\330\020\022\220%\220u\230A\230R\230w\240d\250!\330\020\022\220%\220u\230A\230R\230w\240d\320*:\270!\330\020\022\220%\220u\230A\230R\230u\240H\250A\250R\250u\260H\270A\270\\\310\026\310v\320UV\360\006\000\r\021\220\014\230A\330\020\033\2302\230U\240)\2501\250A\330\020\023\2202\220U\230'\240\021\240!\330\024!\240\021\330\024\025\360\006\000\021\036\230R\230u\240I\250Q\250b\260\005\260U\270!\2702\270W\300D\310\001\360\006\000\t\017\320\016\036\230a\330\010\023\220<\230t\2401\240A\340\010\017\210z\230\022\2301\200\001\360\024\000\005\010\200w\210a\210w\220h\230d\240%\240q\340\010\013\2109\220C\220u\230A\330\014\023\2205\230\005\230Q\230a\340\r\025\220S\230\005\230Q\330\014\023\2205\230\005\230Q\230a\360\006\000\r\024\2205\230\001\330\004\013\2101";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
@@ -7078,15 +7131,15 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   {
     const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 112};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_path, __pyx_mstate->__pyx_n_u_os, __pyx_mstate->__pyx_n_u_htmlpath, __pyx_mstate->__pyx_n_u_clean_path, __pyx_mstate->__pyx_n_u_possible_paths, __pyx_mstate->__pyx_n_u_try_path, __pyx_mstate->__pyx_n_u_file_key_map, __pyx_mstate->__pyx_n_u_file_key};
-    __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_utils_py, __pyx_mstate->__pyx_n_u_convertPath2Url, __pyx_mstate->__pyx_kp_b_iso88591_t5_4vS_1_q_xq_xxt81_q_3axy_1_4r, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_utils_py, __pyx_mstate->__pyx_n_u_convertPath2Url, __pyx_mstate->__pyx_kp_b_iso88591_t5_4vS_1_q_xq_xxt81_q_3axy_1_U, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 181};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 187};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_event_data};
     __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_utils_py, __pyx_mstate->__pyx_n_u_handle_event_data, __pyx_mstate->__pyx_kp_b_iso88591_q_4wawhc_fCq_Ql_gQa_a_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 202};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 208};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event};
     __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_core_utils_py, __pyx_mstate->__pyx_n_u_get_event_action, __pyx_mstate->__pyx_kp_b_iso88591_wawhd_q_9CuA_5_Qa_S_Q_5_Qa_5_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
   }
