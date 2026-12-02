@@ -16958,7 +16958,7 @@ static PyObject *__pyx_pf_11simplestart_6server_45_pool_needs_main(CYTHON_UNUSED
 
   /* "simplestart/server.py":856
  *     #  modules  clientid
- *     # reset=True/F5
+ *     # openpage(reload=True) / F5
  *     cm_pool = ss.cm_pools.get(clientid)             # <<<<<<<<<<<<<<
  *     if cm_pool is None:
  *         return True
@@ -16983,7 +16983,7 @@ static PyObject *__pyx_pf_11simplestart_6server_45_pool_needs_main(CYTHON_UNUSED
   __pyx_t_1 = 0;
 
   /* "simplestart/server.py":857
- *     # reset=True/F5
+ *     # openpage(reload=True) / F5
  *     cm_pool = ss.cm_pools.get(clientid)
  *     if cm_pool is None:             # <<<<<<<<<<<<<<
  *         return True
@@ -17005,7 +17005,7 @@ static PyObject *__pyx_pf_11simplestart_6server_45_pool_needs_main(CYTHON_UNUSED
     goto __pyx_L0;
 
     /* "simplestart/server.py":857
- *     # reset=True/F5
+ *     # openpage(reload=True) / F5
  *     cm_pool = ss.cm_pools.get(clientid)
  *     if cm_pool is None:             # <<<<<<<<<<<<<<
  *         return True
