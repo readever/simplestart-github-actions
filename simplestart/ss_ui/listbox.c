@@ -3916,10 +3916,6 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
   size_t __pyx_t_5;
   int __pyx_t_6;
   int __pyx_t_7;
-  PyObject *__pyx_t_8 = NULL;
-  PyObject *__pyx_t_9 = NULL;
-  PyObject *__pyx_t_10 = NULL;
-  int __pyx_t_11;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
@@ -4091,7 +4087,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
  *         #  res
  *         res.value = e.value             # <<<<<<<<<<<<<<
  *         res.index = e.index
- *         #  selected Vuetify
+ *         # local data
 */
   __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 174, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
@@ -4103,8 +4099,8 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
  *         #  res
  *         res.value = e.value
  *         res.index = e.index             # <<<<<<<<<<<<<<
- *         #  selected Vuetify
- *         if isinstance(e.index, int):
+ *         # local data
+ *         #  selected=None
 */
   __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 175, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
@@ -4112,126 +4108,53 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
   if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_index, __pyx_t_2) < (0)) __PYX_ERR(0, 175, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":177
- *         res.index = e.index
- *         #  selected Vuetify
+  /* "simplestart/ss_ui/listbox.py":178
+ *         # local data
+ *         #  selected=None
  *         if isinstance(e.index, int):             # <<<<<<<<<<<<<<
- *             try:
- *                 data["selected"] = e.index
+ *             res.selected = e.index
+ * 
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 177, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 178, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_t_6 = PyLong_Check(__pyx_t_2); 
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (__pyx_t_6) {
 
-    /* "simplestart/ss_ui/listbox.py":178
- *         #  selected Vuetify
+    /* "simplestart/ss_ui/listbox.py":179
+ *         #  selected=None
  *         if isinstance(e.index, int):
- *             try:             # <<<<<<<<<<<<<<
- *                 data["selected"] = e.index
- *             except Exception:
-*/
-    {
-      __Pyx_PyThreadState_declare
-      __Pyx_PyThreadState_assign
-      __Pyx_ExceptionSave(&__pyx_t_8, &__pyx_t_9, &__pyx_t_10);
-      __Pyx_XGOTREF(__pyx_t_8);
-      __Pyx_XGOTREF(__pyx_t_9);
-      __Pyx_XGOTREF(__pyx_t_10);
-      /*try:*/ {
-
-        /* "simplestart/ss_ui/listbox.py":179
- *         if isinstance(e.index, int):
- *             try:
- *                 data["selected"] = e.index             # <<<<<<<<<<<<<<
- *             except Exception:
- *                 pass
-*/
-        __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 179, __pyx_L8_error)
-        __Pyx_GOTREF(__pyx_t_2);
-        if (unlikely(!__pyx_cur_scope->__pyx_v_data)) { __Pyx_RaiseClosureNameError("data"); __PYX_ERR(0, 179, __pyx_L8_error) }
-        if (unlikely(__pyx_cur_scope->__pyx_v_data == Py_None)) {
-          PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-          __PYX_ERR(0, 179, __pyx_L8_error)
-        }
-        if (unlikely((PyDict_SetItem(__pyx_cur_scope->__pyx_v_data, __pyx_mstate_global->__pyx_n_u_selected, __pyx_t_2) < 0))) __PYX_ERR(0, 179, __pyx_L8_error)
-        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-
-        /* "simplestart/ss_ui/listbox.py":178
- *         #  selected Vuetify
- *         if isinstance(e.index, int):
- *             try:             # <<<<<<<<<<<<<<
- *                 data["selected"] = e.index
- *             except Exception:
-*/
-      }
-      __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-      __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
-      __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-      goto __pyx_L13_try_end;
-      __pyx_L8_error:;
-      __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-
-      /* "simplestart/ss_ui/listbox.py":180
- *             try:
- *                 data["selected"] = e.index
- *             except Exception:             # <<<<<<<<<<<<<<
- *                 pass
+ *             res.selected = e.index             # <<<<<<<<<<<<<<
  * 
+ *         if onchange is None:
 */
-      __pyx_t_11 = __Pyx_PyErr_ExceptionMatches(((PyObject *)(((PyTypeObject*)PyExc_Exception))));
-      if (__pyx_t_11) {
-        __Pyx_ErrRestore(0,0,0);
-        goto __pyx_L9_exception_handled;
-      }
-      goto __pyx_L10_except_error;
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 179, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 179, __pyx_L1_error) }
+    if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_selected, __pyx_t_2) < (0)) __PYX_ERR(0, 179, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-      /* "simplestart/ss_ui/listbox.py":178
- *         #  selected Vuetify
- *         if isinstance(e.index, int):
- *             try:             # <<<<<<<<<<<<<<
- *                 data["selected"] = e.index
- *             except Exception:
-*/
-      __pyx_L10_except_error:;
-      __Pyx_XGIVEREF(__pyx_t_8);
-      __Pyx_XGIVEREF(__pyx_t_9);
-      __Pyx_XGIVEREF(__pyx_t_10);
-      __Pyx_ExceptionReset(__pyx_t_8, __pyx_t_9, __pyx_t_10);
-      goto __pyx_L1_error;
-      __pyx_L9_exception_handled:;
-      __Pyx_XGIVEREF(__pyx_t_8);
-      __Pyx_XGIVEREF(__pyx_t_9);
-      __Pyx_XGIVEREF(__pyx_t_10);
-      __Pyx_ExceptionReset(__pyx_t_8, __pyx_t_9, __pyx_t_10);
-      __pyx_L13_try_end:;
-    }
-
-    /* "simplestart/ss_ui/listbox.py":177
- *         res.index = e.index
- *         #  selected Vuetify
+    /* "simplestart/ss_ui/listbox.py":178
+ *         # local data
+ *         #  selected=None
  *         if isinstance(e.index, int):             # <<<<<<<<<<<<<<
- *             try:
- *                 data["selected"] = e.index
+ *             res.selected = e.index
+ * 
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":183
- *                 pass
+  /* "simplestart/ss_ui/listbox.py":181
+ *             res.selected = e.index
  * 
  *         if onchange is None:             # <<<<<<<<<<<<<<
  *             return
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_onchange)) { __Pyx_RaiseClosureNameError("onchange"); __PYX_ERR(0, 183, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_onchange)) { __Pyx_RaiseClosureNameError("onchange"); __PYX_ERR(0, 181, __pyx_L1_error) }
   __pyx_t_6 = (__pyx_cur_scope->__pyx_v_onchange == Py_None);
   if (__pyx_t_6) {
 
-    /* "simplestart/ss_ui/listbox.py":184
+    /* "simplestart/ss_ui/listbox.py":182
  * 
  *         if onchange is None:
  *             return             # <<<<<<<<<<<<<<
@@ -4242,8 +4165,8 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_ui/listbox.py":183
- *                 pass
+    /* "simplestart/ss_ui/listbox.py":181
+ *             res.selected = e.index
  * 
  *         if onchange is None:             # <<<<<<<<<<<<<<
  *             return
@@ -4251,7 +4174,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":187
+  /* "simplestart/ss_ui/listbox.py":185
  * 
  *         #  event handle_event_data  eventData
  *         if raw_event is None:             # <<<<<<<<<<<<<<
@@ -4261,34 +4184,34 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
   __pyx_t_6 = (__pyx_v_raw_event == Py_None);
   if (__pyx_t_6) {
 
-    /* "simplestart/ss_ui/listbox.py":188
+    /* "simplestart/ss_ui/listbox.py":186
  *         #  event handle_event_data  eventData
  *         if raw_event is None:
  *             class _Raw:             # <<<<<<<<<<<<<<
  *                 pass
  *             raw_event = _Raw()
 */
-    __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_n_u_listbox_locals__dispatch_if_new, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, (PyObject *) NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 188, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_n_u_listbox_locals__dispatch_if_new, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, (PyObject *) NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 186, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 188, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 186, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __pyx_v__Raw = __pyx_t_4;
     __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":190
+    /* "simplestart/ss_ui/listbox.py":188
  *             class _Raw:
  *                 pass
  *             raw_event = _Raw()             # <<<<<<<<<<<<<<
  *         raw_event.index = e.index
  *         raw_event.value = e.value
 */
-    __pyx_t_2 = __Pyx_PyObject_CallNoArg(__pyx_v__Raw); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 190, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_CallNoArg(__pyx_v__Raw); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 188, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF_SET(__pyx_v_raw_event, __pyx_t_2);
     __pyx_t_2 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":187
+    /* "simplestart/ss_ui/listbox.py":185
  * 
  *         #  event handle_event_data  eventData
  *         if raw_event is None:             # <<<<<<<<<<<<<<
@@ -4297,31 +4220,31 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":191
+  /* "simplestart/ss_ui/listbox.py":189
  *                 pass
  *             raw_event = _Raw()
  *         raw_event.index = e.index             # <<<<<<<<<<<<<<
  *         raw_event.value = e.value
  *         raw_event = handle_event_data(raw_event, eventData)
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 191, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_index); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 189, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_raw_event, __pyx_mstate_global->__pyx_n_u_index, __pyx_t_2) < (0)) __PYX_ERR(0, 191, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_raw_event, __pyx_mstate_global->__pyx_n_u_index, __pyx_t_2) < (0)) __PYX_ERR(0, 189, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":192
+  /* "simplestart/ss_ui/listbox.py":190
  *             raw_event = _Raw()
  *         raw_event.index = e.index
  *         raw_event.value = e.value             # <<<<<<<<<<<<<<
  *         raw_event = handle_event_data(raw_event, eventData)
  *         onchange(raw_event)
 */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 192, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_e, __pyx_mstate_global->__pyx_n_u_value); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 190, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_raw_event, __pyx_mstate_global->__pyx_n_u_value, __pyx_t_2) < (0)) __PYX_ERR(0, 192, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_raw_event, __pyx_mstate_global->__pyx_n_u_value, __pyx_t_2) < (0)) __PYX_ERR(0, 190, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":193
+  /* "simplestart/ss_ui/listbox.py":191
  *         raw_event.index = e.index
  *         raw_event.value = e.value
  *         raw_event = handle_event_data(raw_event, eventData)             # <<<<<<<<<<<<<<
@@ -4329,9 +4252,9 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
  * 
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_handle_event_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 193, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_handle_event_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 191, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_eventData)) { __Pyx_RaiseClosureNameError("eventData"); __PYX_ERR(0, 193, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_eventData)) { __Pyx_RaiseClosureNameError("eventData"); __PYX_ERR(0, 191, __pyx_L1_error) }
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_3))) {
@@ -4349,13 +4272,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_5, (3-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 193, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 191, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF_SET(__pyx_v_raw_event, __pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":194
+  /* "simplestart/ss_ui/listbox.py":192
  *         raw_event.value = e.value
  *         raw_event = handle_event_data(raw_event, eventData)
  *         onchange(raw_event)             # <<<<<<<<<<<<<<
@@ -4363,7 +4286,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
  *     def wrap_change(event):
 */
   __pyx_t_3 = NULL;
-  if (unlikely(!__pyx_cur_scope->__pyx_v_onchange)) { __Pyx_RaiseClosureNameError("onchange"); __PYX_ERR(0, 194, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_onchange)) { __Pyx_RaiseClosureNameError("onchange"); __PYX_ERR(0, 192, __pyx_L1_error) }
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_onchange);
   __pyx_t_4 = __pyx_cur_scope->__pyx_v_onchange; 
   __pyx_t_5 = 1;
@@ -4383,7 +4306,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 194, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 192, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -4417,7 +4340,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_6_dispatch_if_n
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":196
+/* "simplestart/ss_ui/listbox.py":194
  *         onchange(raw_event)
  * 
  *     def wrap_change(event):             # <<<<<<<<<<<<<<
@@ -4465,32 +4388,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 196, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 194, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 196, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 194, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_change", 0) < (0)) __PYX_ERR(0, 196, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_change", 0) < (0)) __PYX_ERR(0, 194, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_change", 1, 1, 1, i); __PYX_ERR(0, 196, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_change", 1, 1, 1, i); __PYX_ERR(0, 194, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 196, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 194, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("wrap_change", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 196, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("wrap_change", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 194, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4527,42 +4450,42 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_8wrap_change(Py
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":198
+  /* "simplestart/ss_ui/listbox.py":196
  *     def wrap_change(event):
  *         """v-list v-model selectable """
  *         e = _build_event(event)             # <<<<<<<<<<<<<<
  *         _dispatch_if_new(e, raw_event=event)
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__build_event)) { __Pyx_RaiseClosureNameError("_build_event"); __PYX_ERR(0, 198, __pyx_L1_error) }
-  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_4_build_event(__pyx_cur_scope->__pyx_v__build_event, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 198, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__build_event)) { __Pyx_RaiseClosureNameError("_build_event"); __PYX_ERR(0, 196, __pyx_L1_error) }
+  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_4_build_event(__pyx_cur_scope->__pyx_v__build_event, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 196, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_e = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":199
+  /* "simplestart/ss_ui/listbox.py":197
  *         """v-list v-model selectable """
  *         e = _build_event(event)
  *         _dispatch_if_new(e, raw_event=event)             # <<<<<<<<<<<<<<
  * 
  *     def wrap_item_click(event):
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__dispatch_if_new)) { __Pyx_RaiseClosureNameError("_dispatch_if_new"); __PYX_ERR(0, 199, __pyx_L1_error) }
-  __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 199, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__dispatch_if_new)) { __Pyx_RaiseClosureNameError("_dispatch_if_new"); __PYX_ERR(0, 197, __pyx_L1_error) }
+  __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 197, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_v_e);
   __Pyx_GIVEREF(__pyx_v_e);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_e) != (0)) __PYX_ERR(0, 199, __pyx_L1_error);
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 199, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_e) != (0)) __PYX_ERR(0, 197, __pyx_L1_error);
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 197, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_raw_event, __pyx_v_event) < (0)) __PYX_ERR(0, 199, __pyx_L1_error)
-  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__dispatch_if_new, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 199, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_raw_event, __pyx_v_event) < (0)) __PYX_ERR(0, 197, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__dispatch_if_new, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 197, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":196
+  /* "simplestart/ss_ui/listbox.py":194
  *         onchange(raw_event)
  * 
  *     def wrap_change(event):             # <<<<<<<<<<<<<<
@@ -4586,7 +4509,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_8wrap_change(Py
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":201
+/* "simplestart/ss_ui/listbox.py":199
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def wrap_item_click(event):             # <<<<<<<<<<<<<<
@@ -4634,32 +4557,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 201, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 199, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 201, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 199, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_item_click", 0) < (0)) __PYX_ERR(0, 201, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_item_click", 0) < (0)) __PYX_ERR(0, 199, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_item_click", 1, 1, 1, i); __PYX_ERR(0, 201, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_item_click", 1, 1, 1, i); __PYX_ERR(0, 199, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 201, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 199, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("wrap_item_click", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 201, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("wrap_item_click", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 199, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4697,55 +4620,55 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_10wrap_item_cli
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":203
+  /* "simplestart/ss_ui/listbox.py":201
  *     def wrap_item_click(event):
  *         """   v-list-item @click  selectable """
  *         ind = _unpack_index(event)             # <<<<<<<<<<<<<<
  *         e = _build_event(ind)
  *         _dispatch_if_new(e, raw_event=event)
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__unpack_index)) { __Pyx_RaiseClosureNameError("_unpack_index"); __PYX_ERR(0, 203, __pyx_L1_error) }
-  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_2_unpack_index(__pyx_cur_scope->__pyx_v__unpack_index, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 203, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__unpack_index)) { __Pyx_RaiseClosureNameError("_unpack_index"); __PYX_ERR(0, 201, __pyx_L1_error) }
+  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_2_unpack_index(__pyx_cur_scope->__pyx_v__unpack_index, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 201, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_ind = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":204
+  /* "simplestart/ss_ui/listbox.py":202
  *         """   v-list-item @click  selectable """
  *         ind = _unpack_index(event)
  *         e = _build_event(ind)             # <<<<<<<<<<<<<<
  *         _dispatch_if_new(e, raw_event=event)
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__build_event)) { __Pyx_RaiseClosureNameError("_build_event"); __PYX_ERR(0, 204, __pyx_L1_error) }
-  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_4_build_event(__pyx_cur_scope->__pyx_v__build_event, __pyx_v_ind); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 204, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__build_event)) { __Pyx_RaiseClosureNameError("_build_event"); __PYX_ERR(0, 202, __pyx_L1_error) }
+  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_4_build_event(__pyx_cur_scope->__pyx_v__build_event, __pyx_v_ind); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 202, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_e = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":205
+  /* "simplestart/ss_ui/listbox.py":203
  *         ind = _unpack_index(event)
  *         e = _build_event(ind)
  *         _dispatch_if_new(e, raw_event=event)             # <<<<<<<<<<<<<<
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__dispatch_if_new)) { __Pyx_RaiseClosureNameError("_dispatch_if_new"); __PYX_ERR(0, 205, __pyx_L1_error) }
-  __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 205, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__dispatch_if_new)) { __Pyx_RaiseClosureNameError("_dispatch_if_new"); __PYX_ERR(0, 203, __pyx_L1_error) }
+  __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 203, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_v_e);
   __Pyx_GIVEREF(__pyx_v_e);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_e) != (0)) __PYX_ERR(0, 205, __pyx_L1_error);
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 205, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_e) != (0)) __PYX_ERR(0, 203, __pyx_L1_error);
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 203, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_raw_event, __pyx_v_event) < (0)) __PYX_ERR(0, 205, __pyx_L1_error)
-  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__dispatch_if_new, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 205, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_raw_event, __pyx_v_event) < (0)) __PYX_ERR(0, 203, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__dispatch_if_new, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 203, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":201
+  /* "simplestart/ss_ui/listbox.py":199
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def wrap_item_click(event):             # <<<<<<<<<<<<<<
@@ -4770,7 +4693,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_10wrap_item_cli
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":207
+/* "simplestart/ss_ui/listbox.py":205
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):             # <<<<<<<<<<<<<<
@@ -4823,50 +4746,50 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_user_cb,&__pyx_mstate_global->__pyx_n_u_index,&__pyx_mstate_global->__pyx_n_u_payload_key,&__pyx_mstate_global->__pyx_n_u_payload_val,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 207, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 205, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 205, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 205, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 205, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 205, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_extra, values, kwd_pos_args, __pyx_kwds_len, "_fire_row_callback", 1) < (0)) __PYX_ERR(0, 207, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, __pyx_v_extra, values, kwd_pos_args, __pyx_kwds_len, "_fire_row_callback", 1) < (0)) __PYX_ERR(0, 205, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[3]) values[3] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_fire_row_callback", 0, 2, 4, i); __PYX_ERR(0, 207, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_fire_row_callback", 0, 2, 4, i); __PYX_ERR(0, 205, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 205, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 205, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 205, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 205, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -4880,7 +4803,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_fire_row_callback", 0, 2, 4, __pyx_nargs); __PYX_ERR(0, 207, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_fire_row_callback", 0, 2, 4, __pyx_nargs); __PYX_ERR(0, 205, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4929,7 +4852,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":208
+  /* "simplestart/ss_ui/listbox.py":206
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):
  *         if user_cb is None:             # <<<<<<<<<<<<<<
@@ -4939,7 +4862,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
   __pyx_t_1 = (__pyx_v_user_cb == Py_None);
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_ui/listbox.py":209
+    /* "simplestart/ss_ui/listbox.py":207
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):
  *         if user_cb is None:
  *             return             # <<<<<<<<<<<<<<
@@ -4950,7 +4873,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
     __pyx_r = Py_None; __Pyx_INCREF(Py_None);
     goto __pyx_L0;
 
-    /* "simplestart/ss_ui/listbox.py":208
+    /* "simplestart/ss_ui/listbox.py":206
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):
  *         if user_cb is None:             # <<<<<<<<<<<<<<
@@ -4959,43 +4882,43 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":210
+  /* "simplestart/ss_ui/listbox.py":208
  *         if user_cb is None:
  *             return
  *         class _Raw:             # <<<<<<<<<<<<<<
  *             pass
  *         ev = _Raw()
 */
-  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_n_u_listbox_locals__fire_row_callbac, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, (PyObject *) NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 210, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_mstate_global->__pyx_empty_tuple, __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_n_u_listbox_locals__fire_row_callbac, (PyObject *) NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, (PyObject *) NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 208, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 210, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_Raw, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_2, NULL, 0, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 208, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_v__Raw = __pyx_t_3;
   __pyx_t_3 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":212
+  /* "simplestart/ss_ui/listbox.py":210
  *         class _Raw:
  *             pass
  *         ev = _Raw()             # <<<<<<<<<<<<<<
  *         ev.index = index
  *         for k, v in extra.items():
 */
-  __pyx_t_2 = __Pyx_PyObject_CallNoArg(__pyx_v__Raw); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 212, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_CallNoArg(__pyx_v__Raw); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 210, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_ev = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":213
+  /* "simplestart/ss_ui/listbox.py":211
  *             pass
  *         ev = _Raw()
  *         ev.index = index             # <<<<<<<<<<<<<<
  *         for k, v in extra.items():
  *             setattr(ev, k, v)
 */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_ev, __pyx_mstate_global->__pyx_n_u_index, __pyx_v_index) < (0)) __PYX_ERR(0, 213, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_ev, __pyx_mstate_global->__pyx_n_u_index, __pyx_v_index) < (0)) __PYX_ERR(0, 211, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/listbox.py":214
+  /* "simplestart/ss_ui/listbox.py":212
  *         ev = _Raw()
  *         ev.index = index
  *         for k, v in extra.items():             # <<<<<<<<<<<<<<
@@ -5003,7 +4926,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
  *         if payload_key is not None:
 */
   __pyx_t_4 = 0;
-  __pyx_t_3 = __Pyx_dict_iterator(__pyx_v_extra, 1, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 214, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_dict_iterator(__pyx_v_extra, 1, __pyx_mstate_global->__pyx_n_u_items, (&__pyx_t_5), (&__pyx_t_6)); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 212, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_XDECREF(__pyx_t_2);
   __pyx_t_2 = __pyx_t_3;
@@ -5011,7 +4934,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
   while (1) {
     __pyx_t_8 = __Pyx_dict_iter_next(__pyx_t_2, __pyx_t_5, &__pyx_t_4, &__pyx_t_3, &__pyx_t_7, NULL, __pyx_t_6);
     if (unlikely(__pyx_t_8 == 0)) break;
-    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 214, __pyx_L1_error)
+    if (unlikely(__pyx_t_8 == -1)) __PYX_ERR(0, 212, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_XDECREF_SET(__pyx_v_k, __pyx_t_3);
@@ -5019,18 +4942,18 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
     __Pyx_XDECREF_SET(__pyx_v_v, __pyx_t_7);
     __pyx_t_7 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":215
+    /* "simplestart/ss_ui/listbox.py":213
  *         ev.index = index
  *         for k, v in extra.items():
  *             setattr(ev, k, v)             # <<<<<<<<<<<<<<
  *         if payload_key is not None:
  *             setattr(ev, payload_key, payload_val)
 */
-    __pyx_t_9 = PyObject_SetAttr(__pyx_v_ev, __pyx_v_k, __pyx_v_v); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 215, __pyx_L1_error)
+    __pyx_t_9 = PyObject_SetAttr(__pyx_v_ev, __pyx_v_k, __pyx_v_v); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 213, __pyx_L1_error)
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":216
+  /* "simplestart/ss_ui/listbox.py":214
  *         for k, v in extra.items():
  *             setattr(ev, k, v)
  *         if payload_key is not None:             # <<<<<<<<<<<<<<
@@ -5040,35 +4963,35 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
   __pyx_t_1 = (__pyx_v_payload_key != Py_None);
   if (__pyx_t_1) {
 
-    /* "simplestart/ss_ui/listbox.py":217
+    /* "simplestart/ss_ui/listbox.py":215
  *             setattr(ev, k, v)
  *         if payload_key is not None:
  *             setattr(ev, payload_key, payload_val)             # <<<<<<<<<<<<<<
  *             # ondrop  event.value  payload selectbox
  *             if payload_key == "drop_data":
 */
-    __pyx_t_9 = PyObject_SetAttr(__pyx_v_ev, __pyx_v_payload_key, __pyx_v_payload_val); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 217, __pyx_L1_error)
+    __pyx_t_9 = PyObject_SetAttr(__pyx_v_ev, __pyx_v_payload_key, __pyx_v_payload_val); if (unlikely(__pyx_t_9 == ((int)-1))) __PYX_ERR(0, 215, __pyx_L1_error)
 
-    /* "simplestart/ss_ui/listbox.py":219
+    /* "simplestart/ss_ui/listbox.py":217
  *             setattr(ev, payload_key, payload_val)
  *             # ondrop  event.value  payload selectbox
  *             if payload_key == "drop_data":             # <<<<<<<<<<<<<<
  *                 ev.value = payload_val
  *         ev = handle_event_data(ev, eventData)
 */
-    __pyx_t_1 = (__Pyx_PyUnicode_Equals(__pyx_v_payload_key, __pyx_mstate_global->__pyx_n_u_drop_data, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 219, __pyx_L1_error)
+    __pyx_t_1 = (__Pyx_PyUnicode_Equals(__pyx_v_payload_key, __pyx_mstate_global->__pyx_n_u_drop_data, Py_EQ)); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 217, __pyx_L1_error)
     if (__pyx_t_1) {
 
-      /* "simplestart/ss_ui/listbox.py":220
+      /* "simplestart/ss_ui/listbox.py":218
  *             # ondrop  event.value  payload selectbox
  *             if payload_key == "drop_data":
  *                 ev.value = payload_val             # <<<<<<<<<<<<<<
  *         ev = handle_event_data(ev, eventData)
  *         user_cb(ev)
 */
-      if (__Pyx_PyObject_SetAttrStr(__pyx_v_ev, __pyx_mstate_global->__pyx_n_u_value, __pyx_v_payload_val) < (0)) __PYX_ERR(0, 220, __pyx_L1_error)
+      if (__Pyx_PyObject_SetAttrStr(__pyx_v_ev, __pyx_mstate_global->__pyx_n_u_value, __pyx_v_payload_val) < (0)) __PYX_ERR(0, 218, __pyx_L1_error)
 
-      /* "simplestart/ss_ui/listbox.py":219
+      /* "simplestart/ss_ui/listbox.py":217
  *             setattr(ev, payload_key, payload_val)
  *             # ondrop  event.value  payload selectbox
  *             if payload_key == "drop_data":             # <<<<<<<<<<<<<<
@@ -5077,7 +5000,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
 */
     }
 
-    /* "simplestart/ss_ui/listbox.py":216
+    /* "simplestart/ss_ui/listbox.py":214
  *         for k, v in extra.items():
  *             setattr(ev, k, v)
  *         if payload_key is not None:             # <<<<<<<<<<<<<<
@@ -5086,7 +5009,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":221
+  /* "simplestart/ss_ui/listbox.py":219
  *             if payload_key == "drop_data":
  *                 ev.value = payload_val
  *         ev = handle_event_data(ev, eventData)             # <<<<<<<<<<<<<<
@@ -5094,9 +5017,9 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
  * 
 */
   __pyx_t_7 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_handle_event_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 221, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_handle_event_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 219, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_eventData)) { __Pyx_RaiseClosureNameError("eventData"); __PYX_ERR(0, 221, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_eventData)) { __Pyx_RaiseClosureNameError("eventData"); __PYX_ERR(0, 219, __pyx_L1_error) }
   __pyx_t_10 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_3))) {
@@ -5114,13 +5037,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_10, (3-__pyx_t_10) | (__pyx_t_10*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 221, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 219, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF_SET(__pyx_v_ev, __pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":222
+  /* "simplestart/ss_ui/listbox.py":220
  *                 ev.value = payload_val
  *         ev = handle_event_data(ev, eventData)
  *         user_cb(ev)             # <<<<<<<<<<<<<<
@@ -5147,12 +5070,12 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
     __pyx_t_2 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_7, __pyx_callargs+__pyx_t_10, (2-__pyx_t_10) | (__pyx_t_10*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 222, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 220, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":207
+  /* "simplestart/ss_ui/listbox.py":205
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):             # <<<<<<<<<<<<<<
@@ -5179,7 +5102,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_12_fire_row_cal
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":224
+/* "simplestart/ss_ui/listbox.py":222
  *         user_cb(ev)
  * 
  *     def wrap_onaction(event):             # <<<<<<<<<<<<<<
@@ -5226,32 +5149,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 224, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 222, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 224, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 222, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_onaction", 0) < (0)) __PYX_ERR(0, 224, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_onaction", 0) < (0)) __PYX_ERR(0, 222, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_onaction", 1, 1, 1, i); __PYX_ERR(0, 224, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_onaction", 1, 1, 1, i); __PYX_ERR(0, 222, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 224, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 222, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("wrap_onaction", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 224, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("wrap_onaction", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 222, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5293,16 +5216,16 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":225
+  /* "simplestart/ss_ui/listbox.py":223
  * 
  *     def wrap_onaction(event):
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)             # <<<<<<<<<<<<<<
  *         idx = None
  *         val = None
 */
-  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_value, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 225, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_value, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 225, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 223, __pyx_L1_error)
   if (!__pyx_t_3) {
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   } else {
@@ -5311,7 +5234,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     goto __pyx_L3_bool_binop_done;
   }
-  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 225, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_INCREF(__pyx_t_2);
   __pyx_t_1 = __pyx_t_2;
@@ -5320,7 +5243,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   __pyx_v_payload = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":226
+  /* "simplestart/ss_ui/listbox.py":224
  *     def wrap_onaction(event):
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)
  *         idx = None             # <<<<<<<<<<<<<<
@@ -5330,7 +5253,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   __Pyx_INCREF(Py_None);
   __pyx_v_idx = Py_None;
 
-  /* "simplestart/ss_ui/listbox.py":227
+  /* "simplestart/ss_ui/listbox.py":225
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)
  *         idx = None
  *         val = None             # <<<<<<<<<<<<<<
@@ -5340,7 +5263,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   __Pyx_INCREF(Py_None);
   __pyx_v_val = Py_None;
 
-  /* "simplestart/ss_ui/listbox.py":228
+  /* "simplestart/ss_ui/listbox.py":226
  *         idx = None
  *         val = None
  *         action = None             # <<<<<<<<<<<<<<
@@ -5350,7 +5273,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   __Pyx_INCREF(Py_None);
   __pyx_v_action = Py_None;
 
-  /* "simplestart/ss_ui/listbox.py":229
+  /* "simplestart/ss_ui/listbox.py":227
  *         val = None
  *         action = None
  *         if isinstance(payload, dict):             # <<<<<<<<<<<<<<
@@ -5360,7 +5283,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   __pyx_t_3 = PyDict_Check(__pyx_v_payload); 
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_ui/listbox.py":230
+    /* "simplestart/ss_ui/listbox.py":228
  *         action = None
  *         if isinstance(payload, dict):
  *             idx = payload.get("index")             # <<<<<<<<<<<<<<
@@ -5374,13 +5297,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u_index};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 230, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 228, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF_SET(__pyx_v_idx, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":231
+    /* "simplestart/ss_ui/listbox.py":229
  *         if isinstance(payload, dict):
  *             idx = payload.get("index")
  *             val = payload.get("value")             # <<<<<<<<<<<<<<
@@ -5394,13 +5317,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u_value};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 231, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 229, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF_SET(__pyx_v_val, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":232
+    /* "simplestart/ss_ui/listbox.py":230
  *             idx = payload.get("index")
  *             val = payload.get("value")
  *             action = payload.get("action")             # <<<<<<<<<<<<<<
@@ -5414,13 +5337,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u_action};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 232, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 230, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF_SET(__pyx_v_action, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":229
+    /* "simplestart/ss_ui/listbox.py":227
  *         val = None
  *         action = None
  *         if isinstance(payload, dict):             # <<<<<<<<<<<<<<
@@ -5429,35 +5352,35 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":233
+  /* "simplestart/ss_ui/listbox.py":231
  *             val = payload.get("value")
  *             action = payload.get("action")
  *         _fire_row_callback(onaction, idx, payload_key="value", payload_val=val, action=action)             # <<<<<<<<<<<<<<
  * 
  *     def wrap_dragenter(event):
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 233, __pyx_L1_error) }
-  if (unlikely(!__pyx_cur_scope->__pyx_v_onaction)) { __Pyx_RaiseClosureNameError("onaction"); __PYX_ERR(0, 233, __pyx_L1_error) }
-  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 233, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 231, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_onaction)) { __Pyx_RaiseClosureNameError("onaction"); __PYX_ERR(0, 231, __pyx_L1_error) }
+  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 231, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_onaction);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_onaction);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_onaction) != (0)) __PYX_ERR(0, 233, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_onaction) != (0)) __PYX_ERR(0, 231, __pyx_L1_error);
   __Pyx_INCREF(__pyx_v_idx);
   __Pyx_GIVEREF(__pyx_v_idx);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 233, __pyx_L1_error);
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 233, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 231, __pyx_L1_error);
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 231, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_key, __pyx_mstate_global->__pyx_n_u_value) < (0)) __PYX_ERR(0, 233, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_val, __pyx_v_val) < (0)) __PYX_ERR(0, 233, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_action, __pyx_v_action) < (0)) __PYX_ERR(0, 233, __pyx_L1_error)
-  __pyx_t_5 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 233, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_key, __pyx_mstate_global->__pyx_n_u_value) < (0)) __PYX_ERR(0, 231, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_val, __pyx_v_val) < (0)) __PYX_ERR(0, 231, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_action, __pyx_v_action) < (0)) __PYX_ERR(0, 231, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 231, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":224
+  /* "simplestart/ss_ui/listbox.py":222
  *         user_cb(ev)
  * 
  *     def wrap_onaction(event):             # <<<<<<<<<<<<<<
@@ -5484,7 +5407,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_14wrap_onaction
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":235
+/* "simplestart/ss_ui/listbox.py":233
  *         _fire_row_callback(onaction, idx, payload_key="value", payload_val=val, action=action)
  * 
  *     def wrap_dragenter(event):             # <<<<<<<<<<<<<<
@@ -5531,32 +5454,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 235, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 233, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 235, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 233, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_dragenter", 0) < (0)) __PYX_ERR(0, 235, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_dragenter", 0) < (0)) __PYX_ERR(0, 233, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_dragenter", 1, 1, 1, i); __PYX_ERR(0, 235, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_dragenter", 1, 1, 1, i); __PYX_ERR(0, 233, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 235, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 233, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("wrap_dragenter", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 235, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("wrap_dragenter", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 233, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5592,42 +5515,42 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_16wrap_dragente
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":236
+  /* "simplestart/ss_ui/listbox.py":234
  * 
  *     def wrap_dragenter(event):
  *         idx = _unpack_index(event)             # <<<<<<<<<<<<<<
  *         _fire_row_callback(ondragenter, idx)
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__unpack_index)) { __Pyx_RaiseClosureNameError("_unpack_index"); __PYX_ERR(0, 236, __pyx_L1_error) }
-  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_2_unpack_index(__pyx_cur_scope->__pyx_v__unpack_index, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 236, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__unpack_index)) { __Pyx_RaiseClosureNameError("_unpack_index"); __PYX_ERR(0, 234, __pyx_L1_error) }
+  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_2_unpack_index(__pyx_cur_scope->__pyx_v__unpack_index, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 234, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_idx = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":237
+  /* "simplestart/ss_ui/listbox.py":235
  *     def wrap_dragenter(event):
  *         idx = _unpack_index(event)
  *         _fire_row_callback(ondragenter, idx)             # <<<<<<<<<<<<<<
  * 
  *     def wrap_dragleave(event):
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 237, __pyx_L1_error) }
-  if (unlikely(!__pyx_cur_scope->__pyx_v_ondragenter)) { __Pyx_RaiseClosureNameError("ondragenter"); __PYX_ERR(0, 237, __pyx_L1_error) }
-  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 237, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 235, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_ondragenter)) { __Pyx_RaiseClosureNameError("ondragenter"); __PYX_ERR(0, 235, __pyx_L1_error) }
+  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 235, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_ondragenter);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_ondragenter);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_ondragenter) != (0)) __PYX_ERR(0, 237, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_ondragenter) != (0)) __PYX_ERR(0, 235, __pyx_L1_error);
   __Pyx_INCREF(__pyx_v_idx);
   __Pyx_GIVEREF(__pyx_v_idx);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 237, __pyx_L1_error);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 237, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 235, __pyx_L1_error);
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 235, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":235
+  /* "simplestart/ss_ui/listbox.py":233
  *         _fire_row_callback(onaction, idx, payload_key="value", payload_val=val, action=action)
  * 
  *     def wrap_dragenter(event):             # <<<<<<<<<<<<<<
@@ -5650,7 +5573,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_16wrap_dragente
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":239
+/* "simplestart/ss_ui/listbox.py":237
  *         _fire_row_callback(ondragenter, idx)
  * 
  *     def wrap_dragleave(event):             # <<<<<<<<<<<<<<
@@ -5697,32 +5620,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 239, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 237, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 239, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 237, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_dragleave", 0) < (0)) __PYX_ERR(0, 239, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_dragleave", 0) < (0)) __PYX_ERR(0, 237, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_dragleave", 1, 1, 1, i); __PYX_ERR(0, 239, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_dragleave", 1, 1, 1, i); __PYX_ERR(0, 237, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 239, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 237, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("wrap_dragleave", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 239, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("wrap_dragleave", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 237, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5758,42 +5681,42 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_18wrap_dragleav
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":240
+  /* "simplestart/ss_ui/listbox.py":238
  * 
  *     def wrap_dragleave(event):
  *         idx = _unpack_index(event)             # <<<<<<<<<<<<<<
  *         _fire_row_callback(ondragleave, idx)
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__unpack_index)) { __Pyx_RaiseClosureNameError("_unpack_index"); __PYX_ERR(0, 240, __pyx_L1_error) }
-  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_2_unpack_index(__pyx_cur_scope->__pyx_v__unpack_index, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 240, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__unpack_index)) { __Pyx_RaiseClosureNameError("_unpack_index"); __PYX_ERR(0, 238, __pyx_L1_error) }
+  __pyx_t_1 = __pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_2_unpack_index(__pyx_cur_scope->__pyx_v__unpack_index, __pyx_v_event); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 238, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_idx = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":241
+  /* "simplestart/ss_ui/listbox.py":239
  *     def wrap_dragleave(event):
  *         idx = _unpack_index(event)
  *         _fire_row_callback(ondragleave, idx)             # <<<<<<<<<<<<<<
  * 
  *     def wrap_itemdrop(event):
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 241, __pyx_L1_error) }
-  if (unlikely(!__pyx_cur_scope->__pyx_v_ondragleave)) { __Pyx_RaiseClosureNameError("ondragleave"); __PYX_ERR(0, 241, __pyx_L1_error) }
-  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 241, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 239, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_ondragleave)) { __Pyx_RaiseClosureNameError("ondragleave"); __PYX_ERR(0, 239, __pyx_L1_error) }
+  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 239, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_ondragleave);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_ondragleave);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_ondragleave) != (0)) __PYX_ERR(0, 241, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_ondragleave) != (0)) __PYX_ERR(0, 239, __pyx_L1_error);
   __Pyx_INCREF(__pyx_v_idx);
   __Pyx_GIVEREF(__pyx_v_idx);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 241, __pyx_L1_error);
-  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 241, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 239, __pyx_L1_error);
+  __pyx_t_2 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 239, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":239
+  /* "simplestart/ss_ui/listbox.py":237
  *         _fire_row_callback(ondragenter, idx)
  * 
  *     def wrap_dragleave(event):             # <<<<<<<<<<<<<<
@@ -5816,7 +5739,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_18wrap_dragleav
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/listbox.py":243
+/* "simplestart/ss_ui/listbox.py":241
  *         _fire_row_callback(ondragleave, idx)
  * 
  *     def wrap_itemdrop(event):             # <<<<<<<<<<<<<<
@@ -5864,32 +5787,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 243, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 241, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 243, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 241, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_itemdrop", 0) < (0)) __PYX_ERR(0, 243, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "wrap_itemdrop", 0) < (0)) __PYX_ERR(0, 241, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_itemdrop", 1, 1, 1, i); __PYX_ERR(0, 243, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("wrap_itemdrop", 1, 1, 1, i); __PYX_ERR(0, 241, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 243, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 241, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("wrap_itemdrop", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 243, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("wrap_itemdrop", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 241, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5934,16 +5857,16 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_7listbox___pyx_scope_struct__listbox *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/listbox.py":249
+  /* "simplestart/ss_ui/listbox.py":247
  *          ondropevent.index=event.drop_data=tag  drag_data
  *         """
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)             # <<<<<<<<<<<<<<
  *         idx = None
  *         drop_data = None
 */
-  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_value, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 249, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_value, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 249, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 247, __pyx_L1_error)
   if (!__pyx_t_3) {
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   } else {
@@ -5952,7 +5875,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     goto __pyx_L3_bool_binop_done;
   }
-  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 249, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_data, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_INCREF(__pyx_t_2);
   __pyx_t_1 = __pyx_t_2;
@@ -5961,7 +5884,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
   __pyx_v_payload = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":250
+  /* "simplestart/ss_ui/listbox.py":248
  *         """
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)
  *         idx = None             # <<<<<<<<<<<<<<
@@ -5971,7 +5894,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
   __Pyx_INCREF(Py_None);
   __pyx_v_idx = Py_None;
 
-  /* "simplestart/ss_ui/listbox.py":251
+  /* "simplestart/ss_ui/listbox.py":249
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)
  *         idx = None
  *         drop_data = None             # <<<<<<<<<<<<<<
@@ -5981,7 +5904,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
   __Pyx_INCREF(Py_None);
   __pyx_v_drop_data = Py_None;
 
-  /* "simplestart/ss_ui/listbox.py":252
+  /* "simplestart/ss_ui/listbox.py":250
  *         idx = None
  *         drop_data = None
  *         if isinstance(payload, dict):             # <<<<<<<<<<<<<<
@@ -5991,7 +5914,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
   __pyx_t_3 = PyDict_Check(__pyx_v_payload); 
   if (__pyx_t_3) {
 
-    /* "simplestart/ss_ui/listbox.py":253
+    /* "simplestart/ss_ui/listbox.py":251
  *         drop_data = None
  *         if isinstance(payload, dict):
  *             idx = payload.get("i")             # <<<<<<<<<<<<<<
@@ -6005,13 +5928,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u_i};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 253, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 251, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF_SET(__pyx_v_idx, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":254
+    /* "simplestart/ss_ui/listbox.py":252
  *         if isinstance(payload, dict):
  *             idx = payload.get("i")
  *             drop_data = payload.get("d")             # <<<<<<<<<<<<<<
@@ -6025,13 +5948,13 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_mstate_global->__pyx_n_u_d};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 254, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 252, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF_SET(__pyx_v_drop_data, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":252
+    /* "simplestart/ss_ui/listbox.py":250
  *         idx = None
  *         drop_data = None
  *         if isinstance(payload, dict):             # <<<<<<<<<<<<<<
@@ -6040,7 +5963,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
 */
   }
 
-  /* "simplestart/ss_ui/listbox.py":255
+  /* "simplestart/ss_ui/listbox.py":253
  *             idx = payload.get("i")
  *             drop_data = payload.get("d")
  *         try:             # <<<<<<<<<<<<<<
@@ -6056,19 +5979,19 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
     __Pyx_XGOTREF(__pyx_t_7);
     /*try:*/ {
 
-      /* "simplestart/ss_ui/listbox.py":256
+      /* "simplestart/ss_ui/listbox.py":254
  *             drop_data = payload.get("d")
  *         try:
  *             idx = int(idx)             # <<<<<<<<<<<<<<
  *         except (TypeError, ValueError):
  *             idx = None
 */
-      __pyx_t_1 = __Pyx_PyNumber_Int(__pyx_v_idx); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 256, __pyx_L6_error)
+      __pyx_t_1 = __Pyx_PyNumber_Int(__pyx_v_idx); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 254, __pyx_L6_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF_SET(__pyx_v_idx, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "simplestart/ss_ui/listbox.py":255
+      /* "simplestart/ss_ui/listbox.py":253
  *             idx = payload.get("i")
  *             drop_data = payload.get("d")
  *         try:             # <<<<<<<<<<<<<<
@@ -6084,7 +6007,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-    /* "simplestart/ss_ui/listbox.py":257
+    /* "simplestart/ss_ui/listbox.py":255
  *         try:
  *             idx = int(idx)
  *         except (TypeError, ValueError):             # <<<<<<<<<<<<<<
@@ -6095,7 +6018,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
     if (__pyx_t_8) {
       __Pyx_ErrRestore(0,0,0);
 
-      /* "simplestart/ss_ui/listbox.py":258
+      /* "simplestart/ss_ui/listbox.py":256
  *             idx = int(idx)
  *         except (TypeError, ValueError):
  *             idx = None             # <<<<<<<<<<<<<<
@@ -6108,7 +6031,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
     }
     goto __pyx_L8_except_error;
 
-    /* "simplestart/ss_ui/listbox.py":255
+    /* "simplestart/ss_ui/listbox.py":253
  *             idx = payload.get("i")
  *             drop_data = payload.get("d")
  *         try:             # <<<<<<<<<<<<<<
@@ -6129,34 +6052,34 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_7listbox_20wrap_itemdrop
     __pyx_L11_try_end:;
   }
 
-  /* "simplestart/ss_ui/listbox.py":259
+  /* "simplestart/ss_ui/listbox.py":257
  *         except (TypeError, ValueError):
  *             idx = None
  *         _fire_row_callback(ondrop, idx, payload_key="drop_data", payload_val=drop_data)             # <<<<<<<<<<<<<<
  * 
  *     res = vuetify('''
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 259, __pyx_L1_error) }
-  if (unlikely(!__pyx_cur_scope->__pyx_v_ondrop)) { __Pyx_RaiseClosureNameError("ondrop"); __PYX_ERR(0, 259, __pyx_L1_error) }
-  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 259, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v__fire_row_callback)) { __Pyx_RaiseClosureNameError("_fire_row_callback"); __PYX_ERR(0, 257, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_ondrop)) { __Pyx_RaiseClosureNameError("ondrop"); __PYX_ERR(0, 257, __pyx_L1_error) }
+  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 257, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_ondrop);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_ondrop);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_ondrop) != (0)) __PYX_ERR(0, 259, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_cur_scope->__pyx_v_ondrop) != (0)) __PYX_ERR(0, 257, __pyx_L1_error);
   __Pyx_INCREF(__pyx_v_idx);
   __Pyx_GIVEREF(__pyx_v_idx);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 259, __pyx_L1_error);
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 259, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_idx) != (0)) __PYX_ERR(0, 257, __pyx_L1_error);
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 257, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_key, __pyx_mstate_global->__pyx_n_u_drop_data) < (0)) __PYX_ERR(0, 259, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_val, __pyx_v_drop_data) < (0)) __PYX_ERR(0, 259, __pyx_L1_error)
-  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 259, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_key, __pyx_mstate_global->__pyx_n_u_drop_data) < (0)) __PYX_ERR(0, 257, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_payload_val, __pyx_v_drop_data) < (0)) __PYX_ERR(0, 257, __pyx_L1_error)
+  __pyx_t_9 = __Pyx_PyObject_Call(__pyx_cur_scope->__pyx_v__fire_row_callback, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 257, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_9);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":243
+  /* "simplestart/ss_ui/listbox.py":241
  *         _fire_row_callback(ondragleave, idx)
  * 
  *     def wrap_itemdrop(event):             # <<<<<<<<<<<<<<
@@ -6689,93 +6612,93 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_listbox(CYTHON_UNUSED Py
   __pyx_cur_scope->__pyx_v__dispatch_if_new = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":196
+  /* "simplestart/ss_ui/listbox.py":194
  *         onchange(raw_event)
  * 
  *     def wrap_change(event):             # <<<<<<<<<<<<<<
  *         """v-list v-model selectable """
  *         e = _build_event(event)
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_9wrap_change, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_change, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 196, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_9wrap_change, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_change, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 194, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_wrap_change = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":201
+  /* "simplestart/ss_ui/listbox.py":199
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def wrap_item_click(event):             # <<<<<<<<<<<<<<
  *         """   v-list-item @click  selectable """
  *         ind = _unpack_index(event)
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_11wrap_item_click, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_item_click, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 201, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_11wrap_item_click, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_item_click, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 199, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_wrap_item_click = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":207
+  /* "simplestart/ss_ui/listbox.py":205
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):             # <<<<<<<<<<<<<<
  *         if user_cb is None:
  *             return
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_13_fire_row_callback, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals__fire_row_callbac_2, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 207, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_13_fire_row_callback, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals__fire_row_callbac_2, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 205, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_1, __pyx_mstate_global->__pyx_tuple[2]);
   __Pyx_GIVEREF(__pyx_t_1);
   __pyx_cur_scope->__pyx_v__fire_row_callback = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":224
+  /* "simplestart/ss_ui/listbox.py":222
  *         user_cb(ev)
  * 
  *     def wrap_onaction(event):             # <<<<<<<<<<<<<<
  *         payload = getattr(event, "value", None) or getattr(event, "data", None)
  *         idx = None
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_15wrap_onaction, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_onaction, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 224, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_15wrap_onaction, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_onaction, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 222, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_wrap_onaction = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":235
+  /* "simplestart/ss_ui/listbox.py":233
  *         _fire_row_callback(onaction, idx, payload_key="value", payload_val=val, action=action)
  * 
  *     def wrap_dragenter(event):             # <<<<<<<<<<<<<<
  *         idx = _unpack_index(event)
  *         _fire_row_callback(ondragenter, idx)
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_17wrap_dragenter, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_dragenter, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 235, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_17wrap_dragenter, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_dragenter, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 233, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_wrap_dragenter = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":239
+  /* "simplestart/ss_ui/listbox.py":237
  *         _fire_row_callback(ondragenter, idx)
  * 
  *     def wrap_dragleave(event):             # <<<<<<<<<<<<<<
  *         idx = _unpack_index(event)
  *         _fire_row_callback(ondragleave, idx)
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_19wrap_dragleave, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_dragleave, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 239, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_19wrap_dragleave, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_dragleave, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 237, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_wrap_dragleave = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":243
+  /* "simplestart/ss_ui/listbox.py":241
  *         _fire_row_callback(ondragleave, idx)
  * 
  *     def wrap_itemdrop(event):             # <<<<<<<<<<<<<<
  *         """
  *          list-item  @drop
 */
-  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_21wrap_itemdrop, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_itemdrop, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 243, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_7listbox_7listbox_21wrap_itemdrop, 0, __pyx_mstate_global->__pyx_n_u_listbox_locals_wrap_itemdrop, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_listbox, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 241, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_wrap_itemdrop = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":261
+  /* "simplestart/ss_ui/listbox.py":259
  *         _fire_row_callback(ondrop, idx, payload_key="drop_data", payload_val=drop_data)
  * 
  *     res = vuetify('''             # <<<<<<<<<<<<<<
@@ -6783,28 +6706,28 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_listbox(CYTHON_UNUSED Py
  *       <v-sheet :width="data.width || 300" :border="data.border !== false" :elevation="data.elevation" :style="{ '--v-shadow-color': data.shadow_rgb }">
 */
   __pyx_t_4 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_vuetify); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 261, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_vuetify); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 259, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
 
-  /* "simplestart/ss_ui/listbox.py":387
+  /* "simplestart/ss_ui/listbox.py":385
  *       </div>
  *     ''', data=data, eventData=eventData, handlers={
  *         "mychange": wrap_change,             # <<<<<<<<<<<<<<
  *         "itemclick": wrap_item_click if onchange else None,
  *         "myaction": wrap_onaction if onaction else None,
 */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(6); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 387, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(6); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 385, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_mychange, __pyx_v_wrap_change) < (0)) __PYX_ERR(0, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_mychange, __pyx_v_wrap_change) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/listbox.py":388
+  /* "simplestart/ss_ui/listbox.py":386
  *     ''', data=data, eventData=eventData, handlers={
  *         "mychange": wrap_change,
  *         "itemclick": wrap_item_click if onchange else None,             # <<<<<<<<<<<<<<
  *         "myaction": wrap_onaction if onaction else None,
  *         "rowdragenter": wrap_dragenter,
 */
-  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onchange); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 388, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onchange); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 386, __pyx_L1_error)
   if (__pyx_t_6) {
     __Pyx_INCREF(__pyx_v_wrap_item_click);
     __pyx_t_7 = __pyx_v_wrap_item_click;
@@ -6812,17 +6735,17 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_listbox(CYTHON_UNUSED Py
     __Pyx_INCREF(Py_None);
     __pyx_t_7 = Py_None;
   }
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_itemclick, __pyx_t_7) < (0)) __PYX_ERR(0, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_itemclick, __pyx_t_7) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":389
+  /* "simplestart/ss_ui/listbox.py":387
  *         "mychange": wrap_change,
  *         "itemclick": wrap_item_click if onchange else None,
  *         "myaction": wrap_onaction if onaction else None,             # <<<<<<<<<<<<<<
  *         "rowdragenter": wrap_dragenter,
  *         "rowdragleave": wrap_dragleave,
 */
-  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onaction); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 389, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onaction); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 387, __pyx_L1_error)
   if (__pyx_t_6) {
     __Pyx_INCREF(__pyx_v_wrap_onaction);
     __pyx_t_7 = __pyx_v_wrap_onaction;
@@ -6830,35 +6753,35 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_listbox(CYTHON_UNUSED Py
     __Pyx_INCREF(Py_None);
     __pyx_t_7 = Py_None;
   }
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_myaction, __pyx_t_7) < (0)) __PYX_ERR(0, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_myaction, __pyx_t_7) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":390
+  /* "simplestart/ss_ui/listbox.py":388
  *         "itemclick": wrap_item_click if onchange else None,
  *         "myaction": wrap_onaction if onaction else None,
  *         "rowdragenter": wrap_dragenter,             # <<<<<<<<<<<<<<
  *         "rowdragleave": wrap_dragleave,
  *         "itemdrop": wrap_itemdrop,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_rowdragenter, __pyx_v_wrap_dragenter) < (0)) __PYX_ERR(0, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_rowdragenter, __pyx_v_wrap_dragenter) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/listbox.py":391
+  /* "simplestart/ss_ui/listbox.py":389
  *         "myaction": wrap_onaction if onaction else None,
  *         "rowdragenter": wrap_dragenter,
  *         "rowdragleave": wrap_dragleave,             # <<<<<<<<<<<<<<
  *         "itemdrop": wrap_itemdrop,
  *     })
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_rowdragleave, __pyx_v_wrap_dragleave) < (0)) __PYX_ERR(0, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_rowdragleave, __pyx_v_wrap_dragleave) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/listbox.py":392
+  /* "simplestart/ss_ui/listbox.py":390
  *         "rowdragenter": wrap_dragenter,
  *         "rowdragleave": wrap_dragleave,
  *         "itemdrop": wrap_itemdrop,             # <<<<<<<<<<<<<<
  *     })
  * 
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_itemdrop, __pyx_v_wrap_itemdrop) < (0)) __PYX_ERR(0, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_itemdrop, __pyx_v_wrap_itemdrop) < (0)) __PYX_ERR(0, 385, __pyx_L1_error)
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_3))) {
@@ -6873,24 +6796,24 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_7listbox_listbox(CYTHON_UNUSED Py
   #endif
   {
     PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 3 : 0)] = {__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_div_style_display_inline_block};
-    __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(3); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 261, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(3); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 259, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_data, __pyx_cur_scope->__pyx_v_data, __pyx_t_7, __pyx_callargs+2, 0) < (0)) __PYX_ERR(0, 261, __pyx_L1_error)
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_eventData, __pyx_cur_scope->__pyx_v_eventData, __pyx_t_7, __pyx_callargs+2, 1) < (0)) __PYX_ERR(0, 261, __pyx_L1_error)
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_handlers, __pyx_t_2, __pyx_t_7, __pyx_callargs+2, 2) < (0)) __PYX_ERR(0, 261, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_data, __pyx_cur_scope->__pyx_v_data, __pyx_t_7, __pyx_callargs+2, 0) < (0)) __PYX_ERR(0, 259, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_eventData, __pyx_cur_scope->__pyx_v_eventData, __pyx_t_7, __pyx_callargs+2, 1) < (0)) __PYX_ERR(0, 259, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_handlers, __pyx_t_2, __pyx_t_7, __pyx_callargs+2, 2) < (0)) __PYX_ERR(0, 259, __pyx_L1_error)
     __pyx_t_1 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_7);
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 261, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 259, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_GIVEREF(__pyx_t_1);
   __pyx_cur_scope->__pyx_v_res = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/listbox.py":395
+  /* "simplestart/ss_ui/listbox.py":393
  *     })
  * 
  *     return res             # <<<<<<<<<<<<<<
@@ -8187,14 +8110,14 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[1]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[1]);
 
-  /* "simplestart/ss_ui/listbox.py":207
+  /* "simplestart/ss_ui/listbox.py":205
  *         _dispatch_if_new(e, raw_event=event)
  * 
  *     def _fire_row_callback(user_cb, index, payload_key=None, payload_val=None, **extra):             # <<<<<<<<<<<<<<
  *         if user_cb is None:
  *             return
 */
-  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(2, Py_None, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 207, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(2, Py_None, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 205, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[2]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[2]);
 
@@ -8238,25 +8161,25 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 13; } index[] = {{0},{13},{32},{21},{34},{19},{19},{13},{23},{20},{17},{12},{37},{14},{39},{29},{23},{17},{17},{28},{25},{25},{17},{12},{11},{27},{20},{48},{1},{1},{7},{6833},{6},{2},{9},{9},{28},{13},{2},{14},{20},{4},{6},{13},{3},{18},{4},{4},{6},{12},{8},{8},{6},{19},{17},{9},{18},{6},{7},{1},{4},{7},{17},{16},{7},{7},{3},{4},{9},{10},{9},{1},{9},{2},{5},{9},{6},{5},{18},{8},{3},{17},{8},{14},{16},{16},{1},{3},{3},{5},{3},{13},{9},{8},{5},{1},{3},{6},{5},{4},{11},{5},{4},{7},{30},{29},{41},{47},{33},{49},{35},{30},{28},{31},{31},{32},{30},{30},{8},{11},{8},{13},{4},{10},{9},{4},{11},{8},{9},{9},{8},{8},{8},{4},{3},{6},{8},{8},{11},{11},{6},{3},{7},{6},{7},{11},{11},{3},{10},{11},{12},{9},{8},{3},{12},{12},{8},{9},{12},{10},{10},{10},{25},{7},{17},{14},{13},{3},{8},{5},{4},{5},{3},{4},{13},{7},{1},{3},{5},{6},{7},{5},{11},{14},{14},{15},{13},{13},{1},{512},{37},{111},{109},{114},{22},{128},{20},{31},{207},{116}};
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (4222 bytes) */
-const char* const cstring = "BZh91AY&SYkZ\240L\000\004\226\177\377\377\377\377\377\177\377\377\377\377w\377\373\277\377\377\376\377\377\367\376\177\317\373\375\300@@@W\340\300\000`\020\016>\213pV\245\267+\273\001\215\334*RH\355\210\225\024\224EJ\246\331(\242\355\0003\333\r\020\210i)\372\031\0057\220\236\247\252oF\251\352~\320\231\244i\223)\350\324#\324zG\204\305\014\324h\362\236\223jz\231\017CQ\275M@\321\346\250\364\232i\210=\032\236\240\362\206\322\007\250\323\324=#\324\374\2504D\320d\320\t\246\223\322OM(\332=S\322\r\244\332a!\210m\023A\240\031\000\000i\211\246@\310\304`\324\014\023\010\032\006\200\323!\220\323A\211\241\224\364L\2311\030\215\032b\006\232b\032\032\003FM\000\310hi\246\200d\006\231\000\000\000\000\r2h\310\320\031\006\215\003 \000\007\250\t\021\010\320SA\2445O\364\320\215I\345=S\3652\236M\224e\032\036\233T\030OH\320\036\241\243M\000\0320\200\032\000\000\032dd\006@\323@\000\311\240\002\r\032\032\000h4\320\006C@\323M\032\030M\000\311\2404\00041\0314\311\200#\023\020\001\240i\220\3100\215\001\243&\200\000\000\221\"\023\t\240&!12\237\222\247\264FS#\321\246\232512\001\220\032i\240h\000\000\000\000\000\320\000\000\000\000\000\000\026\016&\270\252\200\250I\202\263\313g/\024F\014:\333\203\307\241\247\365\237\\\026\240N\332\023\370\030Sp\017\364\320Rj\276P\032\177\263\305X/\271%\033\377\371*\201\300\251\322\202\010\320\251\232\315\211\264\230\333C`6\233\0000\004\255k\244\367\006\006\364Q\257t\327A\370\320\272$D\n\006\307\t~\004 \217=\220!\207\277\376\031\2214\377\025\253\260\355\337\270\367m\270>o\320\203\002h\235\321t\350\316#.cT$Fu\243KlM\2417a\005\274\225\2029\271\343w\251\016}7\252\321\032\346$\244W\203t\252\273\2165\025P\244\245#V\226y\2438<\307=0i%r2\310\274\016\025\351\236\302\212\257\245\303\271\302cAJ\310\356I\341\267\014\254_\0338K\227\322\2050\200\300\221A\216j\346\314d\177j\373\n\262\200\204\214\340$\267\275\252\367\376\350\342\331F\377w\337\037\023\315\306\217\035)BB\022\232#!81P\005\323\247Z\014\303\020\342\272\016F\315a<'\200\2518\014W\207I\255\260\250\235UO8\022Cw6\251N""\002\3347U\n$\023\365\242\214\275\320\220\\0ne\343G\036=\204\035\016YC\324\370\212dE\033n\taD\310Bh\207\306~V\017,\214\232[\314!\017\223BDR\004F_\3048\001\244+\n\246i134\336\214\337'\350\315P\313vz\347\356\001\271\263\363\365y\205\307H\260\026\t\n\316T\2417\231\023\264T\354\351\277\367\250@\301\340W\231p\242km&\350)\343;\372\234\226\33013L\320\n\262\245fam\263p:V\234\022\310\2743H6\365,!\226\372\"#\016\0034\372\253n\261\313\347'\n\205\0373W*\232'\202\017|b>\020\337\254\225\220\223\241V\355\246%i\004\000\203H\nC\363\315x\203\263q\\\263\326\022\352\240\327\240\262M8y\330\222\227\010\3538bc\267q\223\256\215rf\310\256\340\305\010\236\352\243w\031\256\215\256u\327\010A\273\370\270\2272\\\036\037\227\337\207\027Xl\314\245\340\224\364\000\270\016\002\013\225\307\205\274x\266)\256\335\223\007\202\3723\321\013DN,c[f\211\004\246d\301|\026H\n\205`\311ff\034\241\224\220\324\004\016\007\0165\375L\350\3335q\006\331\205,;2@x\006\025\322d\303\264\016z\222\0318\354H\240\242f\037E\257\307\0324\254o\241\271\246\014\322\313\322\332X\346p\363\373R\2403\261\214\374\031\210\202\003\245\200\311\203\355\t)\t7.U\336\363\023\260\035\320\356#\312\312l3\036(A \243\202\013.\245\023\241\033\017\002\017/\021\265\213\335\366\362\003\207d\324\362\0100M\304tV\263\340\022@l\224\013\2724H\025c&*z4LD\332\241`\352I\006\341\321\303~\262\263\0278]}\334\316\000\265\262\343\022\362}\230\035\2041\247\261\031\"P\316&\211\274\024\354\274\010\2526\260\240\306R\236\204\362\262\243A\200\270\313\321aH4\247\203\004n'`_\2600c0\001]X\305\276\267\216\345\030\255\201\264\203\237F\210kJ\356\305\261\207q\334\255\353\337y\271u3\321\367\027\223\271\352\003\303\353\021\344\213\316\017*dnX\374q\343e$w\324\340\232X\225\217\211\220\374\252\235\204\330\235\250:\363\317\000\361K\246`\222y\362\273\005l\267\265\225\250Q\004\026\205\002\025\215\341\256\033\006\315\254\324U\302)\263Y\001P\252\331)\026\345\r\202&\030b!\343\033u\323\347pe)\224\240:\372v\246\267U\262t&\033-<b\354q+/\027\233'\013\237\014(L\177|\271}F~o\026\317\265\364""\375\017\\P&\334\225\253\033\303o\260\266\027w\213G\254@QVrj\017\272e\346&\361\215m\201~\317g\332-\2156\r\277g\322n73\177B;\235U\265\236\370\355\332\350\227\323\005\231x\202\205\240\226\210\230\"\226.\235\227Qc%C\031Uk8Z\312\264\222\0366\223|\0020v\272\312\373\017\277>\217\307\203c\324\361w\237\326W|m0\245y\347\222\267\326\307\242\3253\335\237\235M%\331\262z&v\366;H\t:[v\210\250\216\346\316\242\307q,?#\346t[M<\344n\017U\347K\217\332sIj\"\2214\242\226N\377\320\343\277{y~\n\204\257\316\334m\224W\264\371\300\361FR\215\006\331\236\324\203\016\022r\002\203o=E7\273\330\311x\351\020\005\230\313\271g!\363`tR\252\350\030\362d\330\265\271\263}\260\353\007}\356*\263\323T\nr\234a7\263R\224\024;G\022\245\262\206\024\267\261\023=\304\341\014\014\210-A\034w\263Q\020P\031\261\236\272\370\262/\376&V\353\245}M\210\322S\024\241*\3348\001u\334\260\374\\\320\352\006\313\272\262s*\306\022\323\324:o\025H\337ZE\177\304\202pB\364\260\326\366:\261\323}\010s~\002\216\211\204\302J\324N\272\253u\023\010F\312,\265\231\326\256\270\027\226\370\036\177B\262\241\206f\0038\r3\256f \321\017\221`b\022jYez\032\034\022L\225\213Pu\300\340\265z\r5O\333\207\245\301(\021\257\035\227\350\2565\257\020b\003\227\033\033\307\304h\225\006\006}\271]\266A\275<v\314x\323\372s\227\262{s?U\270&xW`h\010\344\234\211~#e\r\350>\226\236\306P\035*\004T\026g\014\267\201\276\346X\267!\013>%\235\332\206\n\304t\321\217I\224\245Ia\204\232\013U\310#\263\036[\020\206\361\000\332\264VJ\215)\2428s\206<\313Pt\307\034H\316#kqf\303\211s9\026\262;>\224.\201\320d\312iM\246\274\357%p\026%\177+\032%\034\213\021\031u\314\021\031\252\321J\301\300 \267ZX\005Ges\367\365\3657\255\220\312 <\265\305>\nqg\235\324\215OY\2269\274\272\266S\274\262as\2016S\002\204\233fZ\303\273\235\232\t\374tF\200\252\2112\272\343\027\025\265?\033n\016r-\261%.|\262\\\210\236$\231K\0246\031\005\020\215\r1\204&U\034\275\024H\266\014\217@\215}8\201\245@h\336\262\236P\214\354\034(}D(M\303\367R\242b[rL8\202\213\207\300\373\234[\205\301\031\271=.\321\332\323\257\224\254\201""\214\206\340Y\037\253\302\261\346\277\301Gx\214\334\035\205\366\230,(\2547\307MUp\272\234\241\304\234\234\242U_\026h\3273\005H\251;\254(\214\202\320\370y\274\260\344\340\330\326\373l;\354<\276\354k\333\201\213\361\013\034\216\227q\016\225\232\025\305\2739:\301\365*\330\225-\014\352\364\003\225\320QK\254\265\320\266\215\265YSI\242n\204A\2328\014\021\243\243\272\245a\024\227\217\002\212\324\016g\022#\231\333\303\036\2678\360\264\037\000\302\212\006\231\206\300\204\210R\220\327\036*\360!Y+?\213\t>\267\336*&\226\240\037\032\315=D\206*\261 \356\203_/\254\317\242\254:\301\345HFF\031\2305\242\020\215U\270\277\333H\035\242\306\013\233\225\032\204&1\252\000\313\353\317\261j\321P\355b#EJR\340a\221\\\243\006G\013\305'\332\\\344\315[K\212%\032B\302\273,\2257\222p\0061\034\010\254\225\330p\003f9\270\245\"\231\332\255\036\3749y\263\315\311\2539\227\205\323\257\022:\225\215\245\336Dd\211\363\256h\251xc\220\346\246\000\366\241s\362\222\r7\035\266S:\245\355\362\261N\016\022\212\005w[\212\263R\260W\3239\214\233 \006B+\254\225\010\235\000E1\215c\312*JjPv\273\272C\201\031 !k\332R\303D\266\t\320Z\341\266\235\354ik\203'z(F\013\023\252\007\342 ;\273\355\260\361G\032\350\020m\322\357\232\0322<4\237\006\035a\264\\\327K\004\216\312\327\267\274.Dq)\336c\010\322Xnjv\354\332Z$v\370\204Y\344\240\207qn\3651\024 \t\344\026\225|\250\302\353!\244/\006\323?\"\016\205-\264L(c!\270R3L\227M\351\216)\027\224\221\315|\032\225h\023F0P\230@\214\233\016\257Wo\305jHT\227\357\030\357\225\tZ\311v\321\331rp\033\242oJi\241>a\001%e\216\215\025\201l\244\222`su\254\272S@\3045\210\023t\271\014\031\257W+Z\306\321\211\000\230[\325\255\213\tY\016\301\277\256W\020\203f\234\224\350h\302\325\317\233I\253@\365\325\243\027\032\335\243\037)\313/g]\366hFS\266 \212\330\022f\245\332 5i\022\300-\335\272\204\025\264\326\355\250\220\212&\212\232\233\330\322\343i\214\036\230\022\357\332\000\271\323\241\356\360(\030\344`\034x\270\243\013\352\267<\n)\302\343#\022%\336\363\264\251\n\273\306D\274`\325\205\262\350\365\347\177b1\022\324""\215e-\221B\257\207\2579\274s\255\214\255\226\016, \t1\022\320=\222\236P\204RT\243\254ui\340@\266\3633\222w\300\242\245\360\212\t\241\260\204\244\242P\306!\215\016\311\220H\024S\355)\007\033\246\004\002\261(\202\260\2244Ji\02306\205\014\026\202\355a\023[j\260\321k\335\204\003}\344\030\227{\025\233\273\207z\304\321q\002.O\256j\030\323h\0304\363M\311nNE\214\262'\223\214\252\243\004\027\264^r\223 \342\352U-}\355w\246\332h\013Y{\316\026\r\02442\n\205\207\270V\250ByX\367\255U\213.\2358\265bJ\321\235b\214\275%\335\327Ff\361Q0\240\222\002\r8D\032\256w\333\371\330G3\240\330\215\314\3020\030\321\276\215\274\312\026\036(\267\206\351\331\343\307ZRT\321\326\332%]PQ\275\266))\033:#\267\326p\372\354`9\027\\\0371LN&}\200}\267\271\372\233c\350\263\312^P\275j\363\374\277>!\223I\205\024\216\301\260i\246\r\263d(m\270i\034\314\227 c\033A\014\2064s\331&\302\016_Ph\tuI\365\240\267c\020EXs\2477Rw\351\270\262\357\243\244\014=Z\264\2219t\034\316'\024+\005\307-\3272\212\023\311\220\021&Z+j8\025\252\356'\177\032.\014\267\225\3423\260\250\024\006RV\356\366u20(K}\222\262\326\014\317\216,\321\344 'U\211\307TK\3171A5\307\206\351w\3638\316\225\266\330^\334)P\341\203\034gU75\253\250e4\022\3100\240\025\026\026T\326\rq\002\254.\r\000\274\023`\2377\312\334\301\017\320D\215\254=9\323n\253\026\343\021]#! \333\2507-\302a\232F\324\r\214\215\016\"o\227r\344\363\307\231\244-\274tv\210m1\263\212\211m\245\205\333\244\263\007\311.\206\342\214*\246B\363\200\341\3120\032&\221x\207]R\020\332\226\001 \210\201W\024Q4\263\260*\023\203\261\006\204\215IiJ\022\272\260Y\2336\321\247j[f\363a\177]9c\266\215\r\231\026F\220\330\346\234\001\245\321\202\336w\323\271\363\272\270\034\326\222V-e\202\311\002\314\\}\255\2471\230\251]-\276\373\246\215d\231\025\337\025W\013\022\n\345\225\301]f3\0220\010(\301\245\335\303\306\270\327S\n\014G\317\265.ZY\022\220\372\257Fq\255\332\322\332]\213\317#|}\222Z\022\254\351\355\242\251\232:s\337\230\026\352\325\253\241\273j7v-\234\220\241>j\237\177D\023(\242I\367\360\246\211\241\267\326\342E""\2129awl\337\221\321\323Tfi\310\001`\3126\265\014\226\322O\205)\204\334\246\344\034\\:M5$T\325L\037T\224\203^3s\026\247\233\222\312\335j\274\034\307C\310\341\334\371/\234\006\006W\t))\026q\312m\264\005&\275V\315\247^K\321#\274\240\273\256\n\334\250\244A\201h\224\203\007\033\245O\314\355\244i\323\345s\236\274=\203(V\025(\276\202\252=\302*\247\177\336\210\206\304L\371\222\254\232\rK\303\343\030D\026A=6\253\333\303\231>O\305d\236N-\375<\375\216\340\332\335\316\376\214n\377\266{L9y\360\362\247 \0036\320\333G\301\027}\324\017\t\215\035\323\013\362\014?\301|\277\344\371\224\020\373?SU\022\370to\257\207P\305\024\242\024\016*\344%\030\347Q:I\336\244\202L\010\350\210`5\317@\242\014j&'Det\272F\002MC\214\204p\274\201\234e$\036\030p\002G\265,\030>\257dus\311\nI\204f\017\220\307Z5\353\206\341td(E.\366\274r\2207 \366;\241I\376K+<;\034\303\036\272:$\227rPd\024\320\314hI \222\366\021\305\372\003CP\031\231\353\tD\203\030\271\"\354\244\366e\240-\332\031\022\311DW:dz\275d\2454\245\336(\270\001o\246q`\315\353\315\003[J\362o\266b|\377\252\364\250\372b\373\261A\027\313\034\302\231\273\204/H\370#\314)C\200r\312\356\353E\032\323\002\230\355\335\362\004\275\031wr\365\3201\004\317>U\323Eur\215\374\215\020\324|5-\0169\347\004\\\014-x\214\262\374|\360\363{\264\317\n0Xd\3679\215\206\306Z\002\3773Fx\330\343-\237~F\320N^\2660\325\215\215\246490\313\343\371m\255p|Q\200\357\355\264\262\020\n\021m\241{,\241\177g\304\017g\361\257\237\025\346{\356\377\237\263)\364\234J\366n7\237\226\340\376$/q\323\210\"xq\0144'yN\335\323\002\327\374\345\330\035\272\302\241\005\030@\032[\200\305wi\340\303\331\330\2358f\362\274|\233\017&z\207Cf\337\207\303\307\0231q\352\240\244 \323U\254O\233.+1J8v\253\2550\254r:X\373\230\306\226e\346\3250\306\370\327\030\244N\026x\021l&\330\0240\302pd\323\334\314\271pN07\177\326\212\337\007|#\026\354$\021\002\265\245\357\003/\247\354\235\013\344J\360}\305-\370\017)\351\344\213t'p\000\030\010\200\277\203\272\203\246\265\200`5Y;}<\201\333MJ\334\n\235\363\272\215\205\0069\026\232\257\352""\323]WM\323\335\355c\332}\353\372v\271\225-\243F\213y\0228\244Aa%\021\332\232c\377\342\356H\247\n\022\rkT\t\200";
-    PyObject *data = __Pyx_DecompressString(cstring, 4222, 2);
+    const struct { const unsigned int length: 13; } index[] = {{0},{13},{32},{21},{34},{19},{19},{13},{23},{20},{17},{12},{37},{14},{39},{29},{23},{17},{17},{28},{25},{25},{17},{12},{11},{27},{20},{48},{1},{1},{7},{6833},{6},{2},{9},{9},{28},{13},{2},{14},{20},{4},{6},{13},{3},{18},{4},{4},{6},{12},{8},{8},{6},{19},{17},{9},{18},{6},{7},{1},{4},{7},{17},{16},{7},{7},{3},{4},{9},{10},{9},{1},{9},{2},{5},{9},{6},{5},{18},{8},{3},{17},{8},{14},{16},{16},{1},{3},{3},{5},{3},{13},{9},{8},{5},{1},{3},{6},{5},{4},{11},{5},{4},{7},{30},{29},{41},{47},{33},{49},{35},{30},{28},{31},{31},{32},{30},{30},{8},{11},{8},{13},{4},{10},{9},{4},{11},{8},{9},{9},{8},{8},{8},{4},{3},{6},{8},{8},{11},{11},{6},{3},{7},{6},{7},{11},{11},{3},{10},{11},{12},{9},{8},{3},{12},{12},{8},{9},{12},{10},{10},{10},{25},{7},{17},{14},{13},{3},{8},{5},{4},{5},{3},{4},{13},{7},{1},{3},{5},{6},{7},{5},{11},{14},{14},{15},{13},{13},{1},{512},{37},{111},{109},{114},{22},{128},{20},{31},{199},{116}};
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (4208 bytes) */
+const char* const cstring = "BZh91AY&SY\027\237\013\266\000\004\224\177\377\377\377\377\377\177\377\377\377\377w\377\373\277\377\377\376\377\377\367\376\177\317\373\375\300@@@W\340\300\000`\020\033\217\245\357A\325r\354\353u\300cw\n\224\212;4IE%\020t\3076*\326\213\265\350\004\237\r\020\210i\0321\010z\002mS\364\232\236\306\200&\231\032\236\231S&\324z\207\210\364\220\323jzOM#!\352\032\033P\375$\001\266\222zj\032z\206OF\240\310y z\217SC\311<\312\203$M\003@\230\232i=#M(\332=S\322\r\351M\211\2244\003\365\020\000\032\032\000\006\200\006\200i\246L\324\000\000\000\000\000\001\240\001\024\364\3212T\3103I\202\014L\000&\232b\006\002bb`\002i\202\032a2d0\t\204\030F\023&\230\021\246\000&\010\321\223F\021\220$D$\323$\320\311OMO\324\364 \023S\3226\211\342\236\246\215\036\246 =M\000\032\032\032\000\036\240\000\000\006@\000\000\000\000\000\000\002\r\032\032\000h4\320\006C@\323M\032\030M\000\311\2404\00041\0314\311\200#\023\020\001\240i\220\3100\215\001\243&\200\000\000\221\"\001\032\t\246\020M2z*{@SCG\211\352\236Q\3512\0321\000h\000\000\000\0004\000\000\000\000\000\000\000\000\rlu\230g\350\035\340\235P\311\335\231\221\326\020\020\344n:\317\366o\263G\014\026\371\001n\030\276\202\007P\000\375\255\216U_\320\014\177\253\310\254\027\352IF\277\374\225@\330T\340A\004bT\301`\304\332Lm\241\260\033M\200\027\002V\265\351=Aq\325E\032\3535\276{\270[\362\"\005\003c\204\275\254 \216\325\220!\207\274\373S\"i\373\246\257a\331~\343\335\266\340\371\277B\n\323D\360F\t\321\230F]\203L$Fe\237ClM\2417a\005\274\022\271\033\334X\325\312\016.:\325h\031\260\022R+\340\325*\256\361\301\231\025B\222\224\214\315,0F\020v\216x \306J\3452\345/\201\302\276\230\211)\275\347\016\263\031!B\260\340\221;\341R\3622\362\262\273fN\250\n\211\014\0228cD\022\005p \304\364\300\002\t\024\000\t7\267'w\340\214\034\0332q\342\033\356\221[\375\272R\204\204%4\207%8\214\240\t.\034t`?\017\331p\033\215z\362vN\301Sl\030\261\016\022\346\313zN\262\267\234\013#}>\331\216\003\274\217m\022\246\024g\212u|a0\276\201\034\325\321\226]+jJ\\\270\247\252\351\230\331\014\261\337""\026\242T\352R\351\213\250~\323GZP\306w\371\242.\256\225\211&\n\224\376qe\210\310\2602\251\346\305\254\253\014\250\371~\235m-\275sQ\373\340on{\234>T2\324-\210AS5\365\260O\327H\3555\273B\362|\232T3<\3735\216\031#\216\352\360\003D\251\223[\226\257\004\023\306\210\240l5B\210!\216\345\360\351\272\340\26549\310\260\221\360\255#U\365HP8\021\027\271\206=\303\231\016P\031\022\275\256'B\235\261\324\021\327\371\004\373\223\223Y\254K\3563\355\3642\364\373\362\002\034\205#\205\365\264C\327~\232\335\270\267Y\007j\243\250\213\316\330H\265\270R\304\212F\273\203I}\244\260\315\256'\006d\221\n02Wt\243t[\316\307\021\0105~.:\354'\203\237\303\346\303\217\3109Z\024\367\245\273 1\003\200\203\025\211\362u\276\225\272\254\275q\002f>\254\371\005\322\\\204i^o\032\242\306\352A\220!*\014\212\020\206\024D\0161\nHj\002\007\003\207\032\376\246dj4\360\006\243\nXxr@y\203\n\3522a\333\007II\014\234xR((\231\207\321k\361\246}\013\033\351\355h\203bYz\233+\034\315\376\227\2074\203a(\330\301\225 Pt\345\266p\374afb\273\367\353\347\277\005\366\343\234\034\314\270\361\307\024\351\240\024Tq\002\013.\245\023\201\017\033\r\366g\025\246\361\346\377}r\331\321G\234A\006\t\250\212\2070^\222@h\224\n\311\024H\025\203&*{Z&\"mP\253\344\222\r\243\265\303~\262\303\027<]\246\016n\360SM\271D\272=\320\031\320\306\236$Z\211!\231\032%d\023\320\352\"\204faA\214\245:\223\270\312\215\005\302\333/\242\272\220cNu\310\324Np\277\256\0301\225\201eX\305\312[\247n\214W@\332A\322\243<5\241w\"\341a\331\355\326\352\347\306b\340\304\374\206\311\027/\000\217\024\204\022)D\312R\014\322`\350\"\201\205$\033j\320\341\323\227\014\331b\323~\323(i\216Gk\016\274\363\300<mm\032&\242\214{6w^e\206\354J\202\013\242\221\023\022\203\\4\r\032Z\250\250X\210f\313\227\252\357\353\331(\357\312\013\004L0\304#\3076\253\247'\205|\246R\200kwv\246k\325l\235\t\206\313N\201n\355+.\227BM\227=\030P\230\375\232\334\325\207Ck?\245\356\374WL\240M\264V\254n\355=\275\256\275\337\026\217\006\200\242\254\345j\017T\313\346&\370\311[\\_\273\273\325Y\332l\033}^\003Q\251\232\367""\321\307\341\255\254\365\307\032\327\242_\004\026e\361\005\013A-\0210E,^\235\227\tc*\241\222UZ\302\026iV\222C\271i7\260\"\347k\326[\363\236\320\356,\330\361:<\267\347+\305\215\005\324\256\251\333\255\370\330\355\332\246\035~\035:c.\315\223\256gF\346\352\002M\366\335\242*#\215\237\200\261\306J\357}\331b\264\230\364\303\257\016gN\\|\3674\226\242)\023-\220\310\354\273\355\273\371\235\366\260i\\=~\363t\303\207k\257\017\031L\343Gt\335\334\303:\"\344\006\017\022\212\314\376G!6\024\250@!A\253~\346\233\350\320\350\251\226R6Sj[\273\275\271\221\333q\003\240\361\331bm+\006\203@\315\217\222c\030\0309E8\310[KM\2548\227E\365\346\214\2758.\301$\270u\262\020\3005\303?\003\342\340\311\365\233c\256\234\212\256\014\3651N\355W\201\260\013\256\335\213\201&\206\220Y\305\243y[\313\265\247(h\273U3\263\266\205q\342>7\301u\314\032\337\013\253\0357\320\2077\346Tv\246\023\t+\221;*\261\324L!\0344[s.\242\207[\213\345\275\207\207\214Yh]\201p\315\203\034+\201\220\032!\350W\031\002L\305\226[\350blI2V-A\326\343b\325\326c\231>\360;\255\211@\214\333v]\372\333Y\266\203 \016\\go'D\305*\014\0148ep\262\ri\344\3231\334'\345\315\315\323\2740\3545\004\316\312\353\206\200\215\023\224\227\3213\320\326\203\312S\307J\003\201@\213\202\334\301\226\3609Ne\253j\020\263bY\235\310`\255GY\030\364\031JT\212F\022b,\313@\215\330\347\261\010o \006\225\212\262TiM\021\263\2441\354-!\326\034p#0\215\235\245\261\207\022\346\364\026\262:\275H]3\246\311\224\322\233My\316; -J\375\314h\224q\254De\3270DlU\236\225^\360\202\355iV*4-\316nnU\365\262\031D\007=mO:\233Xaz\221\251\344\031r`\362\360\347\2471ea\213\2016S\002\204\233f[\003\271\235\271\311\374dFp\252\2112\313#\027\005\325?\031u|\364]jJ])d\300\210\236$\231K\0246\031\005\020\214\3551\204&P\215\315\372$Z\346GP\214\335\334@\322\2404kYgp#\013\006\312\037\t\n\023p\372\322\242b[rL8\202\213g\234\370\373Z\205\261\0309;\256!\304\307\221\270^@\306Cp-\247\326\314\266tlw\250\362H\321\301\332l`d\312V\360\337\035\256\273\214\356s\016$\344\345\022\252\370\267>\271\225\324\212\223\301iDd\026w""\277\316\345\207\036\367\013\\\246\330sXs\371q\233\215\003\027\270,ht\275\304:VhW#vrr\001\360\252\330\225-\014\341\352\006\343\240\242\227\254\271\261-\213mVT\322h\233\241\020`\215\202\344b\350\357T\254\"\222\362l(\255@\336q\"7\235\272\021\322\302:\r\007\316eL\021\242\010\340R\304KX\215\307\215\231qBY\261\320\210\277\013\357\032g\265X\017\215\306\326\262\244\006\254H;\200\327\313\346f\317V\035`\362\244##\r\206\rg\204#M\216/\366\262\003IIR\325\262\214!\t\214j`2\314;\230\226\026\212\003Mb0)\316w\201vR\271b\346F\313\310\223\342.)3V\322\332\211F0\256\256{%Md\227\205q\027\242\211\024b/\006\312\356q9\304\356\246\206\217t\033:\256\271\310\302\316m\341\202vbG%\203iw\221\031\"|\374\r\025/\000q\234\344\300\036\314.\226RA\243\001\327\312fT\275[\230\247\006\371E\002\301\320\305a\245Z+\351\234\306M\220\003!\027\336MQJ\201\026\215\225\263\266+\026\271A\333j\335\016\004m@B\344\356)\315D\263\211\320Y\256\323NfJZ\360d\353E\010\271d8`}\022\003\227\256\331\316\214m\255\361\006l\026=P\321i\341'.}\\\300\314-V%RF\205\207\177t,\"2)\336c\010\320Zmiwp\354\254\362<N!\026\367pC\300]\273LE\010\002y\005\241Ym\030^\262\215!s\264\230r`\337R\333D\302\2062\033\205#1\312\273W\2428$^RG9\357iV M\030\301Ba\0022p\235\216\306\257\021\245!R_\272c\276T%s%\327\217\r\307\274m\211\275\t\246\204\371\244\004\225\266\2723\330\005\322\222I\201\316\326\262\350M\003\020\326 M\322\3440f\275;\232\3266\212\310\004\302\335\212\316\256\225\224v\r|\211[B\014\370\350\246\373E\326\256\033\330\315Z\007\256\254\370\270\226\335\030\367\034\262\365l\276\334\350\312u\310\"\306\004\231\245v\310\r:\004\253\026\336\252\204\0264\326\335\310\220\212&\212\232\233\341iq4\306\017D\tq\332\000\274\340\304\365\367\024\014\231K\203o#\2120\2772\324\356(\246\353\306FB%\337|\351*B\256\261\221/$\031\230[.\377\2079\271\321\220K1\031\245,\361U~\377hs\270\247c\031c-\034Z@\022b%\234|2\236P\204RT\243\230:\264\356 Zw\231\242u\300\242\245\367E\004\320\330BRQ(c\020\306\207d\310$\n)\352\322\r\267K\210\005bQ\005a(h\224\322&`m\n\030,E\304\272&\266\314""\256\305f\345\302\001\276b\014\205\357\224\255\333\332;\326&\214\004\010\300\237E\250cM\240`\323\330\233\222\332\234\213YlO'\021UEp^\321y\270\231\007\007%R\327\336\331zm\246\200\271\227\274\301h\321CC \250X{*\345\010O+\036\355\312\301e\321\243\026\234I\\3\230(\267\273\\Xp2\347Z\211B\202D\004\0301\2100\255\307\277\327\204js\033\021\265\260\"\263\0329H\325\260\241a\340\213\267\360N\336\350v%%M\035\013\204\254\252\t\267`\270RH\205u\2627\357E}\353T\000\354\236\240^)\250rc \016g*\212\355g\230d\231\005$\272\276\007\253\020\311\304\302'\031\314CM0m\230\241Cm\303H\324\3119\003\030\332\010d1\243\244\3116\020r\371\006\200\227`\237@\026\334V\010\253\016*sz\223\233ME\2275\034\000]\330\253I\023\227|\336q9\020\254\030\234.\372\025\252{[@\211f\002\302\343\201`\261\343\275\216Z1\r\275\202\374\346\226\025\002\200\312J\325\314\302\246R\342\204\267\272VZ\271\230m\305\2329(\t\314\262\t\330B\321\255\005Al~h\t\302\3218\276iu\350\035\230\227\004\312\017\276\270\312\340HY\3026\252L$4\300+9\270\347\266\220\310\r\202\0304F\020\273e\364|\336\234)\372IU\270\364\347M\332m[LE\224\214\204\203UA\265v\023\014\3226`ldgq\022\262\336=\344\361c\263\306\026\235\272;D6\230\331\265D\264\322\302\343RYs\321.\206\242\214*\246B\371\270p\345\027\r\023H\276!\3272B\033R\300$\021\020+\342\265\242ZX\027\t\301\322\006\204\216\"[\251BX\336\013Cf\244h\331\226\243u\260\277\2439c\272\214\355\231\026F\220\330\346\234\001\241\321]\333\217{S\342\272\270\034\326\222V-er\312\201`-\276&\223x\300T\2566\327~\251\243[S\"\313\342\253!bAd\262\270,\260\306bEb\n+\320\360o\361.%\311\205\006#\320i9d\332%a6iU!\r\220\023l\350%+\031A4I\250\230\006\235\322\036pU\326\237*`]\247N\236\236\335\310\333\341\\<p\241>r\237}D\023(\242I\367\320\246\211\241\267\310q\"\310\215\310\\\2737\311\337\340\25201\320\001`\313\032Z\206Ki'\276\224\302nSr\016\r\375\006\212\222*j\246\017\260JA\257\031\265\213K\330\343\266\307b\262\276k\241\344p\360>;\347\001[,\204\224\224\213x\2456\332\002\223^\233\246\323\263%\350\221\336P`\350\205\216TR \255g\224\202\276'J""\237\227\324\221\243G\222\314r\007\212e\n\302\245\027\213\252\217B\212\251\327\353\204Cb&N\316U\223A\230\27651\212Ad\023\303\217b\326\004\311\322:\226\211\363h\341T\315\355\367\006\306\347\253\376\030\334\377\255v\030n\357C\2335\000\031\203`\333G\300\027\226\344\017\220\306\216\341\242\374\203\017\360_/\371>m\004>\257\251\252\211|*7\347\216\241\212IE\335\317\031r\022\214z\364\217I6\351 \223\002*\0310#\364\020)\003\035t\263\2349v\367\000\004'\t\343\0322P+Eh \031p`\000\275=p\020\034\034\200\301\261X\307!\003T\007\300C\n\036\013f\241trT!\026\337j)F\033O\264\366B\223\375\227/4:\036\221\217a\031\304\227R\020d\025\034s\243\211\004\022^\3128\335a\034u\301\231\236\250\224H1G(r%\224\237\256b\002\372\201yd\242)?\031\037c\252\224\204\323\227~\242\340\205\2733K\023\003\347\300\003W>\377\003\3351:w\331\202T\275\021?N\202'\254s\nf\346(\301#\360\006AJ\034\023\226W\327\275$j\314\ncZ\373$K\351K\276\226c\030K\345^\311\214$\310C\330\277\020\215\023\025K?\210|\360\210c\023\357\203\002\005\270\372_\371\3735\017\022\020Xy\235\314\306\203\265\226\200\277\321\030\316\2168\313\201\360\305\330\t\313\354\321\032\220\350\364\306w2\001ii\360.\274l!\341\272\373\255\255\005\311]\227u\013\332e\016%\256\030y\255\310\237fW\371\266{\336\206\274\2539\034[\03017\337\246\320\376\243/\023E\220\317\202\311\210\342o\220\351\325@.\273\331\226Gx\260\252AF\020\006~\3201a\250\354ck\366\346\315\036\2077\305\312\262\361\347({Z\367\234>\037\034L\243\307\254|\220\203Mej\013\246Bd\021\216q0\256\201A\322\2032\023\256\024\346Q\327\020`\227@%L)\n1\314I\\R\006]$\272@\340\224\244\353\021\374\004BB`%\030\004}\302t(\020+\210\241\002\2565\374\357M\0328\377\257\023wm}\023\377Z\350m&\377\273\263\302\353n\260\003s[v\252Ty\372\032H\035>\253N\365p\326MW8uk]Uh(1\223m\330\270\256M\205uG\017-\353\336T\333\302\251u\316\253\300\207\016\023,\304\024\310,#\241c$\251\247\370\273\222)\302\204\200\274\370]\260";
+    PyObject *data = __Pyx_DecompressString(cstring, 4208, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (4060 bytes) */
-const char* const cstring = "x\332\275Z\377s\033\307u\027c\311\226dJ\026\255/\266[7\263\204d\001Px A}c \2016%*ce\244\330\224h+q\246\271Y\342\026\340\205\207\273\343\335\001$Lq\252\266\251\r\267Ns\3558\366\305ig.\251cc\246N\3024\323\224\2115\251\177\324\217\374\221?j:\")\377d\375\t}o\367\016\004\016\007Rn\306\225\207\207\333\335\267\357\353g\337\276\335s\366\314\351\001\222=s\006\036g\207\306\n\005f:\344\305\311\253WN\023\305\242%\211\352\212\244X\206I\360a\217i\2321G\n\232Z\230\221\034C\262\231\306\n\316\305\212\355\030e\242P\207\2222\263JL!\252\356\030\204U\231\356d\260{\0349A\203Y\244@5m\212\026fx\227\306h\225\265t\201\230\260qYW\035\025\336kD\010A\246\016+_\206?B\013\216j\350\233\244-}E\325b\n\357@}\315\340]Sm\207\244`\014~L\303V\221\224j\204Z\245J\031\324J_Quf\023\023\324C\031W\220\332Q\035\215\221\224\315\n\206\256t\231\004ds\252\342L\237#z\245<\305,\233L\001y\231\021s\376\252a1I\350d\203S\364\n\347l\267u;l\336\271Z\321\0345\360#)\033\n\273\306t\005\364\260+S\\\003\233P\230O\255\031\305\230\323\203\261\316\201\353|>0\225\n\323T/m\272\2649@\304\200r}\232\302\004\242Al\264\353\323\3606eX\300\223\277*jUU\204\025\316\034c\272P\231\017\341[\340\022\r|\305\373\312\035&\246\354i\303r\n\025\207\030E><&F\323\231\347\025\325\246S\032\333K\370\277\363 \212\330NMc\371\004\214\230\032\255\345\0003\310Z\232\322\214\302\3149\341\330\034\311\016\r=w.1\032\316\253J\3664c\016\311\361a\230\014\340\312\360wr\363&994\224 9aQ0&\032\244?\237'E\252\331\014\306\301%U\212z\005$\3156\214\005:-\220\244$\241,t\226T04\303J\3468\3003\242O\266JSd\261\251\027\327\014A\326l\023\222Ck\354@\006\177G\025\223\206\316\222\211V2\276\230\3207\001i\263M\362\240\264cUX+\271\302t@b-\237\000\234\231\340\374\315\261\321\026*\356\337\252\244\026\003\236\020\2279Y\204\357\370qa\207F\247\230\226\200\245LmP\322\244\322)bNI\303\211V6\001\243\200\006\341*M\237!ECw\2449\246\226\246\035\251\314\024\265RN\214.,l2]\\<?\010\323\"\214\252R\000\257\220]\331\001id\260Mm1oo\3334t\253\204\370k\343W\225\212\006\3048\205\003\003DM\003z\204]\034\263""\350\351\357\376e\242mFn\206\201\333\324Hg\225j\025\326\331\215\260\256\206\021i& \014\210\332\364\340\326\201\002&\334\341\300\0334\312\360\367\310x\270\306\003\222\260\031\241\262T\323D\032\001\337\010\007\001\327\357.\004\313\370\202\341@&\016\220\032\372\033\364U\311y\222\212\272'\235\321\230^\202\225#\221,y\236$\263\346<\261\rMU\010\200\233\246\206\006\370\177\231\241\221t\222\344HRG\344\222\305\201\200\321C;%\r\274A?HF%\313\250\350\312E\\M\300\217\013\371\372\231\201,\354?\303\247Q\322\360p:9\020Xr\215\002\260l ;c\316\203TP`a1\032\320\000H\\\256\314\323=\027\014\246\330\266\324lK\2261\307\rH\266O\177\241lTl\3067\245 \000\252\375\242Qe\026\332\024\023NA\317w\254\030\372\230\350\274\300}\321uU\203\236QO\022u@xQ\236\246\266\2142\3704\240\204$\312,\220\225J6{\223\034\3669\330z4-\374\215(\200\0338j\2301-\276\027\307\371*U\254\350<K\247Xz\001\024\253-\020\306\367\354I\213\352v\021&#\365\245b\021t\314'\313\300\016\302Q\240Na:\305\254\364\302\"\251R\2130-\3172\205\212e\201\220I\330 \231s\216\250\305\024\323\216\037gZ\206\2434cT\034\314\202\220\2119\322\024\n\231\\!G)\245I\020\034%\353$:\267I\023\001S>\331\016\330Si ^$\213\251c\334\352\364\026\336\t\302\277\235[\266\267\321\244\330\177Ic\2744\210vdf+\314\252\211\315\330\260\240\210J%3\035\030Mg \245]\242\340\330\246l\035d\353Q\307\200qz7G\240\341\351@\257/\307\253j1\200-\307(\324F\241\027\323\260\3127a\n\0065G\222\003j\372a\003\022\254\257?) \261\206oiiW\313\270:\261\226\361\221\207\267\3140\2677\212\205\353t\234\025)\324\205)\340\315\027$ZkF\215}>\322nG\\\016\265\340\3760\323\346\3777\374:\362\203\302\207\270-J>\222^@\365qh\247\222X_\014B)\250\352\311\364\315\233\311H\232i\317\200\250zr`A\315\251\003JN\3412\267\nA\244\026\001\006 \307aPE\330\232\341\344\300\355&\224\326\355T\355\305O\331\222N\022E*jl\236PM-A\245\315\261\235\010\313\330i^\020E\013\326\026f\375\222\324\321IH Z\246P\202\202\243\356-\177\260\361\321\017\327\177\371o\033?\373\325\306;\215\365\337\376\370\363\333\357\307LK\3214\271w\333_\373\345{\033\037""\177xo\371?\326~\372\307\215\267\336|\345\332\025\362?o\3743\371\354_n\335\377\360\257\327\334\267\327\337\373\035P\361sE~\022\367\234\365\372\273\242\225\024\002\2231\274\203\272+\320(\247\226a\031\347\023\231L\006lU_\207\327SC1\366\201NSi\262\376\267\277]\367\376\270\361\301\037\210\n\347&2H.\030\206c;\0265E\307\306\373?\330\370\344\007\367>\371\035\230u\342\304\275\345\037\202\236`g\324\r`\327\372\257\376\363\304\211\317o\277\335E\301\365w~\217\363\304>\214\234\305\224\317o\327\357-\377\303g\377\372\363\215\217?&\303d\255\376\306\372;\277\376\374\366[1\\\326\334\017\327\352?A'\376\335/@-b\333\234Q\n\014M\223\227k\31642\375\365\357\357\377\346g\367n\277\177\377\347\377\276\366\207\037\255\325\337[{\373\3355\367\037\357\377\327?\255\325\227\2108\213\254}\360\356\332o\376&^\325\317n\371\353u7\001\341Y\367\337\024\236\301\211X\323N\031\3638\025tM\200\370\373\037\275q\377\243\267\310T\245\004\214\326\337\272u\357\223_\334\377\357\237|\366\346\3330i\355\366\217\326\376\336'N\315dF\021\312\207$8T\325K\235\261\223\244\030\334\205\221\214\321N\234\020D\322CTl\326&P \266\367\206xIc\245'4\021\316\217D\216\323\006\372\361\312\263\223&,;G\311P\"F\251\020p13c\311\005&9\265\240\222\261\007-8\025\303\1770\326C\030\370X\3770\250\352\270\223\232@\213W\271\200\247\311\255iZ\364D\032\256\345\303\352\267E\004\3335\014<\200\2514V\t~\224m\247\345]\374hjZ\340z\253\226\374\202n\036\036\211\233\320zh\234\233\206y\235Dpj$Q\255\t\236\036C\203;\022r\314\271r0L\346m\347\306\230$/\216\277-\207\342\262\"\216\304\035\311\354\274mR\035(\247\235\262\226OX\374\322\345\252\222\332<\307\245\023\243\347\007\221\350\377\252Kx\324\213\250\323<\001~\021\215\302I_X\251\315;\202\366\365l\224,f\333b%\213{\255ds\227\023\2672|\217\003\250\224T]r\0143w\312\234\357T\271*\205\254$,\034p+\301l\242I\341\221\273UZ\202\210\3753\2378\231 \274\242\200\0025\000k\000\313Dtmt\336\026\304x\232\232\230?\332\374\274y/\205\t*\0259\312\001\240y\017^h\275\004s\323q\226\341\340\336\370l\332\224!\363+\261\360\\\334\354\t\262_""\347jx\241b\002%kwR\225\344G\333\365\201Sb5:9&gt\370\001/4\250\203\376\\\200\335\3260\341l\r}mwXm&N9z\354\326\013#\252\256\344\023mwOm\013\277=j\361L\250\245R<\217vKT[]t\265\376\023Y\311.\323h\311\335~\010\207z\3250c\306\303{+\214\316$f\037L\203xG\013E@Rd\"\360C\214{[\026U\214\357\370us\207\001\341\032*\323y)\250\026O\016\017\231\363\347\020yE\315\230\223j9Zq\214n\021\211\277\010\213^\210\225\007H\271\345:\254\211\273x\367\210K\261\262\332e4@a9\003d\333\3727\237\330\254\321\3135q1\234\034 \013\000\0276\237\303\273\r\316.G6\023\351@pm\237#\\\304b:N\310h\254\340nE|\260\014\203\215x\264{}\313\253\306`\347\016\250\0038eG0\225\n\212.\302\267\210\1774Z\222\310\364\341]]\031N?z\211YxM\305\227J\356h\341\314\360\310\360HpG\005\220\014\234#\360\027\341\023\213\215V\2628\260\212\341\316\335T$\262\216\376\026\317bu\021\013\361\370\364\020I\201\223]V\367\366)b\333\004\3610\351a\233\344\360\247A7\016\253\321t\262U\006\351\356B\364yw\247\301vY\203pB\366`\272\224\215\263+\200\264\242J\n\234\275\244i\303R_7t\207j_\232\243\277\004Ovq\\\267\205\027\337\337eaD\027\004\266\371Qn\263\243Yg2\035/HJ\005U\207\315\201\340\301\306\026]\212\255\202@fC\231\352\014\332\266\\Q\007\203S]\306\254\311\343\227\306_yY\276q\371[\343/\335\220/]\271|}\362\302K\337\226\257_|\361\322\3251Y~\2716\017\177\343j\301\221\277\005n\277\306\212\3625:'\234%\303O\205j\374\366\327\246z\215\3325\275\240\032\231\202\001e\221\203\237\221\250\343XS\206\241\211\213ry\252\242j\212\314\357>\360\253\037\352V\000?\224\014\253&\276\371\025\246YaF\266\341\247L\345\2319(\333lY\346\345\271\\b\016\312\301fp=]\300ZMVu\031\316\354\005\206\027<\200\246\242Z\202'\000\316Q\020\337\212\270\236\n~\344\346\3673\031?\345\341\225\215\254\026e\235\315\005\037 dY1\n\374\201\2676\370'#\227\315\213\260\346\013k\262\002s\320 q\033\006\304\374\305\006_YT\306O\274\262e\314\311\341GNY\306\033+\031\255\001\203\025\215\top)\242\303\262\333o\324\243w\227\321\033?UU\346\001\261\034\264\020yY\265\345\246\377\233L\302{(\036\251\031\330\276\204o\37170""\360\256#\363\007\377 \315?\377!<\002\210\204H9\257\031`\204=\232i\213z\347hK\214\267\034l\351\275\324I\030\tO\313\010\240o[\362N\202\216@l\307\261cB'IE71\242\334\363\035\243s\0265e\001\352\370\261f@\273\017\363\370\306\017\363\245\300C\333}\034\003\036?j\350\301\002\226\313T\305\347\346y.<iB's\250Xz2\326\371\374Y\341\003\206n8\206\256\026p\357h9\242\204[I\263\216\343/\230\254\303\354Z\016\226\271,\353\264\034<uc\316\230\372>\336\366\006J\031\272 j\301|\013\334\361\3250a\325\031&\027jR\213\226\341Y\323\014\252\004?2\000<|\205\024n\302\222m\376?\021\262\214\305\027\005\305\340\337,\340Xhb\3219\001K\213\211\357\251p\322k\375.\320z\223\036~\004\223\233/\360\346\004&\301[\220l6\277\276o~\322nI\304\031\236\2103A\200l\276jY\360\223\301\r\014l\204<\322\354\300\314\026\266`qk6$x\031\274\013\353Vv\246-\330\022\3242\343B\2349\003O\311m\370\254\300F'\027\246\252\340\016\276\251\361\207]\255\300\214b\215\237\224[\000\333\216\317v8F\320\327\006\2666l\315\257\3548\350f\037\\\350\331\261\353iw\326{\334\037idWw>Q\257\272\223^\2377\340\323H\343I\367\270\267\323\033\363\344\306X\244\261\257\376\252{\nX\354\365\373Ww\036p\037u\025\257\337\3137z\036\354\337\261\253/h\236\367gWw\356Z\335\335\347\366\005\217C\356\330\352\356\220\317k0\274\373\260\373\252w\312\233\365\3675^]\312>xt\307\236\247\\z\027\210\217\270\216\227\365.\373\023\253\355\215\203\\\352\243\236\342\367\373\347\032tuw({\304\317\266r\003\322\247\334\2527\351\367\371\251F?J\376\206w\314\243\336\"(\337Nv\304-z\343~\217\377\325\306,\222\215{=\336\021\317\361\263\376\225\245\036d\202\242\277\341\037\363\251\377WK\024\311Q\332\031\377\220?\341\227\205\312\177\341]i<\206\263\237\r_\376\314K\373g\033\3750\270\353\321\007{\361\221\302\307\361\035\273\016\273\334\223\375n\366\356\316g\275\261\007\243M\212\336\035\273\006V\276\226_\236x\220\300\346\021|\354n>\216\355\330\365x=\351\366\271\375\017^\177d\307\336'\352E\367\233\336L#\364\351\341\225\303\251\306~\324\357\320\312\241\347\374\357-\2013\236\366z\202\007\220\240*\275\365""\354-\240}\274~\026\344\207\301\353\025\036\335\355\003\335\023u\307\315\272c\267\306@\231=\007\335$\300 \351?\3238\276\364\310\322\331\345\376\345\263\237\246\356\200+\367\327i \365\361z\316\235pUov\265\367I\240>\344Mxt\265\367i\3571\356? \330\203\003G\201\206\256\036\370s/\213\255~\364\016\206\353t\243w\351\352\247\317\336\231\270\3051\261\2250\376\340\000\212\227\330\362z\330\275\301\243\331'\304\344\374W\032\003K\352\362\315;\247W^\276\261r\343\333\241m\375ww\367\326_t\307\334\357\340\254\003\356c\340\203=\376\021\200d\357\023u\313}\312\333\005\3309\344\277\326\230\005}F\226O.\177\377N\317\235Cw^Y\271\206\\V\017\000\363\325\003\\\241\021\367$\230\007n\314r{\017b\323\235\r\354\205\336[c(\352\n\300\252\217\207\303;\350}\323\247\330\273\347.\240w\237\007\030\354\255_@\023\205u\014'\356\253\177\007\026\002\377)\013_\212A\352\316{\025\177\274\361\225\306\321\306DC]\262\301U\0019\314\203Uu\003\006{\032\317,\035]\232X\242K\263\202E\001\234\233\002\014\227\032\257-\315b\234g\321\351\373\353e\234\"<\005k\027uj\366u\252\274\202\200\345\223\335\335bh\177]qO\210\276\005`\221E%O\203++\020\202\235\376\230\177\275\361H\343T\243\2624\276\374\225\345c\313t\331\371t\370\323\tP\026\227q\026\026\344s\336,\256\237\336\372\327!\020\0238\233\277\334m\261u\026\311\017\000\332\334\357q7\034<\024\316\270\350\342\230h\345\334\353\200\363\336}w\001|;Q\241>\367\031\241P\363\205\257\213\t\177f\251\017sF\217\333\267\262\363k|\271\265\304\020\024\203\230\354\253O\"\324\366\326\323\030\322\336\372\305z\305\275\0049a\226\207\023\022\304#\302\322\363\356\234G\303\276}\376\304]@\316M\357$\364\035x\322M#\315\276\225}_\205\234\343`jB\267\365\374/\345z\177\222";
-    PyObject *data = __Pyx_DecompressString(cstring, 4060, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (4054 bytes) */
+const char* const cstring = "x\332\275Z\377s\033\307u\027c\311\226dR\026\255/\266[7\263\204d\001Px A}c Q6%*ce\244\330\224h+q\246\275Y\340\026\340\205\207\273\343\335\001$Lq\252\266\211\r\267Ns\3158\366\305mg.\251cc\246N\3024\323\224\2115\251\177\324\217\374\221?j:\")\377d\375\t}o\367\016\004\016\007Rn\306\225\207\207\275\335\267\357\313\347\275}\373v\317\331\323\247\006I\366\364ix\234\031\036/\024\230\351\220\027\247\256^9E\024\213\226$\252+\222b\031&\301\207=\256i\306\034)hjaFr\014\311f\032+8\027+\266c\224\211B\035J\312\314*1\205\250\272c\020Ve\272\223\301\356\t\344\004/\314\"\005\252iyZ\230\341]\032\243U\326\322\005b\302\227\313\272\352\250\320\256\021!\004\231:\254|\031\376\010-8\252\241o\222\266\364\025U\213)\274\003\3655\203\266\246\332\016I\301\030\374\230\206\255\")\325\010\265J\2252\250\225\276\242\352\314&&\250\2072\256 \265\243:\032#)\233\025\014]\3512\t\310\346T\305\231>K\364J9\317,\233\344\201\274\314\2109\177\325\260\230$t\262\001\024\275\3029\333m\335\016\233w\256V4G\rp$eCa\327\230\256\200\036v%\3175\260\t\205\371\324\232Q\2149=\030\353\034\270\316\347\003S\2510M\365\322&\244\315\001\"\006\224\353\323\024&\020\r|\243]\237\206V\336\260\200'o*jUU\204\025\316\034c\272P\231\017a+\200D\003\254x_\271\303\304\224=mXN\241\342\020\243\310\207\307\305h:\363\274\242\3324\257\261\275\204\377;\007\242\210\355\32446\226\200\021S\243\265\034\304\014\262\226\362\232Q\2309+\200\315\221\354\360\360sg\023\347\303yU\311\236f\314!9>\014\223!\2702\274Mn\336$'\206\207\023$',\n\306\304\013\031\030\033#E\252\331\014\306\001\222*E\275\002\222\346;\214\005:-\220\244$\241,\004K*\030\232a%s<\3003\242O\266Jy\262\330\324\213k\206A\326|'$\207\326\330\201\014\336F\025\223\206\316\222\211V2\276\230\020\233\200\264\371N\306@i\307\252\260Vr\205\351\020\211\265\261\004\304\231\t\340o\216\235o\241\342\370V%\265\030\360\004\277\314\311\302}\307\216\t;4\232gZ\002\2262\265AI\223J'\211\231\227F\022\255l\002F\001\r\206\2534}\232\024\r\335\221\346\230Z\232v\2442S\324J9q~aa\223\351\342\342\271!\230\026aT\225\202\360\n\331""\225\035\220F\206\332\324\026\363\366\266MCX%\214\2776~U\251h\200\217S80H\3244D\217\260\213\307,\"\375\335\277L\264\315\310\3150\200M\215tV\251Va\235\335\030\326\325\320#\315\004\204\016Q\233\010n\355(`\302\001\007\336\240Q\206\267#\343\341\032\017H\302\327\010\225\245\232&\322\210\360\215p\020\341\372\335\205`\031_0\034\310\304A\244\206x\203\276*9GRQx\322\031\215\351%X9\022\311\222\347I2k\316\023\333\320T\205@p\323\324\360 \377/3<\232N\222\034I\352\030\271dq0`\364\320\240\244\2017\350\007\311\250d\031\025]\271\210\253\t\370q!_?=\230\205\375g\344\024J\032\031I'\007\003K\256Q\010,\033\310N\233\363 \025\024XX\214:4\010$.W\346\351\236\013\006Sl[j\276K\2261\307\rH\266O\177\241lTl\3067\245\300\001\252\375\242Qe\026\332\024\343NA\317w\254\030\372\030\357\274\300\261\350\272\252A\317(\222D\035\024(\312\323\324\226Q\006\237\006\224\220D\231\005\262R\311fo\222\207}\016\266\036M\013\177#\n\340\006\216\032fL\213\357\305qX\245\212\025\235g\351\024K/\200b\265\005\302\370\236=eQ\335.\302d\244\276T,\202\216c\3112\260\003w\024\250S\230N1+\275\260H\252\324\"L\033c\231B\305\262@\310\024l\220\3149K\324b\212i\307\2161-\303\2434cT\034\314\202\220\211y\244)\0242\271B\216PJ\223 8J\326Itv\223&\022Lc\311\366\200=\231\006\342E\262\230:\312\255No\201N\340\376\355`\331\336F\223b\377%\215\361\322 \332\221\231\2550\253&6c\303\202\"*\225\314t\304h:\003)\355\022\005`\233\262u\220\255G\201\001\343\364n@\240\341\351@\257/\007U\265\030\204-\217Q\250\215B\024\323\260\3127\303\024\014j\216$\007\325\364\303:$X_\177\222Cb\r\337\322\322\256\226qub-\343#\017o\231ano\024\013\327\351\004+R\250\013S\300\233/H\264\326\214\032\373|\344\275=\342r\250\005\307\303L\233\377\337\341\327\221\037\024>\304mQ\306\"\351\005T\237\200\367T\022\353\213!(\005U=\231\276y3\031I3\355\031\020UO\016.\2509uP\311)\\\346V.\210\324\"\300\000\3448\014\252\010[3\234\034\300nBi\335N\325^\374\224-\351\004Q\244\242\306\346\t\325\324\022T\332<\266\023a\031;\315\013\242h\301\332\302l@\222::\t\tD\313\024JP\000\352\336\362\007\033\037\375p""\375\227\377\266\361\263_m\274\323X\377\355O>\277\375~\314\264\024M\223{\267\375\265_\276\267\361\361\207\367\226\377c\355\237\377\270\361\326\233\257\\\273B\376\347\215\037\223\317\376\345\326\375\017\377f\315}{\375\275\337\001\025?W\214M\341\236\263^\177W\274%\205\300d\014\357\240\356\n4\312\251eX\306c\211L&\003\266\252\257C\363\344p\214}\240S>M\326\377\356\267\353\336\0377>\370\003Q\341\334D\206\310\005\303pl\307\242\246\350\330x\377\373\033\237|\377\336'\277\003\263\216\037\277\267\374C\320\023\354\214\302\000v\255\377\352?\217\037\377\374\366\333]\024\\\177\347\3678O\354\303\310YL\371\374v\375\336\362?|\366\257?\337\370\370c2B\326\352o\254\277\363\353\317o\277\025\303e\315\375p\255\376S\004\361\007\277\000\265\210msF)04M^\2569\323\310\364\327\277\277\377\233\237\335\273\375\376\375\237\377\373\332\037~\264V\177o\355\355w\327\334\177\274\377_\377\264V_\"\342,\262\366\301\273k\277\371\333xU?\273\345\257\327\335\004\270g\335\177S \203\023\261\246\315\033\3638\025tM\200\370\373\037\275q\377\243\267H\276R\002F\353o\335\272\367\311/\356\377\367O?{\363m\230\264v\373Gk\177\357\023\247f2\243\010\345C\022\000U\365R\247\357$)&\356BO\306h'N\010\"\351aTl\326&P \266\367\206\361\222\306JOh\"\300\217x\216\323\006\372\361\312\263\223&,;\317\223\341D\214Ra\300\305\314\214%\0271\311\251\005\225\214=h\301\311\030\376C\261\010\241\343c\361aP\325q\220\232\201\026\257r\001O\223[\323\264\350\2114\\\313\207\325o\013\017\266k\030 \200\2514V\t~\224m\247\345]\374hjZ\000\275UK~A\230GF\343&\264\036\032\347\246a^'\021\234\032ITk\202\247\307\320\340\216\204\034s\256\034\n\223y\333\2711&\311\213\343o\313\241\270\254\210#qG2;g\233T\007\312i\247\254\215%,~\351rUIm\236\343\322\211\363\347\206\220\350\377\252Kx\324\213\250\323<\001~\021\215\302I_X\251\315;\202\366\365l\224,f\333b%\213{\255ds\227\023\2672|\217\203P)\251\272\344\030f\356\2449\337\251rU\nYIX8\340V\202\331D\223\302#w\253\264\004\021\373\347X\342D\202\360\212\002\n\324 X\203\260LD\327F\347mA\014\322\324\304\374\321\206\363\346\275\024&""\250T\344(\007\001\315{\360B\353%\230\233\216\263\014\007\367\306g\323\246\014\231_\211\205\347\342fO\220\375:W\303\013\025\023(Y;HU2v\276]\0378%V\243\223crF\007\016x\241A\035\304s\001v[\303\204\2635\364\265\335a\265\231\230w\364\330\255\027FT]\031K\264\335=\265-\374v\257\3053\241\226J\361<\332-Qmu\321\325\372Od%\273L\243%w\373!\034\352U\303\214\031\017\357\255\320;S\230}0\r\342\035-\024\001I\221\211\000\207\030x[\026U\014v\374\272\271\303\200p\r\225\351\274\024T\213'F\206\315\371\263\030yE\315\230\223j9Zq\214n\036\211\277\010\213^\210\225\007I\271\345:\254\031w\361\360\210K\261\262\332e4\210\302r\006\310\266\305w,\261Y\243\227k\342b89H\026 \\\330|\016\35768\273\034\331L\244\203\301\265}\216p\021\213\3518!\347c\005w+\342\203e\030l\304\347\273\327\267\274j\014v\356\200:\010\247\354(\246RA\321E\370\026\376\217zK\022\231>\274\253+\303\351G/1\013\257\251\370R\311\035)\234\036\031\035\031\r\356\250 $\003pD\374E\370\304\306F+Y\\\260\212\341\316\335T$\262\216\376\026d\261\272\210\r\361\370\364\020I\201S]V\367\366)b\333\004\3610\351a\233\344\360\247\205n\\\254F\323\311V\031\244;\204\210yw\320`\273\254\201;!{0]\312\306\331\025\204\264\242J\n\234\275\244i\303R_7t\207j_\032\320_\002\222]\200\353\266\360\342\373\273,\214\350\202\300w~\224\333\354h\326\231L\307\013\222RA\325as x\260\261E\227b\253 \220\331P\246:C\266-W\324\241\340T\2271k\362\304\245\211W^\226o\\\376\326\304K7\344KW._\237\272\360\322\267\345\353\027_\274tu\\\226_\256\315\303\337\204Zp\344o\001\354\327XQ\276F\347\004X2\374T\250\306o\177m\252\327\250]\323\013\252\221)\030P\0269\370\031\211:\216\2257\014M\\\224\313\371\212\252)2\277\373\300\257~\250[\001p(\031VM|\363+L\263\302\214l\303O\231\3123sP\266\331\262\314\313s\271\304\034\224\203\257\301\365t\001k5Y\325e8\263\027\030^\360@4\025\325\022<!\340\034\005\343[\021\327S\301\217\334\374~&\343\247<\274\262\221\325\242\254\263\271\340\003\204,+F\201?\360\326\006\377d\344\262y\021\326l\260&+0\007\r\022\267a@\314\0336`eQ\031?\361\312\2261'\207\0379e\031o\254d\264\006""\014V4&\320\340RD\207e\267\337\250G\357.\2437~\252\252\314C\304\362\240\005\317\313\252-7\361o2\t\357\241\270\247f`\373\022\330\362o`\200\256#\363\007\377 \315?\377ax\004!\022F\3129\315\000#\354\363\2316\257w\216\266\370x\313\301\226\336K\235\204\021\367\264\214@\364mK\336I\320\341\210\3558vL\350$\251\350&z\224#\3371:gQS\026A\035?\326th\367a\356\337\370a\276\024\270k\273\217\243\303\343G\r=X\300r\231\252\370\334<\317\205'M\350d\016\025KO\306:\237?+|\300\320\r\307\320\325\002\356\035-G\224p+i\326q\274\201\311:\314\256\345`\231\313\262N\313\301S7\346\214\374\367\360\2667P\312\320\005QK\314\267\204;6\r\023V\235ar\241&\265h\031\2365\315\240J\360#C\200\207MH\341&,\331\346\377\023!\313X|QP\014\376\315B\034\013M,:'\302\322b\342{*\234\364Z\277\013\264\336\244\207\037\301\344f\003ZN`\022\264\202d\263\371\365}\363\223vK\"\316\360D\234\t\034d\363U\313\202\237\014n``#\344\221f\007f\266\360\r\026\267fC\202\227\001]X\267\2623m\301\226\240\226\031\027\342\314\031xJn\213\317\nltr!_\0058\370\246\306\037v\265\0023\2125~Rn\t\330\366\370l\017\307H\364\265\005[[l\315\257\3548\340f\037\\\350\331\261\353iw\326{\334\037mdWw>Q\257\272S^\2777\350\323\310\313\223\3561o\2477\356\311\215\361\310K_\375U\367$\260\330\353\017\254\356\334\357>\352*\336\2007\326\350y\260o\307\256\376\340\365\234?\273\272s\327\352\356~\267?x\034t\307Ww\207|^\203\341\335\207\334W\275\223\336\254\337\327xu)\373\340\321\035{\236r\351] >\354:^\326\273\354O\256\266\277\034\340R\037\365\024\177\300?\333\240\253\273C\331\243~\266\225\033\220>\345V\275)\277\337O5\006P\3627\274\243\036\365\026A\371v\262\303n\321\233\360{\374\2576f\221l\302\353\361\016{\216\237\365\257,\365 \023\024\375\r\377\250O\375\277^\242H\216\322N\373\007\375I\277,T\376\013\357J\3431\234\375l\330\3703/\355\237i\014\300\340\256G\037\354\305G\n\037\307v\354:\344r$\007\334\354\335\235\317z\343\017rM\212\336\035\273\006W\2766\266<\371 \201\257\207\361\261\273\3718\272c\327\343\365\244\333\357\016<x\375\221\035{\237\250\027\335oz3\215\020\323C+\207R\215}\250""\337\301\225\203\317\371\177\265\004`<\355\365\004\017 AUz\353\331[@\373x\375\014\310\017\235\327+\020\335\355\003\335\023u\307\315\272\343\267\306A\231=\007\334$\204A\322\177\246ql\351\221\2453\313\003\313g>M\335\001(\367\325i \365\361z\316\235tUov\265\367I\240>\350Mzt\265\367i\3571\216\037\020\354\301\201#@CW\367\377\271\227\305\267\001D\007\335u\252\321\273t\365\323g\357L\336\3421\261\2250\376\340\001\024/\261\245y\310\275\301\275\331/\304\344\374W\032\203K\352\362\315;\247V^\276\261r\343\333\241m\003ww\367\326_t\307\335\357\340\254\375\356c\200\301\036\3770\204d\357\023u\313}\312\333\005\261s\320\177\2551\013\372\214.\237X\376\336\235\236;\007\357\274\262r\r\271\254\356\007\346\253\373\271B\243\356\t0\017`\314r{\017\340\253;\033\330\013\275\267\306Q\324\025\010\253~\356\016\357\200\367M\237b\357\236\273\020\275}\036\304`o\375\002\232(\254c8\261\257\376\035X\010\374\247,\260\024\203\324\235\367*\376D\343+\215#\215\311\206\272d\003T\0019\314\203Uu\003\006{\032\317,\035Y\232\\\242K\263\202E\001\300MA\014\227\032\257-\315\242\237g\021\364}\3652N\021H\301\332E\235\232}\235*\257`\300\362\311\356n1\264\257\256\270\307E\337\002\260\310\242\222\247\000\312\n\270`\247?\356_o<\3228\331\250,M,\177e\371\3502]v>\035\371t\022\224\305e\234\205\005\371\2347\213\353\247\267\376up\304$\316\346\r\321\027Z\313=r\023\225\272\313\t.\002\270\275}!\315u\210\357\336\276\273\020t;Q\221~\367\031\241H\263\301\327\303\244?\263\324\217\271\242\307\355_\331\3715\276\314Z|\007\n\201/\372\352S\030b{\353iteo\375b\275\342^\202\\0\313\335\010\211\341\021a\3419w\316\243a_\237?y\227\353w\002\372\366?\351\246\221\246o\245\357\253\220k\034LI\010W\317\377\002\354<|\312";
+    PyObject *data = __Pyx_DecompressString(cstring, 4054, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (10540 bytes) */
-const char* const bytes = "165, 166, 170Accept HTML5 drag-and-drop dropsAllow click-to-selectCustom data merged into event.dataDrag-enter callbackDrag-leave callbackDrop callbackInitially selected itemItem action callbackItem action firedItem droppedItem list (first positional argument)Lines per itemList title (second positional argument)List width; numbers become pxMore-actions menu itemsMore-actions textMulti-select modeRender subtitles as markdownRender titles as markdownSelection-change callbackSelection changedShadow levelShow borderShow dividers between itemsShow item title lineShow more-actions menu (shortcut of moreActions).?disable\n      <div style=\"display: inline-block; width: 100%;\">\n      <v-sheet :width=\"data.width || 300\" :border=\"data.border !== false\" :elevation=\"data.elevation\" :style=\"{ '--v-shadow-color': data.shadow_rgb }\">\n        <v-list\n          :lines=\"data.lines || 'one'\"\n          :clickable=\"data.clickable === true\"\n          density=\"compact\"\n        >\n          <div v-if=\"data.show_title && data.label\" class=\"pa-4 pb-2\">\n            <div class=\"text-h6 font-weight-medium\">{{data.label}}</div>\n            <v-divider class=\"mt-2\" />\n          </div>\n\n          <v-list-item\n            v-for=\"(item, i) in data.items || []\"\n            :key=\"i\"\n            :value=\"i\"\n            :active=\"data.selected === i && data.clickable === true\"\n            :title=\"item.title\"\n            :subtitle=\"item.subtitle\"\n            :ripple=\"false\"\n            :style=\"[{ borderBottom: data.divider && i < (data.items || []).length - 1 ? '1px solid rgba(0,0,0,0.08)' : 'none' }, (data.selected === i && data.clickable === true) ? { backgroundColor: 'rgba(96,165,250,0.22)', borderRadius: '6px' } : {}]\"\n            :class=\"data._droppable ? 'ss-droppable-row' : ''\"\n            @mouseenter=\"item.isHovered = true\"\n            @mouseleave=\"item.isHovered = false\"\n            @click=\"data.clickable === true ? (data.selecte""d = i, data._has_itemclick ? onserver('itemclick', i) : null) : null\"\n            @dragover.prevent=\"data._droppable ? (function(e){ try{ e.dataTransfer.dropEffect='move' }catch(er){} var el=e.currentTarget; if(el&&el.style.outline!=='1px dashed #aaa'){ el.style.outline='1px dashed #aaa'; el.style.backgroundColor='rgba(0,0,0,0.04)'; } }($event)) : null\"\n            @dragenter=\"data._droppable ? (function(e){ var el=e.currentTarget; if(el&&el.parentElement)el.parentElement.querySelectorAll('.ss-droppable-row').forEach(function(n){ n.style.outline=''; n.style.backgroundColor=''; }); if(el){ el.style.outline='1px dashed #aaa'; el.style.backgroundColor='rgba(0,0,0,0.04)'; } if (data._has_ondragenter) { onserver('rowdragenter',i); } }($event)) : null\"\n            @dragleave=\"data._droppable ? (function(e){ var el=e.currentTarget; if(el){ el.style.outline=''; el.style.backgroundColor=''; } if (data._has_ondragleave) { onserver('rowdragleave',i); } }($event)) : null\"\n            @drop=\"data._droppable ? (function(e){ e.preventDefault(); try{ var p=e.currentTarget?e.currentTarget.parentElement:null; if(p)p.querySelectorAll('.ss-droppable-row').forEach(function(n){ n.style.outline=''; n.style.backgroundColor=''; }); }catch(er){} var d=''; try{ d=e.dataTransfer.getData('text/plain')||'' }catch(er){} onserver('itemdrop',{i:i,d:d}); }($event)) : null\"\n          >\n            <template v-slot:prepend>\n              <div class=\"mr-3 d-flex align-center\" style=\"height: 100%;\">\n                <!--\n                  prepend_avatar \344\270\244\347\247\215\346\255\243\347\241\256\347\224\250\346\263\225\357\274\232\n                  (a) \344\274\240\345\255\227\347\254\246\344\270\262\345\233\276\347\211\207URL \342\206\222 \351\234\200\350\246\201\345\220\214\346\227\266\344\274\240 mode=True \346\210\226 mode='avatar'\n                      <v-avatar :image=\"...\" size=\"40\">\n                  (b) \346\203\263\346\230\276\347\244\272 icon / Bootstrap icon"" \347\232\204\347\273\204\344\273\266\357\274\232**\344\270\215\350\246\201\347\224\250 prepend_avatar \345\255\227\346\256\265**\357\274\214\n                      \346\224\271\347\224\250 item.icon \345\255\227\346\256\265\357\274\210\344\270\213\351\235\242\347\254\254 2 \345\210\206\346\224\257\357\274\211\n                  \345\220\246\345\210\231\344\274\240\345\205\245\347\232\204 ss.icon(...) Python \345\257\271\350\261\241\344\274\232\350\242\253\345\272\217\345\210\227\345\214\226\345\220\216\350\267\221\345\210\260 sheet \345\244\226\345\261\202\357\274\214\n                  \351\200\240\346\210\220\"\345\233\276\346\240\207\346\230\276\347\244\272\345\210\260 listbox \345\244\226\351\235\242\"\347\232\204\350\247\206\350\247\211 bug\357\274\214\346\211\200\344\273\245\350\277\231\351\207\214\346\230\276\345\274\217\345\212\240 typeof==='string'\n                -->\n                <v-avatar\n                  v-if=\"(data.mode === true || data.mode === 'avatar') && typeof item.prepend_avatar === 'string' && item.prepend_avatar.length > 0\"\n                  :image=\"item.prepend_avatar\"\n                  :size=\"item.avatar_size || 40\"\n                />\n                <v-icon\n                  v-else-if=\"item.icon\"\n                  :icon=\"item.icon\"\n                  :size=\"item.icon_size\"\n                />\n                <v-avatar\n                  v-else-if=\"item.avatar_text\"\n                  :color=\"item.avatar_color || 'primary'\"\n                  :size=\"item.avatar_size || 28\"\n                  class=\"text-white\"\n                >{{ item.avatar_text }}</v-avatar>\n              </div>\n            </template>\n\n            <template v-slot:title v-if=\"data.md_title\">\n              <span v-html=\"renderMd(item.title)\"></span>\n            </template>\n\n            <template v-slot:subtitle v-if=\"data.md_subtitle\">\n              <span v-html=\"renderMd(item.subtitle)\"></span>\n            </template>""\n\n            <div v-if=\"typeof item.progress === 'number'\" style=\"width:100%;margin-top:4px\">\n              <v-progress-linear :model-value=\"item.progress\" height=\"3\" rounded color=\"primary\" />\n            </div>\n\n            <template v-slot:append v-if=\"data.moreActions && (item.isHovered || item.menuOpen)\">\n              <v-menu\n                v-if=\"data.more_menu && data.more_menu.length\"\n                @update:model-value=\"v => item.menuOpen = v\"\n              >\n                <template v-slot:activator=\"{ props: act }\">\n                  <v-btn\n                    v-bind=\"act\"\n                    color=\"primary\"\n                    variant=\"text\"\n                    density=\"compact\"\n                    size=\"small\"\n                    @click.stop\n                  >{{data.moreText || 'More...'}}</v-btn>\n                </template>\n                <v-list density=\"compact\" style=\"max-height:320px;overflow-y:auto\">\n                  <v-list-item\n                    v-for=\"(m, mi) in data.more_menu\"\n                    :key=\"mi\"\n                    :value=\"m.key\"\n                    @click.stop=\"onserver('myaction', {index: i, value: item.title, action: m.key})\"\n                  >\n                    <template v-slot:prepend v-if=\"m.icon\">\n                      <v-icon :icon=\"m.icon\" size=\"18\"></v-icon>\n                    </template>\n                    <v-list-item-title :style=\"m.danger ? 'color:#c62828' : ''\">{{m.title}}</v-list-item-title>\n                  </v-list-item>\n                </v-list>\n              </v-menu>\n              <template v-else>\n                <v-btn\n                  v-if=\"data.moreText\"\n                  color=\"primary\"\n                  variant=\"text\"\n                  density=\"compact\"\n                  size=\"small\"\n                  @click.stop=\"onserver('myaction', {index: i, value: item.title})\"\n                >{{data.""moreText}}</v-btn>\n                <v-btn\n                  v-else\n                  color=\"grey-lighten-1\"\n                  icon=\"mdi-dots-horizontal\"\n                  variant=\"text\"\n                  density=\"compact\"\n                  @click.stop=\"onserver('myaction', {index: i, value: item.title})\"\n                ></v-btn>\n              </template>\n            </template>\n          </v-list-item>\n        </v-list>\n      </v-sheet>\n      </div>\n    enablegcint | strisenabledsimplestart/ss_ui/listbox.py_DEDUP_WINDOW_ELISTBOX_SCHEMA__Pyx_PyDict_NextRef_Rawaction_actual_itemsanyasyncio.coroutinesattrboolborder_build_eventcallablecategorychangecheck_schema_kwargs__class_getitem__clickablecline_in_tracebackconfigcontentddatadefaultdefault_elevation_dispatch_if_newdivider__doc__docdropdrop_data_droppabledroppableeelevationeveventeventDataeventsextra_fire_row_callback__func__gethandle_event_datahandlers_has_itemclick_has_ondragenter_has_ondragleaveiidxindindexint_is_coroutineitemclickitemdropitemskkeykwargslabellast_last_firedlineslistlistboxlistbox.<locals>._actual_itemslistbox.<locals>._build_eventlistbox.<locals>._build_event.<locals>._Elistbox.<locals>._dispatch_if_new.<locals>._Rawlistbox.<locals>._dispatch_if_newlistbox.<locals>._fire_row_callback.<locals>._Rawlistbox.<locals>._fire_row_callbacklistbox.<locals>._unpack_indexlistbox.<locals>.wrap_changelistbox.<locals>.wrap_dragenterlistbox.<locals>.wrap_dragleavelistbox.<locals>.wrap_item_clicklistbox.<locals>.wrap_itemdroplistbox.<locals>.wrap_onaction__main__md_subtitlemd_title__metaclass__mode__module__monotonicmoremoreActionsmoreTextmore_menumore_textmyactionmychange__name__namenowobjectonactiononchangeondragenterondragleaveondroponeoptionsparamspayloadpayload_keypayload_valpoppositional__prepare____qualname__raw_eventreactiveresrowdragenterrowdragleaveselected_selected__set_name__setdefaultshadow_rgbshow_titlesimplestart.ss_ui.listboxss_coress_core.componentss_core.configss_core.ut""ilsstr__test__threetimetitletwotype_unpack_indexuser_cbvvalvaluevaluesvuetifywidthwrap_changewrap_dragenterwrap_dragleavewrap_item_clickwrap_itemdropwrap_onactionx\320\000\023\2201\360B\001\000\005\030\220q\230\013\2408\2501\330\004\017\210v\220T\230\021\230,\240a\330\004\017\210v\220T\230\021\230,\240a\330\004\022\220&\230\004\230A\230_\250A\330\004\022\220&\230\004\230A\230_\250A\330\004\r\210V\2204\220q\230\n\240!\330\004\020\220\006\220d\230!\230=\250\001\360\016\000\005\021\220\006\220d\230!\230<\240q\330\004\005\330\010\021\220\021\330\010\021\220\021\330\010\024\220A\330\010\022\220&\230\004\230A\230Z\240q\330\010\025\220V\2304\230q\240\r\250V\2601\360\006\000\t\027\220a\340\010\021\220\026\220t\2301\230I\240Q\330\010\021\220\026\220t\2301\230I\240Q\330\010\023\2204\220q\230\006\230d\240!\240;\250a\330\010\020\220\006\220d\230!\2308\2401\330\010\025\220V\2304\230q\240\r\250Q\330\010\027\220v\230T\240\021\240(\250!\330\010\024\220F\230$\230a\230}\250A\330\010\025\220V\2304\230q\240\r\250Q\330\010\026\220f\230D\240\001\240\036\250q\330\010\024\220D\230\001\230\026\230t\2401\240L\260\001\330\010\027\220t\2301\230F\240$\240a\240\177\260a\330\010\026\220d\230!\2306\240\024\240Q\240m\2601\360\006\000\t\035\230L\250\007\250q\330\010\034\230L\250\007\250q\330\010\032\230)\2407\250!\360\006\000\005\006\360\n\000\005\006\360(\000\005\006\360&\000\005\025\220A\330\004\022\220!\2201\340\004\034\230A\360>\000\005\006\360\n\000\005\006\360\014\000\005,\320+=\270Q\360\"\000\005\006\360\026\000\005\006\360\010\000\005\006\360\010\000\005\006\360$\000\005\013\210'\220\021\220!\360z\003\000\n\017\210f\220J\230k\250\021\330\010\024\220A\330\010\025\320\025(\250\016\260a\330\010\024\320\024%\240^\2601\330\010\030\230\001\330\010\030\230\001\330\010\024\220A\360\006\000\005\014\2101\200A\330\010\013\2107\220!\2204\220q\230\n\240!\330\014\023\2204\220q\230\010\240\001\330\010\017\210t\2201\220A\200A\360\014\000\t\023\220'\230\021\230'\240\031\250&\260\003\2607\270!\2707\300(\310!""\330\010\016\210a\330\010\024\220A\330\010\013\210:\220Q\220i\230q\330\014\022\220'\230\024\230Q\230a\330\014\030\230\007\230t\2401\240A\330\010\t\330\014\022\220#\220Q\220a\330\020\033\2301\330\014\022\220!\330\010\032\230!\2308\2405\250\014\260M\300\034\310Q\200A\330\010\022\220'\230\021\230'\240\031\250&\260\003\2607\270!\2707\300(\310!\330\010\016\210a\330\010\016\210a\330\010\021\220\021\330\010\013\210:\220Q\220i\230q\330\014\022\220'\230\024\230Q\230a\330\014\022\220'\230\024\230Q\230a\330\014\025\220W\230D\240\001\240\021\330\010\032\230!\230:\240U\250,\260i\270|\3105\320PW\320WX\200A\360\014\000\t\023\220!\340\010\014\210H\220A\220Y\230a\330\014\020\220\007\220q\230\t\240\026\240q\330\014\017\210r\220\027\230\005\230T\240\024\240Z\250q\260\003\2608\2703\270j\310\001\310\024\310U\320RW\320WX\330\020\032\230!\330\020\021\330\010\013\2108\2203\220a\330\014\023\2201\330\010\t\330\014\023\2203\220a\220q\330\020\033\2301\330\014\023\2201\200A\340\010\014\210L\230\001\230\021\330\010\030\230\001\230\023\230J\240a\200A\340\010\t\340\010\020\220\r\230Q\330\010\014\210B\210a\330\010\013\210:\220Q\220e\2301\330\014\r\210Y\220a\340\014\r\210Y\220m\2401\240A\330\010\013\210:\220Q\220a\220x\230u\240D\250\002\250#\250Q\250i\260s\270!\2701\330\014\r\210Y\220e\2301\230A\230W\240D\250\001\250\031\260#\260Q\260a\260q\340\014\r\210Y\220c\230\021\230(\240$\240g\250Z\260q\330\010\017\210q\200A\330\010\016\210m\2301\230A\330\010\032\230!\230=\250\001\200A\340\010\016\210m\2301\230A\330\010\014\210L\230\001\230\021\330\010\030\230\001\230\023\230J\240a\320\004\034\230A\330\010\017\210q\220\010\230\001\230\021\330\010\016\210d\220*\230A\330\010\017\210{\230!\2301\330\010\013\2105\220\007\220u\230D\240\004\240A\240S\250\003\2504\250u\260D\270\002\270$\270a\270t\3002\300Q\330\014\r\330\010\023\2201\220F\230%\230q\360\006\000\t\014\2109\220A\220Q\330\010\013\2109\220A\220Q\340\010\013\210:\220Q\220a\220x\230q\330\014\r\330\020\024\220A\220^\2401\240A\330\023\024\360\006\000\t\014\2109""\220C\220q\330\014\r\360\006\000\t\014\210:\220S\230\001\330\014\r\340\014\030\230\004\230A\330\010\021\220\031\230!\2301\330\010\021\220\031\230!\2301\330\010\024\320\024%\240Q\240k\260\021\330\010\020\220\001\220\021\320\004+\320+=\270Q\330\010\013\2108\2203\220a\330\014\r\330\010\t\340\010\r\210T\220\021\330\010\n\210)\2201\330\010\014\210C\210u\220E\230\026\230q\330\014\023\2201\220D\230\003\2301\330\010\013\210<\220w\230a\330\014\023\2201\220D\230\r\240Q\340\014\017\210|\2303\230a\330\020\022\220)\2301\330\010\r\320\r\036\230a\230t\2401\330\010\017\210q\220\001";
+    #else /* compression: none (10532 bytes) */
+const char* const bytes = "165, 166, 170Accept HTML5 drag-and-drop dropsAllow click-to-selectCustom data merged into event.dataDrag-enter callbackDrag-leave callbackDrop callbackInitially selected itemItem action callbackItem action firedItem droppedItem list (first positional argument)Lines per itemList title (second positional argument)List width; numbers become pxMore-actions menu itemsMore-actions textMulti-select modeRender subtitles as markdownRender titles as markdownSelection-change callbackSelection changedShadow levelShow borderShow dividers between itemsShow item title lineShow more-actions menu (shortcut of moreActions).?disable\n      <div style=\"display: inline-block; width: 100%;\">\n      <v-sheet :width=\"data.width || 300\" :border=\"data.border !== false\" :elevation=\"data.elevation\" :style=\"{ '--v-shadow-color': data.shadow_rgb }\">\n        <v-list\n          :lines=\"data.lines || 'one'\"\n          :clickable=\"data.clickable === true\"\n          density=\"compact\"\n        >\n          <div v-if=\"data.show_title && data.label\" class=\"pa-4 pb-2\">\n            <div class=\"text-h6 font-weight-medium\">{{data.label}}</div>\n            <v-divider class=\"mt-2\" />\n          </div>\n\n          <v-list-item\n            v-for=\"(item, i) in data.items || []\"\n            :key=\"i\"\n            :value=\"i\"\n            :active=\"data.selected === i && data.clickable === true\"\n            :title=\"item.title\"\n            :subtitle=\"item.subtitle\"\n            :ripple=\"false\"\n            :style=\"[{ borderBottom: data.divider && i < (data.items || []).length - 1 ? '1px solid rgba(0,0,0,0.08)' : 'none' }, (data.selected === i && data.clickable === true) ? { backgroundColor: 'rgba(96,165,250,0.22)', borderRadius: '6px' } : {}]\"\n            :class=\"data._droppable ? 'ss-droppable-row' : ''\"\n            @mouseenter=\"item.isHovered = true\"\n            @mouseleave=\"item.isHovered = false\"\n            @click=\"data.clickable === true ? (data.selecte""d = i, data._has_itemclick ? onserver('itemclick', i) : null) : null\"\n            @dragover.prevent=\"data._droppable ? (function(e){ try{ e.dataTransfer.dropEffect='move' }catch(er){} var el=e.currentTarget; if(el&&el.style.outline!=='1px dashed #aaa'){ el.style.outline='1px dashed #aaa'; el.style.backgroundColor='rgba(0,0,0,0.04)'; } }($event)) : null\"\n            @dragenter=\"data._droppable ? (function(e){ var el=e.currentTarget; if(el&&el.parentElement)el.parentElement.querySelectorAll('.ss-droppable-row').forEach(function(n){ n.style.outline=''; n.style.backgroundColor=''; }); if(el){ el.style.outline='1px dashed #aaa'; el.style.backgroundColor='rgba(0,0,0,0.04)'; } if (data._has_ondragenter) { onserver('rowdragenter',i); } }($event)) : null\"\n            @dragleave=\"data._droppable ? (function(e){ var el=e.currentTarget; if(el){ el.style.outline=''; el.style.backgroundColor=''; } if (data._has_ondragleave) { onserver('rowdragleave',i); } }($event)) : null\"\n            @drop=\"data._droppable ? (function(e){ e.preventDefault(); try{ var p=e.currentTarget?e.currentTarget.parentElement:null; if(p)p.querySelectorAll('.ss-droppable-row').forEach(function(n){ n.style.outline=''; n.style.backgroundColor=''; }); }catch(er){} var d=''; try{ d=e.dataTransfer.getData('text/plain')||'' }catch(er){} onserver('itemdrop',{i:i,d:d}); }($event)) : null\"\n          >\n            <template v-slot:prepend>\n              <div class=\"mr-3 d-flex align-center\" style=\"height: 100%;\">\n                <!--\n                  prepend_avatar \344\270\244\347\247\215\346\255\243\347\241\256\347\224\250\346\263\225\357\274\232\n                  (a) \344\274\240\345\255\227\347\254\246\344\270\262\345\233\276\347\211\207URL \342\206\222 \351\234\200\350\246\201\345\220\214\346\227\266\344\274\240 mode=True \346\210\226 mode='avatar'\n                      <v-avatar :image=\"...\" size=\"40\">\n                  (b) \346\203\263\346\230\276\347\244\272 icon / Bootstrap icon"" \347\232\204\347\273\204\344\273\266\357\274\232**\344\270\215\350\246\201\347\224\250 prepend_avatar \345\255\227\346\256\265**\357\274\214\n                      \346\224\271\347\224\250 item.icon \345\255\227\346\256\265\357\274\210\344\270\213\351\235\242\347\254\254 2 \345\210\206\346\224\257\357\274\211\n                  \345\220\246\345\210\231\344\274\240\345\205\245\347\232\204 ss.icon(...) Python \345\257\271\350\261\241\344\274\232\350\242\253\345\272\217\345\210\227\345\214\226\345\220\216\350\267\221\345\210\260 sheet \345\244\226\345\261\202\357\274\214\n                  \351\200\240\346\210\220\"\345\233\276\346\240\207\346\230\276\347\244\272\345\210\260 listbox \345\244\226\351\235\242\"\347\232\204\350\247\206\350\247\211 bug\357\274\214\346\211\200\344\273\245\350\277\231\351\207\214\346\230\276\345\274\217\345\212\240 typeof==='string'\n                -->\n                <v-avatar\n                  v-if=\"(data.mode === true || data.mode === 'avatar') && typeof item.prepend_avatar === 'string' && item.prepend_avatar.length > 0\"\n                  :image=\"item.prepend_avatar\"\n                  :size=\"item.avatar_size || 40\"\n                />\n                <v-icon\n                  v-else-if=\"item.icon\"\n                  :icon=\"item.icon\"\n                  :size=\"item.icon_size\"\n                />\n                <v-avatar\n                  v-else-if=\"item.avatar_text\"\n                  :color=\"item.avatar_color || 'primary'\"\n                  :size=\"item.avatar_size || 28\"\n                  class=\"text-white\"\n                >{{ item.avatar_text }}</v-avatar>\n              </div>\n            </template>\n\n            <template v-slot:title v-if=\"data.md_title\">\n              <span v-html=\"renderMd(item.title)\"></span>\n            </template>\n\n            <template v-slot:subtitle v-if=\"data.md_subtitle\">\n              <span v-html=\"renderMd(item.subtitle)\"></span>\n            </template>""\n\n            <div v-if=\"typeof item.progress === 'number'\" style=\"width:100%;margin-top:4px\">\n              <v-progress-linear :model-value=\"item.progress\" height=\"3\" rounded color=\"primary\" />\n            </div>\n\n            <template v-slot:append v-if=\"data.moreActions && (item.isHovered || item.menuOpen)\">\n              <v-menu\n                v-if=\"data.more_menu && data.more_menu.length\"\n                @update:model-value=\"v => item.menuOpen = v\"\n              >\n                <template v-slot:activator=\"{ props: act }\">\n                  <v-btn\n                    v-bind=\"act\"\n                    color=\"primary\"\n                    variant=\"text\"\n                    density=\"compact\"\n                    size=\"small\"\n                    @click.stop\n                  >{{data.moreText || 'More...'}}</v-btn>\n                </template>\n                <v-list density=\"compact\" style=\"max-height:320px;overflow-y:auto\">\n                  <v-list-item\n                    v-for=\"(m, mi) in data.more_menu\"\n                    :key=\"mi\"\n                    :value=\"m.key\"\n                    @click.stop=\"onserver('myaction', {index: i, value: item.title, action: m.key})\"\n                  >\n                    <template v-slot:prepend v-if=\"m.icon\">\n                      <v-icon :icon=\"m.icon\" size=\"18\"></v-icon>\n                    </template>\n                    <v-list-item-title :style=\"m.danger ? 'color:#c62828' : ''\">{{m.title}}</v-list-item-title>\n                  </v-list-item>\n                </v-list>\n              </v-menu>\n              <template v-else>\n                <v-btn\n                  v-if=\"data.moreText\"\n                  color=\"primary\"\n                  variant=\"text\"\n                  density=\"compact\"\n                  size=\"small\"\n                  @click.stop=\"onserver('myaction', {index: i, value: item.title})\"\n                >{{data.""moreText}}</v-btn>\n                <v-btn\n                  v-else\n                  color=\"grey-lighten-1\"\n                  icon=\"mdi-dots-horizontal\"\n                  variant=\"text\"\n                  density=\"compact\"\n                  @click.stop=\"onserver('myaction', {index: i, value: item.title})\"\n                ></v-btn>\n              </template>\n            </template>\n          </v-list-item>\n        </v-list>\n      </v-sheet>\n      </div>\n    enablegcint | strisenabledsimplestart/ss_ui/listbox.py_DEDUP_WINDOW_ELISTBOX_SCHEMA__Pyx_PyDict_NextRef_Rawaction_actual_itemsanyasyncio.coroutinesattrboolborder_build_eventcallablecategorychangecheck_schema_kwargs__class_getitem__clickablecline_in_tracebackconfigcontentddatadefaultdefault_elevation_dispatch_if_newdivider__doc__docdropdrop_data_droppabledroppableeelevationeveventeventDataeventsextra_fire_row_callback__func__gethandle_event_datahandlers_has_itemclick_has_ondragenter_has_ondragleaveiidxindindexint_is_coroutineitemclickitemdropitemskkeykwargslabellast_last_firedlineslistlistboxlistbox.<locals>._actual_itemslistbox.<locals>._build_eventlistbox.<locals>._build_event.<locals>._Elistbox.<locals>._dispatch_if_new.<locals>._Rawlistbox.<locals>._dispatch_if_newlistbox.<locals>._fire_row_callback.<locals>._Rawlistbox.<locals>._fire_row_callbacklistbox.<locals>._unpack_indexlistbox.<locals>.wrap_changelistbox.<locals>.wrap_dragenterlistbox.<locals>.wrap_dragleavelistbox.<locals>.wrap_item_clicklistbox.<locals>.wrap_itemdroplistbox.<locals>.wrap_onaction__main__md_subtitlemd_title__metaclass__mode__module__monotonicmoremoreActionsmoreTextmore_menumore_textmyactionmychange__name__namenowobjectonactiononchangeondragenterondragleaveondroponeoptionsparamspayloadpayload_keypayload_valpoppositional__prepare____qualname__raw_eventreactiveresrowdragenterrowdragleaveselected_selected__set_name__setdefaultshadow_rgbshow_titlesimplestart.ss_ui.listboxss_coress_core.componentss_core.configss_core.ut""ilsstr__test__threetimetitletwotype_unpack_indexuser_cbvvalvaluevaluesvuetifywidthwrap_changewrap_dragenterwrap_dragleavewrap_item_clickwrap_itemdropwrap_onactionx\320\000\023\2201\360B\001\000\005\030\220q\230\013\2408\2501\330\004\017\210v\220T\230\021\230,\240a\330\004\017\210v\220T\230\021\230,\240a\330\004\022\220&\230\004\230A\230_\250A\330\004\022\220&\230\004\230A\230_\250A\330\004\r\210V\2204\220q\230\n\240!\330\004\020\220\006\220d\230!\230=\250\001\360\016\000\005\021\220\006\220d\230!\230<\240q\330\004\005\330\010\021\220\021\330\010\021\220\021\330\010\024\220A\330\010\022\220&\230\004\230A\230Z\240q\330\010\025\220V\2304\230q\240\r\250V\2601\360\006\000\t\027\220a\340\010\021\220\026\220t\2301\230I\240Q\330\010\021\220\026\220t\2301\230I\240Q\330\010\023\2204\220q\230\006\230d\240!\240;\250a\330\010\020\220\006\220d\230!\2308\2401\330\010\025\220V\2304\230q\240\r\250Q\330\010\027\220v\230T\240\021\240(\250!\330\010\024\220F\230$\230a\230}\250A\330\010\025\220V\2304\230q\240\r\250Q\330\010\026\220f\230D\240\001\240\036\250q\330\010\024\220D\230\001\230\026\230t\2401\240L\260\001\330\010\027\220t\2301\230F\240$\240a\240\177\260a\330\010\026\220d\230!\2306\240\024\240Q\240m\2601\360\006\000\t\035\230L\250\007\250q\330\010\034\230L\250\007\250q\330\010\032\230)\2407\250!\360\006\000\005\006\360\n\000\005\006\360(\000\005\006\360&\000\005\025\220A\330\004\022\220!\2201\340\004\034\230A\360:\000\005\006\360\n\000\005\006\360\014\000\005,\320+=\270Q\360\"\000\005\006\360\026\000\005\006\360\010\000\005\006\360\010\000\005\006\360$\000\005\013\210'\220\021\220!\360z\003\000\n\017\210f\220J\230k\250\021\330\010\024\220A\330\010\025\320\025(\250\016\260a\330\010\024\320\024%\240^\2601\330\010\030\230\001\330\010\030\230\001\330\010\024\220A\360\006\000\005\014\2101\200A\330\010\013\2107\220!\2204\220q\230\n\240!\330\014\023\2204\220q\230\010\240\001\330\010\017\210t\2201\220A\200A\360\014\000\t\023\220'\230\021\230'\240\031\250&\260\003\2607\270!\2707\300(\310!""\330\010\016\210a\330\010\024\220A\330\010\013\210:\220Q\220i\230q\330\014\022\220'\230\024\230Q\230a\330\014\030\230\007\230t\2401\240A\330\010\t\330\014\022\220#\220Q\220a\330\020\033\2301\330\014\022\220!\330\010\032\230!\2308\2405\250\014\260M\300\034\310Q\200A\330\010\022\220'\230\021\230'\240\031\250&\260\003\2607\270!\2707\300(\310!\330\010\016\210a\330\010\016\210a\330\010\021\220\021\330\010\013\210:\220Q\220i\230q\330\014\022\220'\230\024\230Q\230a\330\014\022\220'\230\024\230Q\230a\330\014\025\220W\230D\240\001\240\021\330\010\032\230!\230:\240U\250,\260i\270|\3105\320PW\320WX\200A\360\014\000\t\023\220!\340\010\014\210H\220A\220Y\230a\330\014\020\220\007\220q\230\t\240\026\240q\330\014\017\210r\220\027\230\005\230T\240\024\240Z\250q\260\003\2608\2703\270j\310\001\310\024\310U\320RW\320WX\330\020\032\230!\330\020\021\330\010\013\2108\2203\220a\330\014\023\2201\330\010\t\330\014\023\2203\220a\220q\330\020\033\2301\330\014\023\2201\200A\340\010\014\210L\230\001\230\021\330\010\030\230\001\230\023\230J\240a\200A\340\010\t\340\010\020\220\r\230Q\330\010\014\210B\210a\330\010\013\210:\220Q\220e\2301\330\014\r\210Y\220a\340\014\r\210Y\220m\2401\240A\330\010\013\210:\220Q\220a\220x\230u\240D\250\002\250#\250Q\250i\260s\270!\2701\330\014\r\210Y\220e\2301\230A\230W\240D\250\001\250\031\260#\260Q\260a\260q\340\014\r\210Y\220c\230\021\230(\240$\240g\250Z\260q\330\010\017\210q\200A\330\010\016\210m\2301\230A\330\010\032\230!\230=\250\001\200A\340\010\016\210m\2301\230A\330\010\014\210L\230\001\230\021\330\010\030\230\001\230\023\230J\240a\320\004\034\230A\330\010\017\210q\220\010\230\001\230\021\330\010\016\210d\220*\230A\330\010\017\210{\230!\2301\330\010\013\2105\220\007\220u\230D\240\004\240A\240S\250\003\2504\250u\260D\270\002\270$\270a\270t\3002\300Q\330\014\r\330\010\023\2201\220F\230%\230q\360\006\000\t\014\2109\220A\220Q\330\010\013\2109\220A\220Q\360\006\000\t\014\210:\220Q\220a\220x\230q\330\014\017\210|\2301\230A\340\010\013\2109\220C\220q\330\014\r\360""\006\000\t\014\210:\220S\230\001\330\014\r\340\014\030\230\004\230A\330\010\021\220\031\230!\2301\330\010\021\220\031\230!\2301\330\010\024\320\024%\240Q\240k\260\021\330\010\020\220\001\220\021\320\004+\320+=\270Q\330\010\013\2108\2203\220a\330\014\r\330\010\t\340\010\r\210T\220\021\330\010\n\210)\2201\330\010\014\210C\210u\220E\230\026\230q\330\014\023\2201\220D\230\003\2301\330\010\013\210<\220w\230a\330\014\023\2201\220D\230\r\240Q\340\014\017\210|\2303\230a\330\020\022\220)\2301\330\010\r\320\r\036\230a\230t\2401\330\010\017\210q\220\001";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
@@ -8385,37 +8308,37 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_dispatch_if_new, __pyx_mstate->__pyx_kp_b_iso88591_A_q_d_A_1_5_uD_AS_4uD_at2Q_1F_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 196};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 194};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_e};
     __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_wrap_change, __pyx_mstate->__pyx_kp_b_iso88591_A_L_Ja, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 201};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 199};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_ind, __pyx_mstate->__pyx_n_u_e};
     __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_wrap_item_click, __pyx_mstate->__pyx_kp_b_iso88591_A_m1A_L_Ja, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {4, 0, 0, 9, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 207};
+    const __Pyx_PyCode_New_function_description descr = {4, 0, 0, 9, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 205};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_user_cb, __pyx_mstate->__pyx_n_u_index, __pyx_mstate->__pyx_n_u_payload_key, __pyx_mstate->__pyx_n_u_payload_val, __pyx_mstate->__pyx_n_u_extra, __pyx_mstate->__pyx_n_u_Raw, __pyx_mstate->__pyx_n_u_ev, __pyx_mstate->__pyx_n_u_k, __pyx_mstate->__pyx_n_u_v};
     __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_fire_row_callback, __pyx_mstate->__pyx_kp_b_iso88591_Q_83a_T_1_CuE_q_1D_1_wa_1D_Q_3a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 224};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 222};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_payload, __pyx_mstate->__pyx_n_u_idx, __pyx_mstate->__pyx_n_u_val, __pyx_mstate->__pyx_n_u_action};
     __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_wrap_onaction, __pyx_mstate->__pyx_kp_b_iso88591_A_7_7_a_a_Qiq_Qa_Qa_WD_U_i_5PWWX, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 235};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 233};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_idx};
     __pyx_mstate_global->__pyx_codeobj_tab[8] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_wrap_dragenter, __pyx_mstate->__pyx_kp_b_iso88591_A_m1A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[8])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 239};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 237};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_idx};
     __pyx_mstate_global->__pyx_codeobj_tab[9] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_wrap_dragleave, __pyx_mstate->__pyx_kp_b_iso88591_A_m1A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[9])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 243};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 241};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_payload, __pyx_mstate->__pyx_n_u_idx, __pyx_mstate->__pyx_n_u_drop_data};
     __pyx_mstate_global->__pyx_codeobj_tab[10] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_listbox_py, __pyx_mstate->__pyx_n_u_wrap_itemdrop, __pyx_mstate->__pyx_kp_b_iso88591_A_7_7_a_A_Qiq_Qa_t1A_Qa_1_85_M_Q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[10])) goto bad;
   }

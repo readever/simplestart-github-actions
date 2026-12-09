@@ -1909,6 +1909,9 @@ static CYTHON_INLINE PyObject *__Pyx__GetModuleGlobalName(PyObject *name);
 /* RaiseClosureNameError.proto */
 static void __Pyx_RaiseClosureNameError(const char *varname);
 
+/* GetAttr3.proto */
+static CYTHON_INLINE PyObject *__Pyx_GetAttr3(PyObject *, PyObject *, PyObject *);
+
 /* PyObjectFastCallMethod.proto */
 #if CYTHON_VECTORCALL && PY_VERSION_HEX >= 0x03090000
 #define __Pyx_PyObject_FastCallMethod(name, args, nargsf) PyObject_VectorcallMethod(name, args, nargsf, NULL)
@@ -2336,8 +2339,9 @@ int __pyx_module_is_main_simplestart__ss_ui__dialog = 0;
 /* #### Code section: string_decls ### */
 /* #### Code section: decls ### */
 static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObject *__pyx_self, PyObject *__pyx_v_event); /* proto */
-static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2open(PyObject *__pyx_self); /* proto */
-static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4close(PyObject *__pyx_self); /* proto */
+static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2myclosed(PyObject *__pyx_self, PyObject *__pyx_v_event); /* proto */
+static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4open(PyObject *__pyx_self); /* proto */
+static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_6close(PyObject *__pyx_self); /* proto */
 static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_title, PyObject *__pyx_v_kwargs); /* proto */
 static PyObject *__pyx_tp_new_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
 /* #### Code section: late_includes ### */
@@ -2365,9 +2369,9 @@ typedef struct {
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_items;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_pop;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_values;
-  PyObject *__pyx_tuple[1];
-  PyObject *__pyx_codeobj_tab[4];
-  PyObject *__pyx_string_tab[109];
+  PyObject *__pyx_tuple[2];
+  PyObject *__pyx_codeobj_tab[5];
+  PyObject *__pyx_string_tab[115];
 /* #### Code section: module_state_contents ### */
 /* CommonTypesMetaclass.module_state_decls */
 PyTypeObject *__pyx_CommonTypesMetaclassType;
@@ -2454,74 +2458,80 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_n_u_check_schema_kwargs __pyx_string_tab[38]
 #define __pyx_n_u_cline_in_traceback __pyx_string_tab[39]
 #define __pyx_n_u_close __pyx_string_tab[40]
-#define __pyx_n_u_confirm __pyx_string_tab[41]
-#define __pyx_n_u_confirm_text __pyx_string_tab[42]
-#define __pyx_n_u_container_id __pyx_string_tab[43]
-#define __pyx_n_u_data __pyx_string_tab[44]
-#define __pyx_n_u_default __pyx_string_tab[45]
-#define __pyx_n_u_dense __pyx_string_tab[46]
-#define __pyx_n_u_dialog __pyx_string_tab[47]
-#define __pyx_n_u_dialogInited __pyx_string_tab[48]
-#define __pyx_n_u_dialogVisible __pyx_string_tab[49]
-#define __pyx_n_u_dialog_locals_close __pyx_string_tab[50]
-#define __pyx_n_u_dialog_locals_myonclose __pyx_string_tab[51]
-#define __pyx_n_u_dialog_locals_open __pyx_string_tab[52]
-#define __pyx_n_u_dlg __pyx_string_tab[53]
-#define __pyx_n_u_dlg_container __pyx_string_tab[54]
-#define __pyx_n_u_doc __pyx_string_tab[55]
-#define __pyx_n_u_event __pyx_string_tab[56]
-#define __pyx_n_u_eventData __pyx_string_tab[57]
-#define __pyx_n_u_event_data __pyx_string_tab[58]
-#define __pyx_n_u_events __pyx_string_tab[59]
-#define __pyx_n_u_feedback __pyx_string_tab[60]
-#define __pyx_n_u_fullscreen __pyx_string_tab[61]
-#define __pyx_n_u_func __pyx_string_tab[62]
-#define __pyx_n_u_handle_event_data __pyx_string_tab[63]
-#define __pyx_n_u_handlers __pyx_string_tab[64]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[65]
-#define __pyx_n_u_items __pyx_string_tab[66]
-#define __pyx_n_u_kwargs __pyx_string_tab[67]
-#define __pyx_n_u_main __pyx_string_tab[68]
-#define __pyx_n_u_module __pyx_string_tab[69]
-#define __pyx_n_u_myonclose __pyx_string_tab[70]
-#define __pyx_n_u_name __pyx_string_tab[71]
-#define __pyx_n_u_name_2 __pyx_string_tab[72]
-#define __pyx_n_u_onclose __pyx_string_tab[73]
-#define __pyx_n_u_open __pyx_string_tab[74]
-#define __pyx_n_u_padding __pyx_string_tab[75]
-#define __pyx_n_u_padding_class __pyx_string_tab[76]
-#define __pyx_n_u_padding_utility_class __pyx_string_tab[77]
-#define __pyx_n_u_params __pyx_string_tab[78]
-#define __pyx_n_u_persistent __pyx_string_tab[79]
-#define __pyx_n_u_pop __pyx_string_tab[80]
-#define __pyx_n_u_positional __pyx_string_tab[81]
-#define __pyx_n_u_qualname __pyx_string_tab[82]
-#define __pyx_n_u_reactive __pyx_string_tab[83]
-#define __pyx_n_u_res __pyx_string_tab[84]
-#define __pyx_n_u_scale __pyx_string_tab[85]
-#define __pyx_n_u_scrollStrategy __pyx_string_tab[86]
-#define __pyx_n_u_scroll_strategy __pyx_string_tab[87]
-#define __pyx_n_u_set_name __pyx_string_tab[88]
-#define __pyx_n_u_setdefault __pyx_string_tab[89]
-#define __pyx_n_u_simplestart_ss_ui_dialog __pyx_string_tab[90]
-#define __pyx_n_u_ss_core __pyx_string_tab[91]
-#define __pyx_n_u_ss_core_component __pyx_string_tab[92]
-#define __pyx_n_u_ss_core_utils __pyx_string_tab[93]
-#define __pyx_n_u_str __pyx_string_tab[94]
-#define __pyx_n_u_test __pyx_string_tab[95]
-#define __pyx_n_u_title __pyx_string_tab[96]
-#define __pyx_n_u_transition __pyx_string_tab[97]
-#define __pyx_n_u_type __pyx_string_tab[98]
-#define __pyx_n_u_uuid __pyx_string_tab[99]
-#define __pyx_n_u_uuid4 __pyx_string_tab[100]
-#define __pyx_n_u_values __pyx_string_tab[101]
-#define __pyx_n_u_vuetify __pyx_string_tab[102]
-#define __pyx_n_u_vuetify_base __pyx_string_tab[103]
-#define __pyx_n_u_width __pyx_string_tab[104]
-#define __pyx_kp_b_iso88591_1_q_F_ay_fD_A_t1M_F_ay_t1N_t1N __pyx_string_tab[105]
-#define __pyx_kp_b_iso88591_A_1_1A __pyx_string_tab[106]
-#define __pyx_kp_b_iso88591_A_5_A_5_1_5_a __pyx_string_tab[107]
-#define __pyx_kp_b_iso88591_A_5_A_a __pyx_string_tab[108]
+#define __pyx_n_u_closed __pyx_string_tab[41]
+#define __pyx_n_u_confirm __pyx_string_tab[42]
+#define __pyx_n_u_confirm_text __pyx_string_tab[43]
+#define __pyx_n_u_container_id __pyx_string_tab[44]
+#define __pyx_n_u_data __pyx_string_tab[45]
+#define __pyx_n_u_default __pyx_string_tab[46]
+#define __pyx_n_u_dense __pyx_string_tab[47]
+#define __pyx_n_u_dialog __pyx_string_tab[48]
+#define __pyx_n_u_dialogInited __pyx_string_tab[49]
+#define __pyx_n_u_dialogVisible __pyx_string_tab[50]
+#define __pyx_n_u_dialog_locals_close __pyx_string_tab[51]
+#define __pyx_n_u_dialog_locals_myclosed __pyx_string_tab[52]
+#define __pyx_n_u_dialog_locals_myonclose __pyx_string_tab[53]
+#define __pyx_n_u_dialog_locals_open __pyx_string_tab[54]
+#define __pyx_n_u_dlg __pyx_string_tab[55]
+#define __pyx_n_u_dlg_container __pyx_string_tab[56]
+#define __pyx_n_u_doc __pyx_string_tab[57]
+#define __pyx_n_u_event __pyx_string_tab[58]
+#define __pyx_n_u_eventData __pyx_string_tab[59]
+#define __pyx_n_u_event_data __pyx_string_tab[60]
+#define __pyx_n_u_events __pyx_string_tab[61]
+#define __pyx_n_u_feedback __pyx_string_tab[62]
+#define __pyx_n_u_fullscreen __pyx_string_tab[63]
+#define __pyx_n_u_func __pyx_string_tab[64]
+#define __pyx_n_u_handle_event_data __pyx_string_tab[65]
+#define __pyx_n_u_handlers __pyx_string_tab[66]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[67]
+#define __pyx_n_u_items __pyx_string_tab[68]
+#define __pyx_n_u_kwargs __pyx_string_tab[69]
+#define __pyx_n_u_main __pyx_string_tab[70]
+#define __pyx_n_u_module __pyx_string_tab[71]
+#define __pyx_n_u_myclosed __pyx_string_tab[72]
+#define __pyx_n_u_myonclose __pyx_string_tab[73]
+#define __pyx_n_u_name __pyx_string_tab[74]
+#define __pyx_n_u_name_2 __pyx_string_tab[75]
+#define __pyx_n_u_onclose __pyx_string_tab[76]
+#define __pyx_n_u_open __pyx_string_tab[77]
+#define __pyx_n_u_padding __pyx_string_tab[78]
+#define __pyx_n_u_padding_class __pyx_string_tab[79]
+#define __pyx_n_u_padding_utility_class __pyx_string_tab[80]
+#define __pyx_n_u_params __pyx_string_tab[81]
+#define __pyx_n_u_persistent __pyx_string_tab[82]
+#define __pyx_n_u_pop __pyx_string_tab[83]
+#define __pyx_n_u_positional __pyx_string_tab[84]
+#define __pyx_n_u_qualname __pyx_string_tab[85]
+#define __pyx_n_u_reactive __pyx_string_tab[86]
+#define __pyx_n_u_res __pyx_string_tab[87]
+#define __pyx_n_u_scale __pyx_string_tab[88]
+#define __pyx_n_u_scrollStrategy __pyx_string_tab[89]
+#define __pyx_n_u_scroll_strategy __pyx_string_tab[90]
+#define __pyx_n_u_set_name __pyx_string_tab[91]
+#define __pyx_n_u_setdefault __pyx_string_tab[92]
+#define __pyx_n_u_simplestart_ss_ui_dialog __pyx_string_tab[93]
+#define __pyx_n_u_ss_core __pyx_string_tab[94]
+#define __pyx_n_u_ss_core_component __pyx_string_tab[95]
+#define __pyx_n_u_ss_core_utils __pyx_string_tab[96]
+#define __pyx_n_u_str __pyx_string_tab[97]
+#define __pyx_n_u_test __pyx_string_tab[98]
+#define __pyx_n_u_title __pyx_string_tab[99]
+#define __pyx_n_u_transition __pyx_string_tab[100]
+#define __pyx_n_u_type __pyx_string_tab[101]
+#define __pyx_n_u_uuid __pyx_string_tab[102]
+#define __pyx_n_u_uuid4 __pyx_string_tab[103]
+#define __pyx_n_u_val __pyx_string_tab[104]
+#define __pyx_n_u_value __pyx_string_tab[105]
+#define __pyx_n_u_values __pyx_string_tab[106]
+#define __pyx_n_u_vuetify __pyx_string_tab[107]
+#define __pyx_n_u_vuetify_base __pyx_string_tab[108]
+#define __pyx_n_u_width __pyx_string_tab[109]
+#define __pyx_kp_b_iso88591_1_q_F_ay_fD_A_t1M_F_ay_t1N_t1N __pyx_string_tab[110]
+#define __pyx_kp_b_iso88591_A_1_1A __pyx_string_tab[111]
+#define __pyx_kp_b_iso88591_A_5_A_5_1_5_a __pyx_string_tab[112]
+#define __pyx_kp_b_iso88591_A_5_A_a __pyx_string_tab[113]
+#define __pyx_kp_b_iso88591_M_gQgYa_5_d_1_5_A __pyx_string_tab[114]
 /* #### Code section: module_state_clear ### */
 #if CYTHON_USE_MODULE_STATE
 static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
@@ -2538,9 +2548,9 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   #endif
   Py_CLEAR(clear_module_state->__pyx_ptype_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog);
   Py_CLEAR(clear_module_state->__pyx_type_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog);
-  for (int i=0; i<1; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
-  for (int i=0; i<4; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<109; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<2; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
+  for (int i=0; i<5; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
+  for (int i=0; i<115; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* CommonTypesMetaclass.module_state_clear */
 Py_CLEAR(clear_module_state->__pyx_CommonTypesMetaclassType);
@@ -2565,9 +2575,9 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_unicode);
   Py_VISIT(traverse_module_state->__pyx_ptype_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog);
   Py_VISIT(traverse_module_state->__pyx_type_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog);
-  for (int i=0; i<1; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
-  for (int i=0; i<4; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<109; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<2; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
+  for (int i=0; i<5; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
+  for (int i=0; i<115; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* CommonTypesMetaclass.module_state_traverse */
 Py_VISIT(traverse_module_state->__pyx_CommonTypesMetaclassType);
@@ -2683,7 +2693,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/dialog.py":84
+/* "simplestart/ss_ui/dialog.py":85
  *     }
  * 
  *     def myonclose(event):             # <<<<<<<<<<<<<<
@@ -2730,32 +2740,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 84, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 85, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 84, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 85, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "myonclose", 0) < (0)) __PYX_ERR(0, 84, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "myonclose", 0) < (0)) __PYX_ERR(0, 85, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("myonclose", 1, 1, 1, i); __PYX_ERR(0, 84, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("myonclose", 1, 1, 1, i); __PYX_ERR(0, 85, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 84, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 85, __pyx_L3_error)
     }
     __pyx_v_event = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("myonclose", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 84, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("myonclose", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 85, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -2794,7 +2804,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
   __pyx_cur_scope = __pyx_outer_scope;
   __Pyx_INCREF(__pyx_v_event);
 
-  /* "simplestart/ss_ui/dialog.py":85
+  /* "simplestart/ss_ui/dialog.py":86
  * 
  *     def myonclose(event):
  *         event = handle_event_data(event, event_data)             # <<<<<<<<<<<<<<
@@ -2802,9 +2812,9 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
  *             onclose(event)
 */
   __pyx_t_2 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_handle_event_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 85, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_handle_event_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 86, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  if (unlikely(!__pyx_cur_scope->__pyx_v_event_data)) { __Pyx_RaiseClosureNameError("event_data"); __PYX_ERR(0, 85, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_event_data)) { __Pyx_RaiseClosureNameError("event_data"); __PYX_ERR(0, 86, __pyx_L1_error) }
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_3))) {
@@ -2822,32 +2832,32 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_3, __pyx_callargs+__pyx_t_4, (3-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 85, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 86, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF_SET(__pyx_v_event, __pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":86
+  /* "simplestart/ss_ui/dialog.py":87
  *     def myonclose(event):
  *         event = handle_event_data(event, event_data)
  *         if onclose:             # <<<<<<<<<<<<<<
  *             onclose(event)
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_onclose)) { __Pyx_RaiseClosureNameError("onclose"); __PYX_ERR(0, 86, __pyx_L1_error) }
-  __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onclose); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 86, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_onclose)) { __Pyx_RaiseClosureNameError("onclose"); __PYX_ERR(0, 87, __pyx_L1_error) }
+  __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onclose); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 87, __pyx_L1_error)
   if (__pyx_t_5) {
 
-    /* "simplestart/ss_ui/dialog.py":87
+    /* "simplestart/ss_ui/dialog.py":88
  *         event = handle_event_data(event, event_data)
  *         if onclose:
  *             onclose(event)             # <<<<<<<<<<<<<<
  * 
- *     res = vuetify(r'''
+ *     def myclosed(event=None):
 */
     __pyx_t_3 = NULL;
-    if (unlikely(!__pyx_cur_scope->__pyx_v_onclose)) { __Pyx_RaiseClosureNameError("onclose"); __PYX_ERR(0, 87, __pyx_L1_error) }
+    if (unlikely(!__pyx_cur_scope->__pyx_v_onclose)) { __Pyx_RaiseClosureNameError("onclose"); __PYX_ERR(0, 88, __pyx_L1_error) }
     __Pyx_INCREF(__pyx_cur_scope->__pyx_v_onclose);
     __pyx_t_2 = __pyx_cur_scope->__pyx_v_onclose; 
     __pyx_t_4 = 1;
@@ -2867,12 +2877,12 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
       __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 87, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 88, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "simplestart/ss_ui/dialog.py":86
+    /* "simplestart/ss_ui/dialog.py":87
  *     def myonclose(event):
  *         event = handle_event_data(event, event_data)
  *         if onclose:             # <<<<<<<<<<<<<<
@@ -2881,7 +2891,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
 */
   }
 
-  /* "simplestart/ss_ui/dialog.py":84
+  /* "simplestart/ss_ui/dialog.py":85
  *     }
  * 
  *     def myonclose(event):             # <<<<<<<<<<<<<<
@@ -2905,7 +2915,184 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/dialog.py":119
+/* "simplestart/ss_ui/dialog.py":90
+ *             onclose(event)
+ * 
+ *     def myclosed(event=None):             # <<<<<<<<<<<<<<
+ *         # ///ESC dialogVisible  False
+ *         #  data update:model-value True
+*/
+
+/* Python wrapper */
+static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_3myclosed(PyObject *__pyx_self, 
+#if CYTHON_METH_FASTCALL
+PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
+#else
+PyObject *__pyx_args, PyObject *__pyx_kwds
+#endif
+); /*proto*/
+static PyMethodDef __pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_3myclosed = {"myclosed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_3myclosed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_3myclosed(PyObject *__pyx_self, 
+#if CYTHON_METH_FASTCALL
+PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
+#else
+PyObject *__pyx_args, PyObject *__pyx_kwds
+#endif
+) {
+  PyObject *__pyx_v_event = 0;
+  #if !CYTHON_METH_FASTCALL
+  CYTHON_UNUSED Py_ssize_t __pyx_nargs;
+  #endif
+  CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
+  PyObject* values[1] = {0};
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  PyObject *__pyx_r = 0;
+  __Pyx_RefNannyDeclarations
+  __Pyx_RefNannySetupContext("myclosed (wrapper)", 0);
+  #if !CYTHON_METH_FASTCALL
+  #if CYTHON_ASSUME_SAFE_SIZE
+  __pyx_nargs = PyTuple_GET_SIZE(__pyx_args);
+  #else
+  __pyx_nargs = PyTuple_Size(__pyx_args); if (unlikely(__pyx_nargs < 0)) return NULL;
+  #endif
+  #endif
+  __pyx_kwvalues = __Pyx_KwValues_FASTCALL(__pyx_args, __pyx_nargs);
+  {
+    PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_event,0};
+    const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 90, __pyx_L3_error)
+    if (__pyx_kwds_len > 0) {
+      switch (__pyx_nargs) {
+        case  1:
+        values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 90, __pyx_L3_error)
+        CYTHON_FALLTHROUGH;
+        case  0: break;
+        default: goto __pyx_L5_argtuple_error;
+      }
+      const Py_ssize_t kwd_pos_args = __pyx_nargs;
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "myclosed", 0) < (0)) __PYX_ERR(0, 90, __pyx_L3_error)
+      if (!values[0]) values[0] = __Pyx_NewRef(((PyObject *)Py_None));
+    } else {
+      switch (__pyx_nargs) {
+        case  1:
+        values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 90, __pyx_L3_error)
+        CYTHON_FALLTHROUGH;
+        case  0: break;
+        default: goto __pyx_L5_argtuple_error;
+      }
+      if (!values[0]) values[0] = __Pyx_NewRef(((PyObject *)Py_None));
+    }
+    __pyx_v_event = values[0];
+  }
+  goto __pyx_L6_skip;
+  __pyx_L5_argtuple_error:;
+  __Pyx_RaiseArgtupleInvalid("myclosed", 0, 0, 1, __pyx_nargs); __PYX_ERR(0, 90, __pyx_L3_error)
+  __pyx_L6_skip:;
+  goto __pyx_L4_argument_unpacking_done;
+  __pyx_L3_error:;
+  for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
+    Py_XDECREF(values[__pyx_temp]);
+  }
+  __Pyx_AddTraceback("simplestart.ss_ui.dialog.dialog.myclosed", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_RefNannyFinishContext();
+  return NULL;
+  __pyx_L4_argument_unpacking_done:;
+  __pyx_r = __pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2myclosed(__pyx_self, __pyx_v_event);
+
+  /* function exit code */
+  for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
+    Py_XDECREF(values[__pyx_temp]);
+  }
+  __Pyx_RefNannyFinishContext();
+  return __pyx_r;
+}
+
+static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2myclosed(PyObject *__pyx_self, PyObject *__pyx_v_event) {
+  struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *__pyx_cur_scope;
+  struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *__pyx_outer_scope;
+  PyObject *__pyx_v_val = NULL;
+  PyObject *__pyx_r = NULL;
+  __Pyx_RefNannyDeclarations
+  PyObject *__pyx_t_1 = NULL;
+  int __pyx_t_2;
+  PyObject *__pyx_t_3 = NULL;
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  __Pyx_RefNannySetupContext("myclosed", 0);
+  __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *) __Pyx_CyFunction_GetClosure(__pyx_self);
+  __pyx_cur_scope = __pyx_outer_scope;
+
+  /* "simplestart/ss_ui/dialog.py":96
+ *         #  confirm  data  confirm=False
+ *         #  after-leave  onclose  False
+ *         val = getattr(event, "value", False)             # <<<<<<<<<<<<<<
+ *         res.data["confirm"] = bool(val)
+ *         res.data["dialogVisible"] = False
+*/
+  __pyx_t_1 = __Pyx_GetAttr3(__pyx_v_event, __pyx_mstate_global->__pyx_n_u_value, Py_False); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 96, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_v_val = __pyx_t_1;
+  __pyx_t_1 = 0;
+
+  /* "simplestart/ss_ui/dialog.py":97
+ *         #  after-leave  onclose  False
+ *         val = getattr(event, "value", False)
+ *         res.data["confirm"] = bool(val)             # <<<<<<<<<<<<<<
+ *         res.data["dialogVisible"] = False
+ * 
+*/
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_val); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 97, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((!(!__pyx_t_2))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 97, __pyx_L1_error) }
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 97, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (unlikely((PyObject_SetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_confirm, __pyx_t_1) < 0))) __PYX_ERR(0, 97, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "simplestart/ss_ui/dialog.py":98
+ *         val = getattr(event, "value", False)
+ *         res.data["confirm"] = bool(val)
+ *         res.data["dialogVisible"] = False             # <<<<<<<<<<<<<<
+ * 
+ *     res = vuetify(r'''
+*/
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 98, __pyx_L1_error) }
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 98, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_False) < 0))) __PYX_ERR(0, 98, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "simplestart/ss_ui/dialog.py":90
+ *             onclose(event)
+ * 
+ *     def myclosed(event=None):             # <<<<<<<<<<<<<<
+ *         # ///ESC dialogVisible  False
+ *         #  data update:model-value True
+*/
+
+  /* function exit code */
+  __pyx_r = Py_None; __Pyx_INCREF(Py_None);
+  goto __pyx_L0;
+  __pyx_L1_error:;
+  __Pyx_XDECREF(__pyx_t_1);
+  __Pyx_XDECREF(__pyx_t_3);
+  __Pyx_AddTraceback("simplestart.ss_ui.dialog.dialog.myclosed", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __pyx_r = NULL;
+  __pyx_L0:;
+  __Pyx_XDECREF(__pyx_v_val);
+  __Pyx_XGIVEREF(__pyx_r);
+  __Pyx_RefNannyFinishContext();
+  return __pyx_r;
+}
+
+/* "simplestart/ss_ui/dialog.py":130
  * 
  *     #  open  confirm
  *     def open():             # <<<<<<<<<<<<<<
@@ -2914,22 +3101,22 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_myonclose(PyObjec
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_3open(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused); /*proto*/
-static PyMethodDef __pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_3open = {"open", (PyCFunction)__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_3open, METH_NOARGS, 0};
-static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_3open(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused) {
+static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_5open(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused); /*proto*/
+static PyMethodDef __pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_5open = {"open", (PyCFunction)__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_5open, METH_NOARGS, 0};
+static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_5open(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("open (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2open(__pyx_self);
+  __pyx_r = __pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4open(__pyx_self);
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2open(PyObject *__pyx_self) {
+static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4open(PyObject *__pyx_self) {
   struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *__pyx_cur_scope;
   struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *__pyx_outer_scope;
   PyObject *__pyx_r = NULL;
@@ -2942,46 +3129,46 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2open(PyObject *_
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/dialog.py":120
+  /* "simplestart/ss_ui/dialog.py":131
  *     #  open  confirm
  *     def open():
  *         res.data["dialogVisible"] = True             # <<<<<<<<<<<<<<
  *         res.data["dialogInited"] = True
  *         res.data["confirm"] = False
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 120, __pyx_L1_error) }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 120, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 131, __pyx_L1_error) }
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 131, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_True) < 0))) __PYX_ERR(0, 120, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_True) < 0))) __PYX_ERR(0, 131, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":121
+  /* "simplestart/ss_ui/dialog.py":132
  *     def open():
  *         res.data["dialogVisible"] = True
  *         res.data["dialogInited"] = True             # <<<<<<<<<<<<<<
  *         res.data["confirm"] = False
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 121, __pyx_L1_error) }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 121, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 132, __pyx_L1_error) }
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 132, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogInited, Py_True) < 0))) __PYX_ERR(0, 121, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogInited, Py_True) < 0))) __PYX_ERR(0, 132, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":122
+  /* "simplestart/ss_ui/dialog.py":133
  *         res.data["dialogVisible"] = True
  *         res.data["dialogInited"] = True
  *         res.data["confirm"] = False             # <<<<<<<<<<<<<<
  * 
  *     #  close
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 122, __pyx_L1_error) }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 122, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 133, __pyx_L1_error) }
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 133, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_confirm, Py_False) < 0))) __PYX_ERR(0, 122, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_confirm, Py_False) < 0))) __PYX_ERR(0, 133, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":119
+  /* "simplestart/ss_ui/dialog.py":130
  * 
  *     #  open  confirm
  *     def open():             # <<<<<<<<<<<<<<
@@ -3002,7 +3189,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2open(PyObject *_
   return __pyx_r;
 }
 
-/* "simplestart/ss_ui/dialog.py":128
+/* "simplestart/ss_ui/dialog.py":139
  *     #  _check_data_update()
  *     # open()  res.data  getter  close()
  *     def close():             # <<<<<<<<<<<<<<
@@ -3011,22 +3198,22 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_2open(PyObject *_
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_5close(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused); /*proto*/
-static PyMethodDef __pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_5close = {"close", (PyCFunction)__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_5close, METH_NOARGS, 0};
-static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_5close(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused) {
+static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_7close(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused); /*proto*/
+static PyMethodDef __pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_7close = {"close", (PyCFunction)__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_7close, METH_NOARGS, 0};
+static PyObject *__pyx_pw_11simplestart_5ss_ui_6dialog_6dialog_7close(PyObject *__pyx_self, CYTHON_UNUSED PyObject *unused) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("close (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4close(__pyx_self);
+  __pyx_r = __pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_6close(__pyx_self);
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4close(PyObject *__pyx_self) {
+static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_6close(PyObject *__pyx_self) {
   struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *__pyx_cur_scope;
   struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *__pyx_outer_scope;
   PyObject *__pyx_r = NULL;
@@ -3041,27 +3228,27 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4close(PyObject *
   __pyx_outer_scope = (struct __pyx_obj_11simplestart_5ss_ui_6dialog___pyx_scope_struct__dialog *) __Pyx_CyFunction_GetClosure(__pyx_self);
   __pyx_cur_scope = __pyx_outer_scope;
 
-  /* "simplestart/ss_ui/dialog.py":129
+  /* "simplestart/ss_ui/dialog.py":140
  *     # open()  res.data  getter  close()
  *     def close():
  *         res.data["dialogVisible"] = False             # <<<<<<<<<<<<<<
  *         res._check_data_update()
  * 
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 129, __pyx_L1_error) }
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L1_error)
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 140, __pyx_L1_error) }
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_data); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 140, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_False) < 0))) __PYX_ERR(0, 129, __pyx_L1_error)
+  if (unlikely((PyObject_SetItem(__pyx_t_1, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_False) < 0))) __PYX_ERR(0, 140, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":130
+  /* "simplestart/ss_ui/dialog.py":141
  *     def close():
  *         res.data["dialogVisible"] = False
  *         res._check_data_update()             # <<<<<<<<<<<<<<
  * 
  *     res.open = open
 */
-  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 130, __pyx_L1_error) }
+  if (unlikely(!__pyx_cur_scope->__pyx_v_res)) { __Pyx_RaiseClosureNameError("res"); __PYX_ERR(0, 141, __pyx_L1_error) }
   __pyx_t_2 = __pyx_cur_scope->__pyx_v_res;
   __Pyx_INCREF(__pyx_t_2);
   __pyx_t_3 = 0;
@@ -3069,12 +3256,12 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_6dialog_4close(PyObject *
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_check_data_update, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 130, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 141, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":128
+  /* "simplestart/ss_ui/dialog.py":139
  *     #  _check_data_update()
  *     # open()  res.data  getter  close()
  *     def close():             # <<<<<<<<<<<<<<
@@ -3118,6 +3305,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
   PyObject *__pyx_v_container_id = NULL;
   PyObject *__pyx_v_data = NULL;
   PyObject *__pyx_v_myonclose = 0;
+  PyObject *__pyx_v_myclosed = 0;
   PyObject *__pyx_v_open = 0;
   PyObject *__pyx_v_close = 0;
   PyObject *__pyx_r = NULL;
@@ -3324,17 +3512,17 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
   __pyx_v_padding = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":65
- *     # data-content teleport  body
- *     #  eager  "Unable to locate target"
+  /* "simplestart/ss_ui/dialog.py":66
+ *     #  v-navigation-drawer fixed z-index
+ *     #  stacking context  app-bar
  *     container_id = "dlg_" + str(uuid.uuid4())[:8]             # <<<<<<<<<<<<<<
  * 
  *     data = {
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 65, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_uuid); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 65, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_uuid4); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __pyx_t_5 = 1;
@@ -3354,145 +3542,145 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_2, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 65, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 66, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  __pyx_t_2 = __Pyx_PyObject_Unicode(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 65, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_Unicode(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyUnicode_Substring(__pyx_t_2, 0, 8); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 65, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyUnicode_Substring(__pyx_t_2, 0, 8); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_n_u_dlg, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 65, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyUnicode_Concat(__pyx_mstate_global->__pyx_n_u_dlg, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_container_id = ((PyObject*)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":68
+  /* "simplestart/ss_ui/dialog.py":69
  * 
  *     data = {
  *         "dlg_container": container_id,             # <<<<<<<<<<<<<<
  *         "title": title,
  *         "width": width,
 */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(14); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 68, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(14); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dlg_container, __pyx_v_container_id) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dlg_container, __pyx_v_container_id) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":69
+  /* "simplestart/ss_ui/dialog.py":70
  *     data = {
  *         "dlg_container": container_id,
  *         "title": title,             # <<<<<<<<<<<<<<
  *         "width": width,
  *         "fullscreen": fullscreen,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_title, __pyx_v_title) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_title, __pyx_v_title) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":70
+  /* "simplestart/ss_ui/dialog.py":71
  *         "dlg_container": container_id,
  *         "title": title,
  *         "width": width,             # <<<<<<<<<<<<<<
  *         "fullscreen": fullscreen,
  *         "persistent": persistent,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_width, __pyx_v_width) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_width, __pyx_v_width) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":71
+  /* "simplestart/ss_ui/dialog.py":72
  *         "title": title,
  *         "width": width,
  *         "fullscreen": fullscreen,             # <<<<<<<<<<<<<<
  *         "persistent": persistent,
  *         "scrollStrategy": scroll_strategy,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_fullscreen, __pyx_v_fullscreen) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_fullscreen, __pyx_v_fullscreen) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":72
+  /* "simplestart/ss_ui/dialog.py":73
  *         "width": width,
  *         "fullscreen": fullscreen,
  *         "persistent": persistent,             # <<<<<<<<<<<<<<
  *         "scrollStrategy": scroll_strategy,
  *         "transition": transition,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_persistent, __pyx_v_persistent) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_persistent, __pyx_v_persistent) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":73
+  /* "simplestart/ss_ui/dialog.py":74
  *         "fullscreen": fullscreen,
  *         "persistent": persistent,
  *         "scrollStrategy": scroll_strategy,             # <<<<<<<<<<<<<<
  *         "transition": transition,
  *         "cancel_text": cancel_text,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_scrollStrategy, __pyx_v_scroll_strategy) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_scrollStrategy, __pyx_v_scroll_strategy) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":74
+  /* "simplestart/ss_ui/dialog.py":75
  *         "persistent": persistent,
  *         "scrollStrategy": scroll_strategy,
  *         "transition": transition,             # <<<<<<<<<<<<<<
  *         "cancel_text": cancel_text,
  *         "confirm_text": confirm_text,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_transition, __pyx_v_transition) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_transition, __pyx_v_transition) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":75
+  /* "simplestart/ss_ui/dialog.py":76
  *         "scrollStrategy": scroll_strategy,
  *         "transition": transition,
  *         "cancel_text": cancel_text,             # <<<<<<<<<<<<<<
  *         "confirm_text": confirm_text,
  *         "dialogVisible": False,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_cancel_text, __pyx_v_cancel_text) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_cancel_text, __pyx_v_cancel_text) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":76
+  /* "simplestart/ss_ui/dialog.py":77
  *         "transition": transition,
  *         "cancel_text": cancel_text,
  *         "confirm_text": confirm_text,             # <<<<<<<<<<<<<<
  *         "dialogVisible": False,
  *         "dialogInited": False,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_confirm_text, __pyx_v_confirm_text) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_confirm_text, __pyx_v_confirm_text) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":77
+  /* "simplestart/ss_ui/dialog.py":78
  *         "cancel_text": cancel_text,
  *         "confirm_text": confirm_text,
  *         "dialogVisible": False,             # <<<<<<<<<<<<<<
  *         "dialogInited": False,
  *         "confirm": False,
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_False) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dialogVisible, Py_False) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":78
+  /* "simplestart/ss_ui/dialog.py":79
  *         "confirm_text": confirm_text,
  *         "dialogVisible": False,
  *         "dialogInited": False,             # <<<<<<<<<<<<<<
  *         "confirm": False,
  *         "dense": bool(dense),
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dialogInited, Py_False) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dialogInited, Py_False) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":79
+  /* "simplestart/ss_ui/dialog.py":80
  *         "dialogVisible": False,
  *         "dialogInited": False,
  *         "confirm": False,             # <<<<<<<<<<<<<<
  *         "dense": bool(dense),
  *         "padding_class": padding_utility_class(padding),
 */
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_confirm, Py_False) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_confirm, Py_False) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":80
+  /* "simplestart/ss_ui/dialog.py":81
  *         "dialogInited": False,
  *         "confirm": False,
  *         "dense": bool(dense),             # <<<<<<<<<<<<<<
  *         "padding_class": padding_utility_class(padding),
  *     }
 */
-  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_v_dense); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 80, __pyx_L1_error)
-  __pyx_t_1 = __Pyx_PyBool_FromLong((!(!__pyx_t_6))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 80, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_v_dense); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 81, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((!(!__pyx_t_6))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 81, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dense, __pyx_t_1) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_dense, __pyx_t_1) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":81
+  /* "simplestart/ss_ui/dialog.py":82
  *         "confirm": False,
  *         "dense": bool(dense),
  *         "padding_class": padding_utility_class(padding),             # <<<<<<<<<<<<<<
@@ -3500,7 +3688,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
  * 
 */
   __pyx_t_3 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_padding_utility_class); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 81, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_padding_utility_class); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -3519,55 +3707,61 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
     __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 81, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 82, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
-  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_padding_class, __pyx_t_1) < (0)) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_padding_class, __pyx_t_1) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_data = ((PyObject*)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":84
+  /* "simplestart/ss_ui/dialog.py":85
  *     }
  * 
  *     def myonclose(event):             # <<<<<<<<<<<<<<
  *         event = handle_event_data(event, event_data)
  *         if onclose:
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_1myonclose, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_myonclose, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 84, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_1myonclose, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_myonclose, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 85, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_myonclose = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":89
+  /* "simplestart/ss_ui/dialog.py":90
  *             onclose(event)
+ * 
+ *     def myclosed(event=None):             # <<<<<<<<<<<<<<
+ *         # ///ESC dialogVisible  False
+ *         #  data update:model-value True
+*/
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_3myclosed, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_myclosed, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 90, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[0]);
+  __pyx_v_myclosed = __pyx_t_2;
+  __pyx_t_2 = 0;
+
+  /* "simplestart/ss_ui/dialog.py":100
+ *         res.data["dialogVisible"] = False
  * 
  *     res = vuetify(r'''             # <<<<<<<<<<<<<<
  * <div :id="data.dlg_container" :style="{ display: data.dialogInited ? 'contents' : 'none' }">
  *   <v-dialog
 */
   __pyx_t_1 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_vuetify); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 89, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_vuetify); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 100, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
 
-  /* "simplestart/ss_ui/dialog.py":116
+  /* "simplestart/ss_ui/dialog.py":127
  *   </v-dialog>
  * </div>
- * ''', data=data, handlers={"onclose": myonclose} if onclose else None)             # <<<<<<<<<<<<<<
+ * ''', data=data, handlers={"onclose": myonclose, "closed": myclosed})             # <<<<<<<<<<<<<<
  * 
  *     #  open  confirm
 */
-  __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_onclose); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 116, __pyx_L1_error)
-  if (__pyx_t_6) {
-    __pyx_t_7 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 116, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_7);
-    if (PyDict_SetItem(__pyx_t_7, __pyx_mstate_global->__pyx_n_u_onclose, __pyx_v_myonclose) < (0)) __PYX_ERR(0, 116, __pyx_L1_error)
-    __pyx_t_3 = __pyx_t_7;
-    __pyx_t_7 = 0;
-  } else {
-    __Pyx_INCREF(Py_None);
-    __pyx_t_3 = Py_None;
-  }
+  __pyx_t_3 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 127, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (PyDict_SetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_onclose, __pyx_v_myonclose) < (0)) __PYX_ERR(0, 127, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_closed, __pyx_v_myclosed) < (0)) __PYX_ERR(0, 127, __pyx_L1_error)
   __pyx_t_5 = 1;
   #if CYTHON_UNPACK_METHODS
   if (unlikely(PyMethod_Check(__pyx_t_4))) {
@@ -3582,65 +3776,65 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
   #endif
   {
     PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 2 : 0)] = {__pyx_t_1, __pyx_mstate_global->__pyx_kp_u_div_id_data_dlg_container_style};
-    __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(2); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 89, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_MakeVectorcallBuilderKwds(2); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 100, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_data, __pyx_v_data, __pyx_t_7, __pyx_callargs+2, 0) < (0)) __PYX_ERR(0, 89, __pyx_L1_error)
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_handlers, __pyx_t_3, __pyx_t_7, __pyx_callargs+2, 1) < (0)) __PYX_ERR(0, 89, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_data, __pyx_v_data, __pyx_t_7, __pyx_callargs+2, 0) < (0)) __PYX_ERR(0, 100, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_handlers, __pyx_t_3, __pyx_t_7, __pyx_callargs+2, 1) < (0)) __PYX_ERR(0, 100, __pyx_L1_error)
     __pyx_t_2 = __Pyx_Object_Vectorcall_CallFromBuilder((PyObject*)__pyx_t_4, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_7);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 89, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 100, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
   __Pyx_GIVEREF(__pyx_t_2);
   __pyx_cur_scope->__pyx_v_res = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":119
+  /* "simplestart/ss_ui/dialog.py":130
  * 
  *     #  open  confirm
  *     def open():             # <<<<<<<<<<<<<<
  *         res.data["dialogVisible"] = True
  *         res.data["dialogInited"] = True
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_3open, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_open, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_5open, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_open, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 130, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_open = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":128
+  /* "simplestart/ss_ui/dialog.py":139
  *     #  _check_data_update()
  *     # open()  res.data  getter  close()
  *     def close():             # <<<<<<<<<<<<<<
  *         res.data["dialogVisible"] = False
  *         res._check_data_update()
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_5close, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_close, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 128, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_6dialog_7close, 0, __pyx_mstate_global->__pyx_n_u_dialog_locals_close, ((PyObject*)__pyx_cur_scope), __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 139, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_close = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "simplestart/ss_ui/dialog.py":132
+  /* "simplestart/ss_ui/dialog.py":143
  *         res._check_data_update()
  * 
  *     res.open = open             # <<<<<<<<<<<<<<
  *     res.close = close
  * 
 */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_open, __pyx_v_open) < (0)) __PYX_ERR(0, 132, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_open, __pyx_v_open) < (0)) __PYX_ERR(0, 143, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":133
+  /* "simplestart/ss_ui/dialog.py":144
  * 
  *     res.open = open
  *     res.close = close             # <<<<<<<<<<<<<<
  * 
  *     return res
 */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_close, __pyx_v_close) < (0)) __PYX_ERR(0, 133, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_cur_scope->__pyx_v_res, __pyx_mstate_global->__pyx_n_u_close, __pyx_v_close) < (0)) __PYX_ERR(0, 144, __pyx_L1_error)
 
-  /* "simplestart/ss_ui/dialog.py":135
+  /* "simplestart/ss_ui/dialog.py":146
  *     res.close = close
  * 
  *     return res             # <<<<<<<<<<<<<<
@@ -3680,6 +3874,7 @@ static PyObject *__pyx_pf_11simplestart_5ss_ui_6dialog_dialog(CYTHON_UNUSED PyOb
   __Pyx_XDECREF(__pyx_v_container_id);
   __Pyx_XDECREF(__pyx_v_data);
   __Pyx_XDECREF(__pyx_v_myonclose);
+  __Pyx_XDECREF(__pyx_v_myclosed);
   __Pyx_XDECREF(__pyx_v_open);
   __Pyx_XDECREF(__pyx_v_close);
   __Pyx_XDECREF(__pyx_v_title);
@@ -4570,12 +4765,12 @@ __Pyx_RefNannySetupContext("PyInit_dialog", 0);
  *     """
  *      Vuetify v-dialog + v-card
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_1dialog, 0, __pyx_mstate_global->__pyx_n_u_dialog, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 29, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_11simplestart_5ss_ui_6dialog_1dialog, 0, __pyx_mstate_global->__pyx_n_u_dialog, NULL, __pyx_mstate_global->__pyx_n_u_simplestart_ss_ui_dialog, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[0]);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[1]);
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_dialog, __pyx_t_2) < (0)) __PYX_ERR(0, 29, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
@@ -4644,6 +4839,17 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
+  /* "simplestart/ss_ui/dialog.py":90
+ *             onclose(event)
+ * 
+ *     def myclosed(event=None):             # <<<<<<<<<<<<<<
+ *         # ///ESC dialogVisible  False
+ *         #  data update:model-value True
+*/
+  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 90, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[0]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[0]);
+
   /* "simplestart/ss_ui/dialog.py":29
  * }
  * 
@@ -4651,13 +4857,13 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
  *     """
  *      Vuetify v-dialog + v-card
 */
-  __pyx_mstate_global->__pyx_tuple[0] = PyTuple_Pack(1, ((PyObject*)__pyx_mstate_global->__pyx_n_u_)); if (unlikely(!__pyx_mstate_global->__pyx_tuple[0])) __PYX_ERR(0, 29, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[0]);
-  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[0]);
+  __pyx_mstate_global->__pyx_tuple[1] = PyTuple_Pack(1, ((PyObject*)__pyx_mstate_global->__pyx_n_u_)); if (unlikely(!__pyx_mstate_global->__pyx_tuple[1])) __PYX_ERR(0, 29, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[1]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[1]);
   #if CYTHON_IMMORTAL_CONSTANTS
   {
     PyObject **table = __pyx_mstate->__pyx_tuple;
-    for (Py_ssize_t i=0; i<1; ++i) {
+    for (Py_ssize_t i=0; i<2; ++i) {
       #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
       #if PY_VERSION_HEX < 0x030E0000
       if (_Py_IsOwnedByCurrentThread(table[i]) && Py_REFCNT(table[i]) == 1)
@@ -4684,31 +4890,31 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 11; } index[] = {{3},{19},{34},{63},{38},{20},{66},{13},{12},{33},{33},{22},{25},{104},{1},{1},{7},{1277},{6},{2},{9},{9},{27},{9},{8},{9},{13},{20},{6},{6},{3},{18},{5},{4},{8},{11},{8},{18},{19},{18},{5},{7},{12},{12},{4},{7},{5},{6},{12},{13},{21},{25},{20},{4},{13},{3},{5},{9},{10},{6},{8},{10},{8},{17},{8},{13},{5},{6},{8},{10},{9},{8},{4},{7},{4},{7},{13},{21},{6},{10},{3},{10},{12},{8},{3},{5},{14},{15},{12},{10},{24},{7},{17},{13},{3},{8},{5},{10},{4},{4},{5},{6},{7},{12},{5},{348},{26},{37},{22}};
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (1706 bytes) */
-const char* const cstring = "BZh91AY&SY\215'\303\025\000\001H\377\377\367\377}\373\177\377\357\337\357\347\375\005\277\357\377\376A@\321R`A\301 @\000@@S\300@\000P\006\034\355]j\226\363oX\367\273\326\364\336\354\357j\361\3544$hF\2013\023Q\351&\236S\3116\223##\322dh\007\242\006\215\031\000=A\243M\243F\232\232z\217H\0311\000\320\204\311\224\364\32151OM\021\351=\020\006\232\000\r\031\000\006\203 \000\000\000\000\000\0004\010F\223Q\223\3256\231'\246\324OQ\236\250\323\020\000h\000\000\000\000\000\032\032\031\000\0004\t\024T\375&\230H\365OS\324\364\215\000\000\006\200h\000\000\000\0004\000\000\032\000\006\200\t\024*xT\336\204\301&\217P\036\243&\231\000\0004h\000\000\000\000\000\000\000\000\006\024\304\364B\254LV\013\223\351\310\032\367\004\010}\244\214\234\226\322 \022\232\340\026\177\224.\250\306\322\021\032#\243\307a\273\031\340\354E\"/\035\327\371\275Mw\375\215\025\340\340\022e\25122@/\345\261\365\010\240\345u\250$\257{\023(\010\306%0\034\031i\223\004\210\210\260\300\005\237\\\263`\354\214\366\020\0133\363\000\367\030M\213[[\003\214%\205\354\0304qD\031\317\316\222\330\316\236\020\254\217t\316aY\372\231|M\241@\235+\031\312\235\026Wa\021\215\031\302{\023>\315\031\370\025\346=!\244\303\033\215\303\243)\325C=\303i\213\352\020\010B\360[\232bU.\226)a\236\032\3417\223!\315\030\356\264\325\222]~\307h\030]\242\"\022\315\247OQ(h\017r\2360F\360\217,\350(\022\030y\201\236`G\254\362\223\027\221\343\232\250\367\365.\355\304gU\210\2068\004\206J\233-o\006\2000\224\2410\034\315m\000\250\301\r\003%`\201\307\003\014\211\314\350Z\314\227\262U_F,E\327\024\237a.\026^1\343S\302\002\212(,\014\273\377-\031\346\260:-\320u\022x\023\261\202\023\3124*\346\244$\000\302\026\0365\3339\030\24370r\001\306f\337\013Da\344\347\002\237(\031_\003\267\223y\330\024*+\352P\205\276\304e\325Z\343e\006YR\237Sd\242\r\221L\270\007\306\314T\351\313\254\235\240fv\305ly\320LTk\320t m\271A\255w\252\235\n\2453f\276\266\010\326\262\356\231\225\244\022\225;\001l\300)L\216A\352\212\007b\021\313O9\3278\215\034I\212s\303:\246Q~\014\303\300\266\301_\021""\004~\311\211\346P19\346\2404\260\320\327\332\204!\234\014\200%\275 '7\207/4\007Z\333\210(\203\013\306\221\216\013T\332\212j\217vX\"+\332\274\332\300\241\026/\314\251\326\216AI\363\252\304\340Mc~Ta\023\333\270\212Y{ \022\306aEV\021M\373\245|\301\233\305X\243\n\344\214\n\324\321IY\000\314\302]\305\244\005+\215\025\034B\343\355'\220\001\247\232 A'|\327\237}\010 9\202\22070\242\203\034>|\366%I%\004@);\261}'VJ\0015\202!*\214\023\225\0141\005\2002\025\245\264Cb\033v\362\314\276J\323\266\210;\224+\305d\025&\224+S-\230\021\231\026\242\031\315\341\223\212\001\262J\246|\200\240\356\3300+ rLp%a\253c\230!\264\306\255\361\241\354 \301\302\362\262\242\035\263D$|\203P\213x\343XH\345C@\226\025\312GzR\025\310{Y\340\262#T\325\244\006\340b\353\3419\t\367\264\211A:\2033\006\006\n\004\255D\215b\313\236\310\020X\211B\323\232B\202\013/\006I\003\266\352\360\260'#\2152Cp\303E42e \000\365\026\\\301\025)\311\302,\241\311u\361 \303\206B\014\006YNQ\301(#,l\3114\220\356[U\251\200D\235\315\232%\210^\311L\000\200\270BD\266aE\227\300\\\345\000z\343}M\024\317~#\0019\204j\221\013\266L\326H\230\t\345O\275\020\245T\\\200\247\0252\024\"\250Hv\3453CC*p\026\002LE\244\260\241o\004\014\214\036HA]\032&\000\221x\2326XYT\t\035\030o3\022CM\327\007\220\253\220\004J\232\020Q$\301\205\024\020\013)V\265mV\234s\310[\025N\340r\272\\J\0038\201\2303@\21730\261|\346'\224\013/\001$\222\201D\2117C\0100`1K,\276d\315<\351\211\314\020\234dFDa\0011F\021\250\215K\r\230\352\020\004MhW.\271\312\006\212\330EW\213\r\241\306A\241\331\027\202\311\206\031\207q\363\327KHiP\020X\215\"kH\307/\345i \370\2430\206P\207\302\342e\363p\237v[o\302\354\363;\262\"\247\223\206\231\"C\262P\221\020\303\267\220\000\200\005\304pX\334!q\236\342\030\022,\200\010\002x\266\300@<EU\326\326\250\3418\300f!\033\324V1P$\351&4\256\031\336\266\333\313\201\t4\301\221\223\314\225\004H\nha\003\030\322)\203L\317\"C\0268\202!P\260B\230\331\263ql+(\003J\025\302\201\\\254\023\323\261\263j\230b9\014xd\013\255\343\220\t7\2014JiHW\030EH\230\225\222,m\211\3150\333z\034(""\331\003;\010\031ut\035+<\024`\325\000\200\337;\256\">i\201`\001b\242t\205N}\2723&#:\2378\246\264\251D\222hK\340|o\223\246\364\370\245\205\005\3740\254w\026\312c+\231Xj{\327V\244\316\r\266\333m\346\"N\304\034X\207H\310\260\233\033\367S(>\017\305|\330\301\016t\000n\267\3271\344t\231\373\321k\256\371\213\352\201\027!\246\343q\311\342\260T\264\t\342\320#,N\244\336\377\263_\365\303\250@mj\213c'\203\212\300\024\276\371z\204W\0178\256n\027\315\352!;\245t~L^\274\200D^\255\357\000X\276\257\273hn\274>\3330s@\263\214\374\000A\211\265\370\362pp\277D\236\333\227c{z\2109\273\377\317\355\312\276\362\372r\274N\367\206\255\\\214\317\362qi\313\300\316\315\371d\226V\315)\273J\327\307\010\246\210\325)\004\010\310\316\010\377\303\230=\2273'#\223\245\245\344\377O=\037\301I\305_\361w$S\205\t\010\322|1P";
-    PyObject *data = __Pyx_DecompressString(cstring, 1706, 2);
+    const struct { const unsigned int length: 11; } index[] = {{3},{19},{34},{63},{38},{20},{66},{13},{12},{33},{33},{22},{25},{104},{1},{1},{7},{1413},{6},{2},{9},{9},{27},{9},{8},{9},{13},{20},{6},{6},{3},{18},{5},{4},{8},{11},{8},{18},{19},{18},{5},{6},{7},{12},{12},{4},{7},{5},{6},{12},{13},{21},{24},{25},{20},{4},{13},{3},{5},{9},{10},{6},{8},{10},{8},{17},{8},{13},{5},{6},{8},{10},{8},{9},{8},{4},{7},{4},{7},{13},{21},{6},{10},{3},{10},{12},{8},{3},{5},{14},{15},{12},{10},{24},{7},{17},{13},{3},{8},{5},{10},{4},{4},{5},{3},{5},{6},{7},{12},{5},{353},{26},{37},{22},{46}};
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (1822 bytes) */
+const char* const cstring = "BZh91AY&SYG\267\237?\000\001g\177\373\367\377\375\373\177\377\357\337\357\347\375,\277\357\377\376A@\321R`A\301`@@S\300@\000`\006{\346\335\271qv\342\212\246\250,\332\323p\r\010\204$~%6\321\251=#\311\352\236\232\232=\245<\220\321\215@\365\006\200\323A\210h\3654z\231\007\211\244a\031=C\3211= \321\004\014I\232\232\247\355I\351M\345G\250\000\000\304\000\000\0004\000\000\000\032\000\000\000\tF\240@\223MO\024\323I\342\233$\375\"b`@\320\310a\006C\000\021\2040C\004f\2011\006\206\"\014\0010\230\023\t\204\323\004\304`\t\200#C&\0010\000\000\0020\023\000\000\0100\004\302`L&\023L\023\021\200&\000\215\014\230\004\300\000\000\010\300L\000\000\t\024F\232\023\020&I\232\247\264\201\222z\010\r4\r\032\001\240h\000\000\000\0004\323@\000\006\t\225aV\337\316\334e\240n/\354j\016\036\020B\213\036\177;\2730\2022\276\301\252\365(gQ\215I\"4Gx]\330\317\203\327\212D_\254\357\305\372\377:1_\263\324i_\216\202\230\300\334\234\2305\020\267/\350]\021\262u\313L\341E\024\312\225LB\0242\266\024\224\n\232\324\222\"\"\226\000.\321T\177\272;\213@+\330\343\344\001\3600\226\2655E\241\204\035\014\213@\376XY\006'\363pr\353;9T\245\3459](\227\247\260\257\256\372\230\313\312\347\036\265\312\214$\216C\"\365\270#\322\214\310Ab\254\307\322\343\313\031jW\252k9\024N\2330Jq\252\252\256\300\021\214#\327gf\205h8\323\374\225i\323(\177\251G\361/\013\210\211\255\305q\307Zi\360\036\300f\372/\2420[ \002w)\327I\013\320>\370\326o]\254\273\316w.b\206E\002\335\245\000l1p\241\240\036\344yE|\266r=\035\024_\251\256\016\257O[|\3123\227\002\203Q\273$\215\004\252\010\021\336\332h\247zp\016\006\020\3312R\311\003\006\321\205\242y\263\3601b\350\2271\270\321\226EXM?j`\225(\016\t\363@\200(\023\017\203[\366\350\376\0171\267\265h\\\226\2601m\304\330\340\350>\227\202d\016&\326\351k\365\331\2226:G\307\2718\303\333w\002O\232\016M\245!\253\331\373+l9\200|\351d\226,pP\235P\025nEK\024\245^\324\224\241\014p\335V\021b\266l\032\201\245\371~\231\371#\365\373\313\352\035\337\352:t\236~:\243m\277Q\370\221\034\rYz\201\362h\024{y_G&\nV\037o8\313Q\004p\250""\222\332a\361\237{HW-:%\203\221\232\244y\016\223`\366Z\322\234\360\236\221\211\024\0031\020\026(&)\205\024\367\261i\273Q\312\337|\207WP\245\230m\266\336 \343\rc\332V\366\024\216\370)\213\267,\212)_4#\033Z\257,SS\373\273\304\"!\345\243\350\354\2054a\305\222\257\263\035\001Y\371\342\302\240%\207D\304c*\315\235\025\263o\222\204\267\330O\026\010\257\207\260_a\264q\327\034\343@0)%v\356}\325\244\033d5\363x\2340\241nSlN\210s\271\327\314\014\373\254\n,\251\333\222w\351D<\310\"\237#^F\231e|\231,\033v\205\2728&\2368\242\031\237Y\242\374\357c\024\002X$e\316\303\002\361\235\253F\261R2\030\315\206\214\210lm&\335\2703\204H\233-D\036<KI\202#\222\242\307n\212%\262\302R\205\021G\221WEMZU\204+\313T0\013\333\327\252\346\032\020\361\303\220\026Prq\024\250(\334\361\217\357\212qh\224\220\264\341\030$\371\316\223)\324dP\323{.*\224\023\241\006VF\230\003\336\255\030\321\324\242B\353l\340\267\024\307H\311k\252\027\"\356\206\351X\2510\270\366\273c\200\241\206\250\337\301\253\235\002I\221+\032\201\254\224jj#W1\331Q+i\335\333\315\t\312\224t\331\252h\314I\253\200\330\343Sf\341\305\337\302\325\31681l\0272\266(0\031\221:#i24oh%B,\2629L\356\353`\021+s\331(\320mr\310\310\000\341\002\024\222\227S\227p\n\256bh=Y\262\251\0053]8\304R,\2154\020nV\350H\220\023\246\336\252!j\304_\001LV\322(EX\220\353\246M\r\006\032h\r\010\210\212\326\244W\211\206F\017N\020/\317\201`5.`\215OYk'\027\216}V6`\206\233\274\037\000^A\010\242\271\244\247@0b\234\310\013\"We\314\256\250\246H\341\033\367R2\272u\331\222\031\212d\206\306\340B\246\331\033j\275\227\330\032$\020\235\n\004\350(nl =\266\240\003\025<\243\210rj\235I\211\204\202\025\016#\"4@LQ\204n#p`\315\365\2461B*\316-\032Y2\261\242\374\245\332\226\331Q6\212\211\343\\}E*L\226=\233l\257\035H\216$\200\002\003\250\021f\221lR\257\345Z\032\313X\244\031a\020\021Z\270\034\240A\242\231!cq\235\373\367\2642{[\005\271/]\224\231\222N]\342@ !\241\"\026g\261\237\031\311\215UP\250\n\r36 \250M\254\210B9\260\327\331\231S\204\263\201\354\203]\240\205Z\277*\226\226\366\364U\267E\250\300\250l""\032\261\201\027k\200Zc\276\2243\211\202\221Q\231\335xc\2736\034\022\306\220\241\317|\024\262z\000\214\231}\223\213\352\274#\227*\227\312\214\006\241\275\006\304F\337 \200P\307L\242WX%\235\204U\004\212rRdm\213-R\203\273\277\261\202\022F\271#5\260\203\332\332!e\373\220!\354\256\254\304\254\234\306\342\205\006E<\014\223\263E\375\t&\362XVc\315\014\221P\302\242\033\241\370\351&\330\337\007\\C!a\247d.\035\353\233#>\245\262\247\261\231t\272\\\303\2066\333m\267\252\351+w\t_\303\210%\346\n\260$\243\026\024kC\0335\323D3\301\007*\000\033]\275\220\320\320t\231\373\220\265=\006 A!\0022\333Q/\271E$\253\t\007\207\226J\003,\214\250U\277\314=\0337w\353\221\013zb\310\325\306\336\340\254\013\016\345J\343\325\366B\032\300\374\004\255r\327~pI\367\013d~\314\036\326\322\200\230^\355\314\320\310\221\336\2626\336\037\233Z\030\300X\247&P\022\245C\372\266z\033\333\362g\023\336*\263\257\356\256\013\246\r\355\315\337\365\352\020\351\226o;=\274\301\361\207\241\324\341N\014\347er:\327(\201K\244\223fLS\274\260\2124E\363XZ\030\n\010\3020\300FwXXej\305\243\211\r\353\337.\030\255\213\301\307Q\033_\374]\311\024\341BA\036\336|\374";
+    PyObject *data = __Pyx_DecompressString(cstring, 1822, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (1526 bytes) */
-const char* const cstring = "x\332\255V\315o\033E\024O$\247\230\244\240\272\255J\013\242\232\270\037n\241\266c\221\266\310\371(\221\323@%Z\350\2078!F\343\335\261=\312xw\2633v\274\224J9U\276\261\342\200VHH\356\315\247\266'$n\374\t9\372X!\265p\314\237\300\233\017\333\261\253\n\t\021)\2733o\337\233\367{\277\367\346=_]\272P!\236C9\252\266\244\364=\304I\225\362\ng\3166\362[R0\227\242\"\272y\277\202\\\237\n\344\371\0229\334\027\264\242\036\310!\234W\211\263\275\202h\233z\262\320&\274E\313\350A\330\242k\216\357\325X\330\274\202\266\010\027\260\325^\212~\233\206\234D\025\277\031\020G\"\311$\247\210x.\022M8\013\201\214\001\010\203ET\314\021\223\320|O\202+DBJP@\\\227y\365\025\304@\022tP\223\004\002I\037y\024>\013\020\221\374GHH\032\240K\245k\177>\376\t\366\313\2277\031\341~\335\204\341\332\215\306a\327\273\314\225\215+\210\026\352\005\224\273\272t!\207\374P-\226r7;2$\310%Ry\026`\255|\311\306\230\207-\0061(\001 d!E\302\t)\365\036\204\304\023L\007F<\326$z\345\221&\375\246E%\253EJ\315\347</\340tI\353Q\031U\271\357l\0275\302bH\003\337X\027=\337\243+(\247^9\004.\375]am\201\004\3557 u\212\252\264\301\200Q\265wuH\205\033.\023\244\312\351\374\252\313\332\250\314\334\265\254\212\242\340\362:\206<I\302<\032fQY\310\210\323\265\354C\260\023\001\244\251\214\214\232>\345\226\307$\204|\003\345\034\223\003\221C\345!\232G\331\365y\204V\333y\243\013k\204(\200\t\365\212HI\234\206^\226\233\276Ky^W\312\020\2056\371\206\t\006\020\263Z\353\333\317Z\001|\243\377\246\215\326\320y]z\306\254\\kqnH\267\332c\201\325\010h(\230P\360\255\306X`5\246\262a\325\214\364\276\025ZU9\312\254\325\032\013\254\206.\246\327\260\000\211-\317\2455\240\335E\226d\2559\214\236\324$\r\363\234\2226\204\r7\201\206po.\345|O\327D\356\2121\261W\354\262\262Z\327\226\220\000\207\204\256\331\214\266ys\315\312\016\207\252\035\322H\341T\225\314@\346\227QP\315\227t6s\343*\230T\253A\316\363\202}O\313\245O\203\316\n\322\373]\312\352\rY\276\276\264\264\202\240\006i\276a\004\245\302\362\212=n\375\341C\003\326`x\364h\265x\030\324kHiGN\002\265w\034kYv\250\017\026\252""\224\225F\336\226\343ZVB\337\311\256\257\026\341\313\350\334\342\241\203\247\235\231n#\336DL\307\020\363\t\002\212\206\354L\371\267\2065N;\371z\350\357\346KS\376\265\263\252\364\200U\340n\332\205nz\352\344Q5dQ\233\204\214\350h\000q\026j\301Q\315\370\r\305_S\275ue\242\032\206\3221\363\246\365bM\255\341\037\000\375\017\000)\247m\270\r r|\356\207k\331 \204\356\026F\377\r\264I\336\010\263\221\277\001\364(\2536\203\266\370\213\343\352Wk\343w}\336&\204z\252\005\326\0355+~\200\251\0202aD\256`\315\200\303\274 \241,\n\201[\254h\373f\020\201\032(\203\311\360\270\227\317~\377\373\331\257\257\236<\336\274\265\361\345W\237\343\373\225/n\336\336\300\370\353\250\003\377\233\314\221\370\016`\276Gk/\177\374\371\325o\335\277\236<}\371\364\027\342EDD\236\303|\210,\204\301\nT\n\335\345\253\276\317\325\370P@\016%\312Qm\306\017#\3544\250\263\215\025'\330\264D#\020\360j\022\274\275K\302\272p\324\335\303\314\303\320~\034\252\006\221n\023\226\303\303T\216\232=f\256:\023\222JZ\\\352|\233\370\016\367\372\211\304YJV\0014\344o\275`\346\347\224\260\031\331\0265\375\301\017\250\247\246\315\304\304q}G7o\375\330\0048z\241\203\325+Q\243\324U\341\214;'\306\265\226\347`\334\200\337\014\234\342\261\201\021\204\0023\201G\024C\020Ma8\302\270\t>1\374\301Hi\201)\036a\305X\rc\363\264\"\005\3276\236\211\3763\334\300\351\234\311h(\014IS\214\347H\340\007\303\221M8\306;-\302\215\003\370\311\002\365\n\235\234\n\001\264\320\311\231bvx8w0\026TZd\260\262\231:T\252\005]\252\366v\t\0355\265/(\262f\000s\031(\264\002\005X\300\321\030\312@Hx\252\346;\236V2\nh\253\305\\\365\277\254\247\255h\233\037'\366\205\253DP=\242\366\026\272\245\00343w:\336I\346{\227\372\213\007Gf\346\336\351n\305\347c\022G\275\331A\352\335n-\336Lf\223\017z\033\203T&>\025\313\244\224\334\356g\006\251\243\207\325\206_\356\364\027\2476\247\342Z\262\331\233\335_\\~\2761\365i\342\204\343\361\305$\225l$\270\017j'\342k\311\311\344\356\376\331B\237L`88:3w2\276\236d\223J\262\323K\365\266\372\347\372\367\372;/Rs\203\364\231$3Hg\342\341\343TL\354\343\375d""\321\256\336\213w\006\351\323\311\254U\326\253\023qIY\234\214\357*\2153\373g\300g\177G\021q\344`~fn\241\233\2133\361\342\301\265\231#\013\335\213\361\333I&\371\270\367\335\363\265?f\215\312q\365H\317\314\245\367:\335\235A\352\255\275(\236}\221\002^\3676\006\351c\373\307\026{\231^\016\370J\203hp\024\234\305\033\352\313B\367j<\273\2379\337\033\257\317\365Jv\035\177\230\220\327\224\366\027\316&\344\037\341\211@)";
-    PyObject *data = __Pyx_DecompressString(cstring, 1526, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (1624 bytes) */
+const char* const cstring = "x\332\255V\315o\033E\024w$\247\204\244\024\322F\245\005Q\215\335\017'P\333\261H[\344\304)\221\323@%Z\350\207*!\220F\343\335\2613\312xw\2633vbJ\245\234*\337Xq@+$$\367\346S\333\023\202\377\"G\037+\244\026\216\371\023x\363a;v\332\013\302\222gg\336\2747\357\367>\346\275\271\262x\261L<\207rTiH\351{\210\223\n\345e\316\234-\3447\244`.Eyt\343^\031\271>\025\310\363%r\270/hY\r\310!\234W\210\263\265\214h\223z2\327$\274A\213\350~\330\240%\307\367\252,\254_F\033\204\013Xj-y\277ICNZe\277\036\020G\"\311$\247\210x.\022u8\013\001\215\001\010\203E\224\315\021\243\320|O\202*DBJP@\\\227y\265e\304\200\022\354\242:\t\004\222>\362(l\013 \221\354\307HH\032\240\371\302\325\277\036\377\014\353\245\205uF\270_3f\270v\241q\330\371\016s\345\346eDs\265\034\312\\Y\274\230A~\250&\213\231\033\2732$\310%Ri\026 \255t\311\315\241\0376\030\330\240\010\200\220\205\024\t'\244\324\273\037\022O0m\030\361X\235\350\231G\352\364A\203JVm)6\237\363\254\200\323%\255\265\212\250\302}g+\257\021\346C\032\370F:\357\371\036]F\031\365\311 P\351\357\010+\013N\320z\003R\243\250B7\031xT\255]mR\356\272\313\004\251p:\275\342\262&*2\267\224VV\344\\^\303\020'I\230G\3034*\n\331\342\264\224~\010r\"\2000\025\221a\323\247\334\364\230\004\223\257\243\214cb 2\250\330G\363(\275:\215\320J3kxa\216\020\0050\241\236\021)\211\263YJW|\267\225\326\224b\335w)\317\352\204\351\203\321\222\017\230`\200\324p}\377y#\200=:\312=\337\\@\245U\364\020\035\025C%\324\204l\250\242\371\0240A\n\321\020\022n>c\202\235\271\214\252*\031\027\000\256AQmpn\202dA\014\t\226#\240\241`B\231k9\206\004\3131\026=\313f\250\367,\321\262\312A&X\256!\301r\350\344;\202\005\234\336\360\\Z\2050\271\310\006Es\366\335D\252\222\206YNI\023\37434\333\367\264\341`\267\026\261WrAI\255jI\010\230CB\327,\006\313\254\271\226E\207C\226\367\243C\341T\025\374@f\227PP\311\026t\3643\303\254\031e\253B\216d\005\373\201\026\013\237\005\273\313H\257w(\253m\312\342\265\305\305e\0049K\263\233\206P\310--\333\343V\037\332\270\032\014\217\036\255\344\017\203:\202\224\356\312Q\240\266&`MK\367\371AB""\247\276b\001!\016\227*\224Y\177\007\362\276\224v\240\032A\026{\362\246\233\326\312\2636\303Ki\t\245,\275\272\222\007\341\201\352\374!\335\343xL\001\023o\362\335\256\361\335\247\010\274\330w\340\030D+X\345t7[\013\375\235laL\277VV\221\0368\036\334;\256B\327Qu\362 a\322\250IBF\2645\2008\r\351\342\250\372\376\272k\007\367G\337\220\345\221\204\031R\337x\243\206q3\205\036\353\300\230\350\001\326\377\001;\304\254\tw\tH\216\317}\210Z\020B-\r[\377\315\036\025\327\327\232\2436\016[c$\336`\316 \025l\330\355\245\312\017o\225\232\033D\253\3236\212\324S\245\270\346\250\236\365#t\247\220\tCr\005\253\007\034\372\026\te^\010\334`y[\277\203\026\260\0013\210\364\217{\371\354\317\177\236\375\366\352\311\343\365\233k_}\375\005\276W\376\362\306\2555\214\277i\355\302\177\2359\022\337\006\314wi\365\345O\277\274\372\275\375\367\223\247/\237\376J\274\026\021-\317a>X\026B\203\007'\013\335m*\276\317U\033S@\016\205\320Q\345\313\017[\330\331\244\316\026V>\301\246&\033\202\200O\235\340\255\035\022\326\204\243\3564f\036\206\262\346P\325\020\265[\215o\255'\017;t\320z0s\325\311\020t\322\340R\347\203\261\362p\347\031\t\254u\314\n@\207\370\256\346\214\2161b\275e\310G\351\2660\216o\370\001\365TO\034\351\213\256\357\350\327\215\036\326\001\246\236hW\350\231\250R\352*c\207\365\032\343j\303s0\336\204\227\r\247x(`\010\241\300L\340A\000\300\270\2720\036\304\270\016:1\374\240\3435@\024\367m\030`\306X=\035\314hI\n\266-{#\325\257\277\000-\234\311V\237\030\222\272\030v\261\300\017\372\017\014\3021\336n\020n\024\300\003\013\262\032n\007\025\002\334CG;\232Y\341~\327\303XPi\221\301\314F\362PB\347tB\333\333)\264\365\324~r\203\372\333'(\300\002\216\306\220&B\302\250J\377\260W\312V@\033\r\346\252\377\022<\n\364\273@\017\242i\236T\366\203+DP\335(\367f\332\205\003\224\230<\023m\307\323\235\371n\352\340Xb\362\235\366Ft!\"Q\2533\321K\236hW\243\365x\"\376\260\263\326K\316F\247#\031\027\342[\335\331^\362\370a\266\376\316\355njlq:\252\306\353\235\211\375\324\322\363\265\261\255\221\023NF\227\342d\274\026\343.\260\235\212""\256\306s\361\235\375s\271.\031\301pp\"19\027]\213\323q9\336\356$;\033\335\363\335\273\335\355\027\311\311\336\324\331x\26675\033\365\207\323\021\261\303\007q\312\316\336\217\266{Sg\342\t\313\254g\247\242\202\222\230\213\356(\216\263\373gAgw[9\342\330\301tb\362d4{0\227\230\234ig\242\331(up5ql\246})\232\216?\351|\367|\372\217\224\341;\251\206\251\304\344\324\336n{\273\227|k\257\025M\274H\202s\367\326zS\357\355\277\227\352\314v2\340\264) \365\216\203\306hM\355\314\264\257D\023\373\263\027:\303\371\371N\301\316\243\217br\204i\177\346\034Po\001\246\343\211\267\337m\327\000t-\376\266C\2062n'58BK\375\013m\003\221\270";
+    PyObject *data = __Pyx_DecompressString(cstring, 1624, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (3043 bytes) */
-const char* const bytes = "50%Cancel button labelClick outside / ESC does not closeClose callback; event.value: True=confirm, False=cancel/overlayCompact title and small action buttonsConfirm button labelContent area padding; int px maps to nearest pa-* step (16\342\206\222pa-4)Dialog closedDialog titleDialog width, e.g. '50%' or '500'Extra data passed to the callbackFill the entire screenTransition animation nameVuetify scroll-strategy: block/close/reposition/none; 'none' allows scrolling the page behind the dialog.?disable\n<div :id=\"data.dlg_container\" :style=\"{ display: data.dialogInited ? 'contents' : 'none' }\">\n  <v-dialog\n    eager\n    attach\n    :model-value=\"data.dialogVisible\"\n    \\@update:model-value=\"data.dialogVisible = $event\"\n    :fullscreen=\"data.fullscreen\"\n    :persistent=\"data.persistent\"\n    :scroll-strategy=\"data.scrollStrategy\"\n    :transition=\"data.transition\"\n    :width=\"data.fullscreen ? undefined : data.width\"\n    \\@after-leave=\"onserver('onclose', data.confirm)\"\n  >\n    <v-card>\n      <v-card-title :class=\"data.dense ? 'pt-4 pb-1' : ''\" :style=\"data.dense ? 'font-size:18px; font-weight:700; line-height:1.4;' : ''\">{{ data.title }}</v-card-title>\n      <v-card-text :class=\"data.padding_class\">\n        <div data-content=\"true\"></div>\n      </v-card-text>\n      <v-card-actions :class=\"data.dense ? 'px-4 pb-3 pt-1' : ''\">\n        <div class=\"flex-grow-1\"></div>\n        <v-btn :size=\"data.dense ? 'small' : undefined\" variant=\"text\" \\@click=\"data.dialogVisible = false; data.confirm = false\">{{ data.cancel_text }}</v-btn>\n        <v-btn :size=\"data.dense ? 'small' : undefined\" variant=\"elevated\" color=\"primary\" \\@click=\"data.dialogVisible = false; data.confirm = true\">{{ data.confirm_text }}</v-btn>\n      </v-card-actions>\n    </v-card>\n  </v-dialog>\n</div>\nenablegcint | strisenabledsimplestart/ss_ui/dialog.pystr | intv-dialog\345\257\271\350\257\235\346\241\206DIALOG_SCHEMA__Pyx_PyDict_NextRef""\345\217\226\346\266\210\347\241\256\345\256\232anyasyncio.coroutinesblockboolcallablecancel_textcategory_check_data_updatecheck_schema_kwargscline_in_tracebackcloseconfirmconfirm_textcontainer_iddatadefaultdensedialogdialogIniteddialogVisibledialog.<locals>.closedialog.<locals>.myonclosedialog.<locals>.opendlg_dlg_containerdoceventeventDataevent_dataeventsfeedbackfullscreen__func__handle_event_datahandlers_is_coroutineitemskwargs__main____module__myonclose__name__nameoncloseopenpaddingpadding_classpadding_utility_classparamspersistentpoppositional__qualname__reactiveresscalescrollStrategyscroll_strategy__set_name__setdefaultsimplestart.ss_ui.dialogss_coress_core.componentss_core.utilsstr__test__titletransitiontypeuuiduuid4valuesvuetifyvuetify_basewidth\200\013\2101\360 \000\005\030\220q\230\n\240(\250!\360\006\000\005\r\210F\220$\220a\220y\240\001\330\004\016\210f\220D\230\001\230\033\240A\330\004\021\220\026\220t\2301\230M\250\021\330\004\014\210F\220$\220a\220y\240\001\330\004\021\220\026\220t\2301\230N\250!\330\004\021\220\026\220t\2301\230N\250!\330\004\026\220f\230D\240\001\320!4\260A\330\004\021\220\026\220t\2301\230N\250!\330\004\014\210F\220$\220a\220y\240\001\330\004\022\220&\230\004\230A\230_\250A\330\004\023\2206\230\024\230Q\320\036.\250a\330\004\016\210f\220D\230\001\230\033\240A\360\014\000\005\024\2207\230\"\230C\230q\240\004\240F\250#\250R\250q\340\004\005\330\010\031\230\021\330\010\021\220\021\330\010\021\220\021\330\010\026\220a\330\010\026\220a\330\010\032\230!\330\010\026\220a\330\010\027\220q\330\010\030\230\001\330\010\031\230\021\330\010\030\230\001\330\010\023\2201\330\010\021\220\024\220Q\220a\330\010\031\320\031.\250a\250q\360\006\000\005\006\360\n\000\005\013\210'\220\021\220!\3606\000\006\013\210&\220\t\230\021\230+\240^\260=\300\001\360\006\000\005\006\360\022\000\005\006\360\010\000\005\010\200x\210q\330\004\007\200y\220\001\340\004\013\2101\200A\330\010\020\320\020!\240\021\240'\250\021\330\010\013\2101\330\014\023\2201\220A\200A""\330\010\013\2105\220\001\320\021$\240A\330\010\013\2105\220\001\320\021#\2401\330\010\013\2105\220\001\220\035\230a\200A\330\010\013\2105\220\001\320\021$\240A\330\010\013\320\013\036\230a";
+    #else /* compression: none (3276 bytes) */
+const char* const bytes = "50%Cancel button labelClick outside / ESC does not closeClose callback; event.value: True=confirm, False=cancel/overlayCompact title and small action buttonsConfirm button labelContent area padding; int px maps to nearest pa-* step (16\342\206\222pa-4)Dialog closedDialog titleDialog width, e.g. '50%' or '500'Extra data passed to the callbackFill the entire screenTransition animation nameVuetify scroll-strategy: block/close/reposition/none; 'none' allows scrolling the page behind the dialog.?disable\n<div :id=\"data.dlg_container\" :style=\"{ display: data.dialogInited ? 'contents' : 'none' }\">\n  <v-dialog\n    eager\n    attach=\"body\"\n    :model-value=\"data.dialogVisible\"\n    \\@update:model-value=\"(v) => { data.dialogVisible = v; if (!v) onserver('closed', false) }\"\n    :fullscreen=\"data.fullscreen\"\n    :persistent=\"data.persistent\"\n    :scroll-strategy=\"data.scrollStrategy\"\n    :transition=\"data.transition\"\n    :width=\"data.fullscreen ? undefined : data.width\"\n    \\@after-leave=\"onserver('onclose', data.confirm)\"\n  >\n    <v-card>\n      <v-card-title :class=\"data.dense ? 'pt-4 pb-1' : ''\" :style=\"data.dense ? 'font-size:18px; font-weight:700; line-height:1.4;' : ''\">{{ data.title }}</v-card-title>\n      <v-card-text :class=\"data.padding_class\">\n        <div :data-teleport-owner=\"componentId\" data-content=\"true\"></div>\n      </v-card-text>\n      <v-card-actions :class=\"data.dense ? 'px-4 pb-3 pt-1' : ''\">\n        <div class=\"flex-grow-1\"></div>\n        <v-btn :size=\"data.dense ? 'small' : undefined\" variant=\"text\" \\@click=\"data.dialogVisible = false; data.confirm = false; onserver('closed', false)\">{{ data.cancel_text }}</v-btn>\n        <v-btn :size=\"data.dense ? 'small' : undefined\" variant=\"elevated\" color=\"primary\" \\@click=\"data.dialogVisible = false; data.confirm = true; onserver('closed', true)\">{{ data.confirm_text }}</v-btn>\n      </v-card-actions>\n    </v-card>\n  </v-dialog>\n</div>\nena""blegcint | strisenabledsimplestart/ss_ui/dialog.pystr | intv-dialog\345\257\271\350\257\235\346\241\206DIALOG_SCHEMA__Pyx_PyDict_NextRef\345\217\226\346\266\210\347\241\256\345\256\232anyasyncio.coroutinesblockboolcallablecancel_textcategory_check_data_updatecheck_schema_kwargscline_in_tracebackcloseclosedconfirmconfirm_textcontainer_iddatadefaultdensedialogdialogIniteddialogVisibledialog.<locals>.closedialog.<locals>.mycloseddialog.<locals>.myonclosedialog.<locals>.opendlg_dlg_containerdoceventeventDataevent_dataeventsfeedbackfullscreen__func__handle_event_datahandlers_is_coroutineitemskwargs__main____module__myclosedmyonclose__name__nameoncloseopenpaddingpadding_classpadding_utility_classparamspersistentpoppositional__qualname__reactiveresscalescrollStrategyscroll_strategy__set_name__setdefaultsimplestart.ss_ui.dialogss_coress_core.componentss_core.utilsstr__test__titletransitiontypeuuiduuid4valvaluevaluesvuetifyvuetify_basewidth\200\013\2101\360 \000\005\030\220q\230\n\240(\250!\360\006\000\005\r\210F\220$\220a\220y\240\001\330\004\016\210f\220D\230\001\230\033\240A\330\004\021\220\026\220t\2301\230M\250\021\330\004\014\210F\220$\220a\220y\240\001\330\004\021\220\026\220t\2301\230N\250!\330\004\021\220\026\220t\2301\230N\250!\330\004\026\220f\230D\240\001\320!4\260A\330\004\021\220\026\220t\2301\230N\250!\330\004\014\210F\220$\220a\220y\240\001\330\004\022\220&\230\004\230A\230_\250A\330\004\023\2206\230\024\230Q\320\036.\250a\330\004\016\210f\220D\230\001\230\033\240A\360\016\000\005\024\2207\230\"\230C\230q\240\004\240F\250#\250R\250q\340\004\005\330\010\031\230\021\330\010\021\220\021\330\010\021\220\021\330\010\026\220a\330\010\026\220a\330\010\032\230!\330\010\026\220a\330\010\027\220q\330\010\030\230\001\330\010\031\230\021\330\010\030\230\001\330\010\023\2201\330\010\021\220\024\220Q\220a\330\010\031\320\031.\250a\250q\360\006\000\005\006\360\n\000\005\022\220\021\360\024\000\005\013\210'\220\021\220!\3606\000\006\013\210&\220\n\230+\240[\260\n\270!\360""\006\000\005\006\360\022\000\005\006\360\010\000\005\010\200x\210q\330\004\007\200y\220\001\340\004\013\2101\200A\330\010\020\320\020!\240\021\240'\250\021\330\010\013\2101\330\014\023\2201\220A\200A\330\010\013\2105\220\001\320\021$\240A\330\010\013\2105\220\001\320\021#\2401\330\010\013\2105\220\001\220\035\230a\200A\330\010\013\2105\220\001\320\021$\240A\330\010\013\320\013\036\230a\200M\220\021\360\014\000\t\017\210g\220Q\220g\230Y\240a\330\010\013\2105\220\001\220\035\230d\240!\2401\330\010\013\2105\220\001\320\021$\240A";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 105; i++) {
+    for (int i = 0; i < 110; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
       if (likely(string) && i >= 25) PyUnicode_InternInPlace(&string);
@@ -4719,7 +4925,7 @@ const char* const bytes = "50%Cancel button labelClick outside / ESC does not cl
       stringtab[i] = string;
       pos += bytes_length;
     }
-    for (int i = 105; i < 109; i++) {
+    for (int i = 110; i < 115; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyBytes_FromStringAndSize(bytes + pos, bytes_length);
       stringtab[i] = string;
@@ -4730,15 +4936,15 @@ const char* const bytes = "50%Cancel button labelClick outside / ESC does not cl
       }
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 109; i++) {
+    for (Py_ssize_t i = 0; i < 115; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }
     }
     #if CYTHON_IMMORTAL_CONSTANTS
     {
-      PyObject **table = stringtab + 105;
-      for (Py_ssize_t i=0; i<4; ++i) {
+      PyObject **table = stringtab + 110;
+      for (Py_ssize_t i=0; i<5; ++i) {
         #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
         #if PY_VERSION_HEX < 0x030E0000
         if (_Py_IsOwnedByCurrentThread(table[i]) && Py_REFCNT(table[i]) == 1)
@@ -4783,24 +4989,29 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   PyObject* tuple_dedup_map = PyDict_New();
   if (unlikely(!tuple_dedup_map)) return -1;
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 84};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 85};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event};
     __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_myonclose, __pyx_mstate->__pyx_kp_b_iso88591_A_1_1A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 0, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 119};
-    PyObject* const varnames[] = {0};
-    __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_open, __pyx_mstate->__pyx_kp_b_iso88591_A_5_A_5_1_5_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 90};
+    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_event, __pyx_mstate->__pyx_n_u_val};
+    __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_myclosed, __pyx_mstate->__pyx_kp_b_iso88591_M_gQgYa_5_d_1_5_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 0, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 128};
+    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 0, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 130};
     PyObject* const varnames[] = {0};
-    __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_close, __pyx_mstate->__pyx_kp_b_iso88591_A_5_A_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_open, __pyx_mstate->__pyx_kp_b_iso88591_A_5_A_5_1_5_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 22, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 29};
-    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_title, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_onclose, __pyx_mstate->__pyx_n_u_event_data, __pyx_mstate->__pyx_n_u_width, __pyx_mstate->__pyx_n_u_fullscreen, __pyx_mstate->__pyx_n_u_persistent, __pyx_mstate->__pyx_n_u_scroll_strategy, __pyx_mstate->__pyx_n_u_transition, __pyx_mstate->__pyx_n_u_dense, __pyx_mstate->__pyx_n_u_cancel_text, __pyx_mstate->__pyx_n_u_confirm_text, __pyx_mstate->__pyx_n_u_padding, __pyx_mstate->__pyx_n_u_container_id, __pyx_mstate->__pyx_n_u_data, __pyx_mstate->__pyx_n_u_myonclose, __pyx_mstate->__pyx_n_u_myonclose, __pyx_mstate->__pyx_n_u_res, __pyx_mstate->__pyx_n_u_open, __pyx_mstate->__pyx_n_u_open, __pyx_mstate->__pyx_n_u_close, __pyx_mstate->__pyx_n_u_close};
-    __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_dialog, __pyx_mstate->__pyx_kp_b_iso88591_1_q_F_ay_fD_A_t1M_F_ay_t1N_t1N, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
+    const __Pyx_PyCode_New_function_description descr = {0, 0, 0, 0, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 139};
+    PyObject* const varnames[] = {0};
+    __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_close, __pyx_mstate->__pyx_kp_b_iso88591_A_5_A_a, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
+  }
+  {
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 24, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_VARKEYWORDS), 29};
+    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_title, __pyx_mstate->__pyx_n_u_kwargs, __pyx_mstate->__pyx_n_u_onclose, __pyx_mstate->__pyx_n_u_event_data, __pyx_mstate->__pyx_n_u_width, __pyx_mstate->__pyx_n_u_fullscreen, __pyx_mstate->__pyx_n_u_persistent, __pyx_mstate->__pyx_n_u_scroll_strategy, __pyx_mstate->__pyx_n_u_transition, __pyx_mstate->__pyx_n_u_dense, __pyx_mstate->__pyx_n_u_cancel_text, __pyx_mstate->__pyx_n_u_confirm_text, __pyx_mstate->__pyx_n_u_padding, __pyx_mstate->__pyx_n_u_container_id, __pyx_mstate->__pyx_n_u_data, __pyx_mstate->__pyx_n_u_myonclose, __pyx_mstate->__pyx_n_u_myonclose, __pyx_mstate->__pyx_n_u_myclosed, __pyx_mstate->__pyx_n_u_myclosed, __pyx_mstate->__pyx_n_u_res, __pyx_mstate->__pyx_n_u_open, __pyx_mstate->__pyx_n_u_open, __pyx_mstate->__pyx_n_u_close, __pyx_mstate->__pyx_n_u_close};
+    __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_simplestart_ss_ui_dialog_py, __pyx_mstate->__pyx_n_u_dialog, __pyx_mstate->__pyx_kp_b_iso88591_1_q_F_ay_fD_A_t1M_F_ay_t1N_t1N, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
   }
   Py_DECREF(tuple_dedup_map);
   return 0;
@@ -6122,6 +6333,38 @@ static CYTHON_INLINE PyObject *__Pyx__GetModuleGlobalName(PyObject *name)
 /* RaiseClosureNameError */
 static void __Pyx_RaiseClosureNameError(const char *varname) {
     PyErr_Format(PyExc_NameError, "free variable '%s' referenced before assignment in enclosing scope", varname);
+}
+
+/* GetAttr3 */
+#if __PYX_LIMITED_VERSION_HEX < 0x030d0000
+static PyObject *__Pyx_GetAttr3Default(PyObject *d) {
+    __Pyx_PyThreadState_declare
+    __Pyx_PyThreadState_assign
+    if (unlikely(!__Pyx_PyErr_ExceptionMatches(PyExc_AttributeError)))
+        return NULL;
+    __Pyx_PyErr_Clear();
+    Py_INCREF(d);
+    return d;
+}
+#endif
+static CYTHON_INLINE PyObject *__Pyx_GetAttr3(PyObject *o, PyObject *n, PyObject *d) {
+    PyObject *r;
+#if __PYX_LIMITED_VERSION_HEX >= 0x030d0000
+    int res = PyObject_GetOptionalAttr(o, n, &r);
+    return (res != 0) ? r : __Pyx_NewRef(d);
+#else
+  #if CYTHON_USE_TYPE_SLOTS
+    if (likely(PyUnicode_Check(n))) {
+        r = __Pyx_PyObject_GetAttrStrNoError(o, n);
+        if (unlikely(!r) && likely(!PyErr_Occurred())) {
+            r = __Pyx_NewRef(d);
+        }
+        return r;
+    }
+  #endif
+    r = PyObject_GetAttr(o, n);
+    return (likely(r)) ? r : __Pyx_GetAttr3Default(d);
+#endif
 }
 
 /* PyObjectFastCallMethod */
