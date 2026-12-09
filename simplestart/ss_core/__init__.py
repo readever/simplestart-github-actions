@@ -17,7 +17,7 @@ from .phaser import Phaser
 
 __all__ = [
     # base.py
-    'context_kwargs', 'context_page', 'ctx_clientid',
+    'context_kwargs', 'context_page', 'ctx_clientid', 'ctx_common_scope',
     'set_context_var', 'get_context_var',
     
     # config.py
